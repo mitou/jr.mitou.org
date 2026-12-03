@@ -87,4 +87,19 @@ module ProjectYearTrailingSlash
       end
     end
   end
+
+  # 英語版は年度の一覧ページを持たず、/english/projects/#2026 に年度ごとの見出しがある。
+  # 個別ページ /english/projects/2026/omochi のある年度だけ、/english/projects/2026/ からそこへ転送する。
+  # 足した転送ページを jekyll-redirect-from が読み直さないよう、それより後に動かす。
+  class EnglishGenerator < Jekyll::Generator
+    priority :low
+    safe true
+
+    def generate(site)
+      years = site.posts.docs.filter_map { |post| post.url[%r{\A/english/projects/(\d{4})/}, 1] }.uniq
+      years.each do |year|
+        site.pages << JekyllRedirectFrom::RedirectPage.from_paths(site, "/english/projects/#{year}/", "/english/projects/##{year}")
+      end
+    end
+  end
 end
