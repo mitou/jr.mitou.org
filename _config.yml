@@ -17,6 +17,12 @@ plugins:
 # Exclude following pages from sitemap.xml
 # https://github.com/jekyll/jekyll-sitemap#readme
 defaults:
+  # 年度の一覧ページ (projects/2026.md) を /projects/2026/ に出す。個別ページ /projects/2026/harmonic_seam の
+  # 末尾を消して開く URL で 404 にならないように。末尾 / 無しの /projects/2026 は GitHub Pages が 301 で転送する
+  - scope:
+      path:    'projects/20*.md'
+    values:
+      permalink: /projects/:basename/
   - scope:
       path:    'redirects/*'
     values:
