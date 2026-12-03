@@ -174,8 +174,9 @@ this_year: 2026
     <div class="facebook w-half">
       <iframe src="https://www.facebook.com/plugins/page.php?href=https%3A%2F%2Fwww.facebook.com%2Fmitoujr&tabs=timeline&width=340&height=400&small_header=true&adapt_container_width=true&hide_cover=true&show_facepile=true&appId" width="340" height="400" style="border:none;overflow:hidden" scrolling="no" frameborder="0" allowTransparency="true" allow="encrypted-media" loading="lazy"></iframe>
     </div>
-    <div class="twitter w-half">
-      <a class="button" href="https://x.com/MitouJr">X (@MitouJr) で最新情報を見る</a>
+    <div class="instagram w-half">
+      <iframe src="https://www.instagram.com/mitou_jr/embed/" width="340" height="400" style="border:none;overflow:hidden" scrolling="no" frameborder="0" loading="lazy" title="未踏ジュニアの Instagram"></iframe>
+      <p><a class="button" href="https://www.instagram.com/mitou_jr/">Instagram で見る</a></p>
     </div>
   </div>
 </section>
