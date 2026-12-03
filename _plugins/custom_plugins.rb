@@ -70,3 +70,21 @@ module Reading
     end
   end
 end
+
+# 個別ページ /projects/2026/harmonic_seam の URL から末尾を消して開く /projects/2026/ を、
+# 年度の一覧ページ /projects/2026 へ転送する。転送ページは jekyll-redirect-from が作るので、
+# それより先に動くよう priority を上げる（jekyll-redirect-from の Generator は既定の :normal）。
+module ProjectYearTrailingSlash
+  class Generator < Jekyll::Generator
+    priority :high
+    safe true
+
+    def generate(site)
+      site.pages.each do |page|
+        next unless page.path.match?(%r{\Aprojects/\d{4}\.md\z})
+
+        page.data['redirect_from'] = Array(page.data['redirect_from']) + ["/projects/#{page.basename}/"]
+      end
+    end
+  end
+end
