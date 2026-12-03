@@ -414,18 +414,19 @@ end
 
 # 個別ページ /projects/2026/harmonic_seam の URL から末尾の harmonic_seam を消すと /projects/2026/ を開くことになる。
 # その年度の一覧ページが末尾 / の URL でも開けるか (_site/projects/2026/index.html があるか) を検査する。
+# 英語の /english/projects/2026/omochi も同じ。
 class ProjectYearIndex < HTMLProofer::Check
   @@reported = {}
 
   def run
-    year = @runner.current_filename.to_s[%r{\A_site/projects/(\d{4})/[^/]+\.html\z}, 1]
-    return if year.nil? || @@reported[year]
+    dir = @runner.current_filename.to_s[%r{\A_site/((?:english/)?projects/\d{4})/[^/]+\.html\z}, 1]
+    return if dir.nil? || @@reported[dir]
 
-    index = File.join('_site', 'projects', year, 'index.html')
+    index = File.join('_site', dir, 'index.html')
     return if File.exist?(index)
 
-    @@reported[year] = true
-    add_failure("/projects/#{year}/ が 404 になります (#{index} がありません)")
+    @@reported[dir] = true
+    add_failure("/#{dir}/ が 404 になります (#{index} がありません)")
   end
 end
 
