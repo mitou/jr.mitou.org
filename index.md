@@ -172,11 +172,9 @@ this_year: 2026
   <h2 class="heading-line">SNS</h2>
   <div class="flex">
     <div class="facebook w-half">
-      <iframe src="https://www.facebook.com/plugins/page.php?href=https%3A%2F%2Fwww.facebook.com%2Fmitoujr&tabs=timeline&width=340&height=400&small_header=true&adapt_container_width=true&hide_cover=true&show_facepile=true&appId" width="340" height="400" style="border:none;overflow:hidden" scrolling="no" frameborder="0" allowTransparency="true" allow="encrypted-media" loading="lazy"></iframe>
       <p><a class="button" href="https://www.facebook.com/mitoujr">Facebook で見る</a></p>
     </div>
     <div class="instagram w-half">
-      <iframe src="https://www.instagram.com/mitou_jr/embed/" width="340" height="400" style="border:none;overflow:hidden" scrolling="no" frameborder="0" loading="lazy" title="未踏ジュニアの Instagram"></iframe>
       <p><a class="button" href="https://www.instagram.com/mitou_jr/">Instagram で見る</a></p>
     </div>
   </div>
