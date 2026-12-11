@@ -8,6 +8,8 @@
   competition_rate: 12.2 # 12.158 倍
   acceptance_rate:  8.23 # 8.2251 %
   creators: 21
+  spc: 10
+  spc_rate: 47.6 # 47.619 %
 
 - year: 2025
   applications: 143
