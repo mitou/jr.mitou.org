@@ -8,8 +8,6 @@ thumbnail: /assets/img/projects/2024/jellyfish_alert.webp
 ---
 
 {% assign pj = site.data.projects | where_exp: "pj", "pj.id == 'jellyfish_alert'" | first %}
-{% assign translations = site.data.translations %}
-{% assign lang         = page.lang | default: 'ja' %}
 
 <p style='padding: 50px 0px 10px;'>{{ page.description }}</p>
 
@@ -21,34 +19,6 @@ thumbnail: /assets/img/projects/2024/jellyfish_alert.webp
 {% include render-pdf.html project_id=pj.id %}
 
 <div class='note' style='margin: 30px auto 50px;'><small>上記の提案書の状態から、約半年間の支援を得た結果が下記の<a href='#final'>成果報告会での発表</a>となります。<br><br><img src="/assets/img/schedule_sample.webp" alt="提案書サンプルの状態" loading="lazy"></small></div>
-
-{% if pj.intro %}
-## [{{ translations.introMovie[lang] }}](#intro){: .heading-anchor} {#intro}
-{% if pj.intro contains '.gif' %}
-<img class='top-img' alt='{{ translations.introMovie[lang] }} (Gif)'
-     src='/assets/img/projects/{{ pj.year }}/{{ pj.intro }}' loading='lazy'
-     style='margin-bottom: 10px; border-radius: 6px;' />
-{% else %}
-<div class="youtube">
-  {% include youtube-embed.html id=pj.intro %}
-</div>
-<a href="https://youtu.be/{{ pj.intro }}" target="_blank" class="button">{{ translations.watchOnYouTube[lang] }}</a>
-{% endif %}
-{% endif %}
-
-{% if pj.demo %}
-## [{{ translations.demoMovie[lang] }}](#demo){: .heading-anchor} {#demo}
-{% if pj.demo contains '.gif' %}
-<img class='top-img' alt='{{ translations.demoMovie[lang] }} (Gif)'
-     src='/assets/img/projects/{{ pj.year }}/{{ pj.demo }}' loading='lazy'
-     style='margin-bottom: 10px; border-radius: 6px;' />
-{% else %}
-<div class="youtube">
-  {% include youtube-embed.html id=pj.demo %}
-</div>
-<a href="https://youtu.be/{{ pj.demo }}" target="_blank" class="button">{{ translations.watchOnYouTube[lang] }}</a>
-{% endif %}
-{% endif %}
 
 <h3 id='final' style='margin-top: 60px;'>
    <a href='#final'><i class='fa-solid fa-graduation-cap'></i></a>
