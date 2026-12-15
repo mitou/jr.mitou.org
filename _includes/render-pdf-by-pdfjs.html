@@ -72,6 +72,9 @@
     bottom: 0;
     overflow: hidden;
     line-height: 1.0;
+    /* iOS Safari が文字を自動で大きくすると、文字の層が canvas の文字からずれる */
+    -webkit-text-size-adjust: none;
+    text-size-adjust: none;
     user-select: text;
     -webkit-user-select: text;
     -moz-user-select: text;
@@ -84,6 +87,10 @@
   .text-layer ::selection {
     color: transparent;
     background: rgba(0, 100, 255, 0.25);
+  }
+  /* 行と行の間の改行 (br) は塗らない。塗ると行間に色の帯ができる。 */
+  .text-layer br::selection {
+    background: transparent;
   }
   .text-layer > span {
     color: transparent;
@@ -470,8 +477,17 @@
       // 各 await の後で世代が変わっていたら、その描画は捨てる。
       let renderGeneration = 0;
 
-      // 最後に描いた時の枠の幅。これと今の幅が違えば描き直す (下の ResizeObserver)。
-      let renderedWidth = 0;
+      // 最後に描き終えた時の「枠の幅@devicePixelRatio」。今の値と違えば描き直す (下の onResize)。
+      // 拡大縮小で devicePixelRatio だけが変わった時も、canvas がぼやけないよう描き直す。
+      let renderedKey = '';
+      const currentKey = () => `${pdfContainer.clientWidth}@${window.devicePixelRatio || 1}`;
+
+      // 倍率 1 の時のページの幅。描き直しを待つ間も、文字の層を枠の幅に合わせるのに使う。
+      let pageWidthAtScale1 = 0;
+
+      // 描画中の canvas の処理。同じ canvas に 2 つの render を同時に走らせると PDF.js が例外を
+      // 投げるので、新しく描く前に取り消す。
+      let renderTask = null;
 
       // ページを表示する関数
       async function renderPage(pageNum) {
@@ -496,7 +512,9 @@
         // PDFページの元のサイズ
         const originalViewport = page.getViewport({ scale: 1 });
         const containerWidth = pdfContainer.clientWidth;
-        renderedWidth = containerWidth;
+        // 枠が非表示 (幅 0) の時は倍率が 0 になるので描かない。表示されたら onResize が描く。
+        if (!containerWidth) return;
+        pageWidthAtScale1 = originalViewport.width;
 
         // スケール値を計算（アスペクト比を維持）
         const scale = containerWidth / originalViewport.width;
@@ -504,6 +522,9 @@
           scale: scale,
           rotation: 0 // 回転を明示的に0度に設定
         });
+
+        // 前の描画が残っていれば取り消す (canvas の大きさを変える前に)
+        if (renderTask) renderTask.cancel();
 
         // canvasのピクセルサイズを設定
         const canvas = document.getElementById(`pdf-canvas-${projectId}`);
@@ -532,11 +553,18 @@
         textLayer.style.setProperty('--scale-factor', scale);
 
         // PDFを描画
-        await page.render({
+        renderTask = page.render({
           canvasContext: context,
           viewport: viewport,
           intent: 'display'
-        }).promise;
+        });
+        try {
+          await renderTask.promise;
+        } catch (error) {
+          // 後から始まった描画に取り消された。描き直しはその描画が受け持つ。
+          if (error.name === 'RenderingCancelledException') return;
+          throw error;
+        }
         if (isStale()) return;
 
         // テキストレイヤー
@@ -556,9 +584,7 @@
           container: textLayer,
           viewport,
           textDivs,
-          textContentSource: textContent,
-          renderInteractiveForms: true,
-          enhanceTextSelection: true
+          textContentSource: textContent
         }).promise;
         if (isStale()) return;
 
@@ -637,6 +663,9 @@
 
         // リンク注釈を持たない PDF のために、人が検証した URL をテキストの上に重ねる
         renderKnownLinks(pageNum, textContent.items, textDivs, annotationRects);
+
+        // 最後まで描けた時だけ記録する。途中で捨てた描画を「描いた」ことにすると、描き直されない。
+        renderedKey = `${containerWidth}@${dpr}`;
 
         updatePageInfo();
       }
@@ -755,14 +784,23 @@
       // 固定される。ウィンドウのリサイズだけを見ていると、読み込み中のレイアウトの変化などで
       // 枠の幅だけが変わった時に描き直されず、文字の層が canvas より小さいまま残る
       // (文字を選ぶと、選択範囲が PDF の文字から左上へずれる)。
+      // 拡大縮小 (devicePixelRatio の変化) は枠の幅を変えないことがあるので、window の resize も見る。
       let resizeTimeout;
-      new ResizeObserver(() => {
-        if (pdfContainer.clientWidth === renderedWidth) return;
+      const onResize = () => {
+        const width = pdfContainer.clientWidth;
+        if (!width || currentKey() === renderedKey) return;
+
+        // 文字の層は大きさ・文字の大きさを var(--scale-factor) で、位置を割合で決めている
+        // (PDF.js 3.11)。先に変数だけ更新すれば、描き直しを待つ間も canvas と重なる。
+        if (pageWidthAtScale1) {
+          textLayer.style.setProperty('--scale-factor', width / pageWidthAtScale1);
+        }
+
         clearTimeout(resizeTimeout);
-        resizeTimeout = setTimeout(async () => {
-          await renderPage(currentPage);
-        }, 250);
-      }).observe(pdfContainer);
+        resizeTimeout = setTimeout(() => renderPage(currentPage), 250);
+      };
+      new ResizeObserver(onResize).observe(pdfContainer);
+      window.addEventListener('resize', onResize);
 
       // コンポーネントのクリーンアップ
       window.addEventListener('unload', () => {
