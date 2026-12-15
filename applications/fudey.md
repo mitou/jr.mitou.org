@@ -39,10 +39,10 @@ thumbnail: /assets/img/projects/2025/fudey.webp
 
 <nav>
   <p class='nav prev'>
-    <a href='abecobe' title='abecobe - シンプルかつ難しいパズルゲーム'>
+    <a href='harmonic_seam' title='HarmonicSeam - インタラクティブ音楽のための西洋音楽理論に基づく論理検証エンジン'>
       &larr; {{ translations.navPrev[lang] }} 前の提案書
       <br>
-      abecobe - シンプルかつ難しいパズルゲーム
+      HarmonicSeam - インタラクティブ音楽のための西...
     </a>
   </p>
 

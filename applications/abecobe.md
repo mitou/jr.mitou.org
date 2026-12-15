@@ -47,10 +47,10 @@ thumbnail: /assets/img/projects/2019/abecobe.webp
   </p>
 
   <p class='nav next'>
-    <a href='fudey' title='Fudey - Sensory Calligraphy'>
+    <a href='harmonic_seam' title='HarmonicSeam - インタラクティブ音楽のための西洋音楽理論に基づく論理検証エンジン'>
       次の提案書 {{ translations.navNext[lang] }} &rarr;
       <br>
-      Fudey - Sensory Calligraphy
+      HarmonicSeam - インタラクティブ音楽のための西...
     </a>
   </p>
 </nav>

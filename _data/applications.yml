@@ -8,6 +8,8 @@
 # 提案書サンプルの生成コマンド
 # bundle exec rake upsert_project_samples_by_data
 
+- project_id: harmonic_seam
+  type: sample
 - project_id: fudey
   type: sample
 - project_id: uminavi
