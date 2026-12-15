@@ -78,6 +78,13 @@
     -ms-user-select: text;
     z-index: 10;
   }
+  /* 文字の層は、canvas に描いた文字の上に重ねた透明な文字。選んだ時も文字は透明のまま、
+     背景だけを塗る (PDF.js のビューアと同じ)。文字に色が付くと、canvas の文字と
+     フォントの違う文字が二重に見えて読みにくい。 */
+  .text-layer ::selection {
+    color: transparent;
+    background: rgba(0, 100, 255, 0.25);
+  }
   .text-layer > span {
     color: transparent;
     position: absolute;
@@ -463,6 +470,9 @@
       // 各 await の後で世代が変わっていたら、その描画は捨てる。
       let renderGeneration = 0;
 
+      // 最後に描いた時の枠の幅。これと今の幅が違えば描き直す (下の ResizeObserver)。
+      let renderedWidth = 0;
+
       // ページを表示する関数
       async function renderPage(pageNum) {
         // ページ番号の範囲チェック
@@ -486,6 +496,7 @@
         // PDFページの元のサイズ
         const originalViewport = page.getViewport({ scale: 1 });
         const containerWidth = pdfContainer.clientWidth;
+        renderedWidth = containerWidth;
 
         // スケール値を計算（アスペクト比を維持）
         const scale = containerWidth / originalViewport.width;
@@ -738,14 +749,20 @@
         }
       });
 
-      // ウィンドウのリサイズ時にPDFを再描画
+      // 枠の幅が変わったら PDF を描き直す。
+      //
+      // canvas は CSS (width: 100%) で枠の幅まで伸び縮みするが、文字の層は描いた時の幅で
+      // 固定される。ウィンドウのリサイズだけを見ていると、読み込み中のレイアウトの変化などで
+      // 枠の幅だけが変わった時に描き直されず、文字の層が canvas より小さいまま残る
+      // (文字を選ぶと、選択範囲が PDF の文字から左上へずれる)。
       let resizeTimeout;
-      window.addEventListener('resize', () => {
+      new ResizeObserver(() => {
+        if (pdfContainer.clientWidth === renderedWidth) return;
         clearTimeout(resizeTimeout);
         resizeTimeout = setTimeout(async () => {
           await renderPage(currentPage);
         }, 250);
-      });
+      }).observe(pdfContainer);
 
       // コンポーネントのクリーンアップ
       window.addEventListener('unload', () => {
