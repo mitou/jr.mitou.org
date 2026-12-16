@@ -9,12 +9,27 @@ thumbnail: /assets/img/projects/2022/noxicel.webp
 
 {% assign pj = site.data.projects | where_exp: "pj", "pj.id == 'noxicel'" | first %}
 
-<p class='sample-nav-top'>
-  <a href='mer' title='Mer - 多機能電子リコーダー'>&larr; 前の提案書</a>
-  <a href='flight_fit_vr' title='-Flight Fit VR- 「飛行」をテーマに仮想空間で身体を鍛えるVR作品'>次の提案書 &rarr;</a>
-</p>
+<nav class='top'>
+  <p class='nav prev'>
+    <a href='mer' title='Mer - 多機能電子リコーダー'>
+      &larr; 前の提案書
+      <span class='nav-title'><br>Mer - 多機能電子リコーダー</span>
+    </a>
+  </p>
 
-<p style='padding: 30px 0px 10px;'>{{ page.description }}</p>
+  <p class='nav toc'>
+    <a href='/applications#sample'>一覧に戻る</a>
+  </p>
+
+  <p class='nav next'>
+    <a href='flight_fit_vr' title='-Flight Fit VR- 「飛行」をテーマに仮想空間で身体を鍛えるVR作品'>
+      次の提案書 &rarr;
+      <span class='nav-title'><br>-Flight Fit VR- 「飛行」をテーマに仮想空間で...</span>
+    </a>
+  </p>
+</nav>
+
+<p style='padding: 50px 0px 10px;'>{{ page.description }}</p>
 
 <div class='flex'>
   <a class="button" href="/applications#sample">サンプル一覧に戻る</a>
@@ -46,16 +61,18 @@ thumbnail: /assets/img/projects/2022/noxicel.webp
   <p class='nav prev'>
     <a href='mer' title='Mer - 多機能電子リコーダー'>
       &larr; 前の提案書
-      <br>
-      Mer - 多機能電子リコーダー
+      <span class='nav-title'><br>Mer - 多機能電子リコーダー</span>
     </a>
+  </p>
+
+  <p class='nav toc'>
+    <a href='/applications#sample'>一覧に戻る</a>
   </p>
 
   <p class='nav next'>
     <a href='flight_fit_vr' title='-Flight Fit VR- 「飛行」をテーマに仮想空間で身体を鍛えるVR作品'>
       次の提案書 &rarr;
-      <br>
-      -Flight Fit VR- 「飛行」をテーマに仮想空間で...
+      <span class='nav-title'><br>-Flight Fit VR- 「飛行」をテーマに仮想空間で...</span>
     </a>
   </p>
 </nav>

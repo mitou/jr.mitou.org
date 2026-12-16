@@ -21,6 +21,28 @@ project_samples.each_with_index do |project, index|
   prev_project  = project_samples.rotate(project_index - 1).first
   next_project  = project_samples.rotate(project_index + 1).first
 
+  sample_nav = <<~SAMPLE_NAV.chomp
+    <nav>
+      <p class='nav prev'>
+        <a href='#{prev_project[:id]}' title='#{CGI.escapeHTML prev_project[:title]}'>
+          &larr; 前の提案書
+          <span class='nav-title'><br>#{ prev_project[:title].truncate(TRUNCATE_LENGTH) }</span>
+        </a>
+      </p>
+
+      <p class='nav toc'>
+        <a href='/applications#sample'>一覧に戻る</a>
+      </p>
+
+      <p class='nav next'>
+        <a href='#{next_project[:id]}' title='#{CGI.escapeHTML next_project[:title]}'>
+          次の提案書 &rarr;
+          <span class='nav-title'><br>#{ next_project[:title].truncate(TRUNCATE_LENGTH) }</span>
+        </a>
+      </p>
+    </nav>
+  SAMPLE_NAV
+
   sample_path = "./applications/#{project[:id]}.md"
   sample_page = <<~PROJECT_SAMPLE_PAGE
     ---
@@ -34,12 +56,9 @@ project_samples.each_with_index do |project, index|
 
     {% assign pj = site.data.projects | where_exp: "pj", "pj.id == '#{project[:id]}'" | first %}
 
-    <p class='sample-nav-top'>
-      <a href='#{prev_project[:id]}' title='#{CGI.escapeHTML prev_project[:title]}'>&larr; 前の提案書</a>
-      <a href='#{next_project[:id]}' title='#{CGI.escapeHTML next_project[:title]}'>次の提案書 &rarr;</a>
-    </p>
+    #{sample_nav.sub("<nav>", "<nav class='top'>")}
 
-    <p style='padding: 30px 0px 10px;'>{{ page.description }}</p>
+    <p style='padding: 50px 0px 10px;'>{{ page.description }}</p>
 
     <div class='flex'>
       <a class="button" href="/applications#sample">サンプル一覧に戻る</a>
@@ -67,23 +86,7 @@ project_samples.each_with_index do |project, index|
       <a class="button" href='https://twitter.com/intent/tweet?text=提案書サンプル%20-%20#{CGI.escapeHTML project[:title]}&hashtags=未踏ジュニア&url={{ site.url }}/applications/{{ pj.id }}&lang=ja&related=mitoujr'>ツイートする</a>
     </div>
 
-    <nav>
-      <p class='nav prev'>
-        <a href='#{prev_project[:id]}' title='#{CGI.escapeHTML prev_project[:title]}'>
-          &larr; 前の提案書
-          <br>
-          #{ prev_project[:title].truncate(TRUNCATE_LENGTH) }
-        </a>
-      </p>
-
-      <p class='nav next'>
-        <a href='#{next_project[:id]}' title='#{CGI.escapeHTML next_project[:title]}'>
-          次の提案書 &rarr;
-          <br>
-          #{ next_project[:title].truncate(TRUNCATE_LENGTH) }
-        </a>
-      </p>
-    </nav>
+    #{sample_nav}
   PROJECT_SAMPLE_PAGE
 
   #puts sample_page

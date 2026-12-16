@@ -9,12 +9,27 @@ thumbnail: /assets/img/projects/2020/visible.webp
 
 {% assign pj = site.data.projects | where_exp: "pj", "pj.id == 'visible'" | first %}
 
-<p class='sample-nav-top'>
-  <a href='flight_fit_vr' title='-Flight Fit VR- 「飛行」をテーマに仮想空間で身体を鍛えるVR作品'>&larr; 前の提案書</a>
-  <a href='det_exploit' title='DetExploit - Windows用OSS脆弱性スキャナー'>次の提案書 &rarr;</a>
-</p>
+<nav class='top'>
+  <p class='nav prev'>
+    <a href='flight_fit_vr' title='-Flight Fit VR- 「飛行」をテーマに仮想空間で身体を鍛えるVR作品'>
+      &larr; 前の提案書
+      <span class='nav-title'><br>-Flight Fit VR- 「飛行」をテーマに仮想空間で...</span>
+    </a>
+  </p>
 
-<p style='padding: 30px 0px 10px;'>{{ page.description }}</p>
+  <p class='nav toc'>
+    <a href='/applications#sample'>一覧に戻る</a>
+  </p>
+
+  <p class='nav next'>
+    <a href='det_exploit' title='DetExploit - Windows用OSS脆弱性スキャナー'>
+      次の提案書 &rarr;
+      <span class='nav-title'><br>DetExploit - Windows用OSS脆弱性スキャナー</span>
+    </a>
+  </p>
+</nav>
+
+<p style='padding: 50px 0px 10px;'>{{ page.description }}</p>
 
 <div class='flex'>
   <a class="button" href="/applications#sample">サンプル一覧に戻る</a>
@@ -46,16 +61,18 @@ thumbnail: /assets/img/projects/2020/visible.webp
   <p class='nav prev'>
     <a href='flight_fit_vr' title='-Flight Fit VR- 「飛行」をテーマに仮想空間で身体を鍛えるVR作品'>
       &larr; 前の提案書
-      <br>
-      -Flight Fit VR- 「飛行」をテーマに仮想空間で...
+      <span class='nav-title'><br>-Flight Fit VR- 「飛行」をテーマに仮想空間で...</span>
     </a>
+  </p>
+
+  <p class='nav toc'>
+    <a href='/applications#sample'>一覧に戻る</a>
   </p>
 
   <p class='nav next'>
     <a href='det_exploit' title='DetExploit - Windows用OSS脆弱性スキャナー'>
       次の提案書 &rarr;
-      <br>
-      DetExploit - Windows用OSS脆弱性スキャナー
+      <span class='nav-title'><br>DetExploit - Windows用OSS脆弱性スキャナー</span>
     </a>
   </p>
 </nav>

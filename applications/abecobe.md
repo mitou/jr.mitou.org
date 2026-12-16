@@ -9,12 +9,27 @@ thumbnail: /assets/img/projects/2019/abecobe.webp
 
 {% assign pj = site.data.projects | where_exp: "pj", "pj.id == 'abecobe'" | first %}
 
-<p class='sample-nav-top'>
-  <a href='amoyo' title='編模様 (あもーよ) イラスト手編み支援アプリ'>&larr; 前の提案書</a>
-  <a href='harmonic_seam' title='HarmonicSeam - インタラクティブ音楽のための西洋音楽理論に基づく論理検証エンジン'>次の提案書 &rarr;</a>
-</p>
+<nav class='top'>
+  <p class='nav prev'>
+    <a href='amoyo' title='編模様 (あもーよ) イラスト手編み支援アプリ'>
+      &larr; 前の提案書
+      <span class='nav-title'><br>編模様 (あもーよ) イラスト手編み支援アプリ</span>
+    </a>
+  </p>
 
-<p style='padding: 30px 0px 10px;'>{{ page.description }}</p>
+  <p class='nav toc'>
+    <a href='/applications#sample'>一覧に戻る</a>
+  </p>
+
+  <p class='nav next'>
+    <a href='harmonic_seam' title='HarmonicSeam - インタラクティブ音楽のための西洋音楽理論に基づく論理検証エンジン'>
+      次の提案書 &rarr;
+      <span class='nav-title'><br>HarmonicSeam - インタラクティブ音楽のための西...</span>
+    </a>
+  </p>
+</nav>
+
+<p style='padding: 50px 0px 10px;'>{{ page.description }}</p>
 
 <div class='flex'>
   <a class="button" href="/applications#sample">サンプル一覧に戻る</a>
@@ -46,16 +61,18 @@ thumbnail: /assets/img/projects/2019/abecobe.webp
   <p class='nav prev'>
     <a href='amoyo' title='編模様 (あもーよ) イラスト手編み支援アプリ'>
       &larr; 前の提案書
-      <br>
-      編模様 (あもーよ) イラスト手編み支援アプリ
+      <span class='nav-title'><br>編模様 (あもーよ) イラスト手編み支援アプリ</span>
     </a>
+  </p>
+
+  <p class='nav toc'>
+    <a href='/applications#sample'>一覧に戻る</a>
   </p>
 
   <p class='nav next'>
     <a href='harmonic_seam' title='HarmonicSeam - インタラクティブ音楽のための西洋音楽理論に基づく論理検証エンジン'>
       次の提案書 &rarr;
-      <br>
-      HarmonicSeam - インタラクティブ音楽のための西...
+      <span class='nav-title'><br>HarmonicSeam - インタラクティブ音楽のための西...</span>
     </a>
   </p>
 </nav>

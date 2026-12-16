@@ -9,12 +9,27 @@ thumbnail: /assets/img/projects/2025/fudey.webp
 
 {% assign pj = site.data.projects | where_exp: "pj", "pj.id == 'fudey'" | first %}
 
-<p class='sample-nav-top'>
-  <a href='harmonic_seam' title='HarmonicSeam - インタラクティブ音楽のための西洋音楽理論に基づく論理検証エンジン'>&larr; 前の提案書</a>
-  <a href='uminavi' title='UmiNavi — 個人開発者のための水中ドローン向け自己位置推定システム'>次の提案書 &rarr;</a>
-</p>
+<nav class='top'>
+  <p class='nav prev'>
+    <a href='harmonic_seam' title='HarmonicSeam - インタラクティブ音楽のための西洋音楽理論に基づく論理検証エンジン'>
+      &larr; 前の提案書
+      <span class='nav-title'><br>HarmonicSeam - インタラクティブ音楽のための西...</span>
+    </a>
+  </p>
 
-<p style='padding: 30px 0px 10px;'>{{ page.description }}</p>
+  <p class='nav toc'>
+    <a href='/applications#sample'>一覧に戻る</a>
+  </p>
+
+  <p class='nav next'>
+    <a href='uminavi' title='UmiNavi — 個人開発者のための水中ドローン向け自己位置推定システム'>
+      次の提案書 &rarr;
+      <span class='nav-title'><br>UmiNavi — 個人開発者のための水中ドローン向け自己位...</span>
+    </a>
+  </p>
+</nav>
+
+<p style='padding: 50px 0px 10px;'>{{ page.description }}</p>
 
 <div class='flex'>
   <a class="button" href="/applications#sample">サンプル一覧に戻る</a>
@@ -46,16 +61,18 @@ thumbnail: /assets/img/projects/2025/fudey.webp
   <p class='nav prev'>
     <a href='harmonic_seam' title='HarmonicSeam - インタラクティブ音楽のための西洋音楽理論に基づく論理検証エンジン'>
       &larr; 前の提案書
-      <br>
-      HarmonicSeam - インタラクティブ音楽のための西...
+      <span class='nav-title'><br>HarmonicSeam - インタラクティブ音楽のための西...</span>
     </a>
+  </p>
+
+  <p class='nav toc'>
+    <a href='/applications#sample'>一覧に戻る</a>
   </p>
 
   <p class='nav next'>
     <a href='uminavi' title='UmiNavi — 個人開発者のための水中ドローン向け自己位置推定システム'>
       次の提案書 &rarr;
-      <br>
-      UmiNavi — 個人開発者のための水中ドローン向け自己位...
+      <span class='nav-title'><br>UmiNavi — 個人開発者のための水中ドローン向け自己位...</span>
     </a>
   </p>
 </nav>

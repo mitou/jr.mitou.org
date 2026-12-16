@@ -519,18 +519,16 @@ footer{
     padding: 10px 10px;
     margin-top: 100px;
     background-color: $main-color;
+    &.top { margin-top: 30px; }
+    .nav-title {
+      color: white;
+      @media screen and (max-width:$phone-width) { display: none; }
+    }
     .prev { display: table-cell; color: white; text-align: left;   }
-    .toc  { display: table-cell; color: white; text-align: center; }
+    .toc  { display: table-cell; color: white; text-align: center; vertical-align: middle; white-space: nowrap; }
     .next { display: table-cell; color: white; text-align: right;  }
     a:link, .nav a:visited { color: white; }
   }
-}
-
-.sample-nav-top{
-  display: flex;
-  justify-content: space-between;
-  margin: 30px 0 0;
-  font-size: 80%;
 }
 
 .tips{

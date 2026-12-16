@@ -9,12 +9,27 @@ thumbnail: /assets/img/projects/2025/uminavi.webp
 
 {% assign pj = site.data.projects | where_exp: "pj", "pj.id == 'uminavi'" | first %}
 
-<p class='sample-nav-top'>
-  <a href='fudey' title='Fudey - Sensory Calligraphy'>&larr; 前の提案書</a>
-  <a href='jellyfish_alert' title='クラゲアラート - 毒クラゲ漂着監視のためのエッジAIシステム'>次の提案書 &rarr;</a>
-</p>
+<nav class='top'>
+  <p class='nav prev'>
+    <a href='fudey' title='Fudey - Sensory Calligraphy'>
+      &larr; 前の提案書
+      <span class='nav-title'><br>Fudey - Sensory Calligraphy</span>
+    </a>
+  </p>
 
-<p style='padding: 30px 0px 10px;'>{{ page.description }}</p>
+  <p class='nav toc'>
+    <a href='/applications#sample'>一覧に戻る</a>
+  </p>
+
+  <p class='nav next'>
+    <a href='jellyfish_alert' title='クラゲアラート - 毒クラゲ漂着監視のためのエッジAIシステム'>
+      次の提案書 &rarr;
+      <span class='nav-title'><br>クラゲアラート - 毒クラゲ漂着監視のためのエッジAIシステム</span>
+    </a>
+  </p>
+</nav>
+
+<p style='padding: 50px 0px 10px;'>{{ page.description }}</p>
 
 <div class='flex'>
   <a class="button" href="/applications#sample">サンプル一覧に戻る</a>
@@ -46,16 +61,18 @@ thumbnail: /assets/img/projects/2025/uminavi.webp
   <p class='nav prev'>
     <a href='fudey' title='Fudey - Sensory Calligraphy'>
       &larr; 前の提案書
-      <br>
-      Fudey - Sensory Calligraphy
+      <span class='nav-title'><br>Fudey - Sensory Calligraphy</span>
     </a>
+  </p>
+
+  <p class='nav toc'>
+    <a href='/applications#sample'>一覧に戻る</a>
   </p>
 
   <p class='nav next'>
     <a href='jellyfish_alert' title='クラゲアラート - 毒クラゲ漂着監視のためのエッジAIシステム'>
       次の提案書 &rarr;
-      <br>
-      クラゲアラート - 毒クラゲ漂着監視のためのエッジAIシステム
+      <span class='nav-title'><br>クラゲアラート - 毒クラゲ漂着監視のためのエッジAIシステム</span>
     </a>
   </p>
 </nav>
