@@ -31,11 +31,11 @@ thumbnail: /assets/img/projects/2022/noxicel.webp
 
 <p style='padding: 50px 0px 10px;'>{{ page.description }}</p>
 
+{% include render-pdf.html project_id=pj.id %}
+
 <div class='flex'>
   <a class="button" href="/applications/{{ pj.id }}.pdf">PDF で見る</a>
 </div>
-
-{% include render-pdf.html project_id=pj.id %}
 
 <div class='note' style='margin: 30px auto 50px;'><small>上記の提案書の状態から、約半年間の支援を得た結果が下記の<a href='#final'>成果報告会での発表</a>となります。<br><br><img src="/assets/img/schedule_sample.webp" alt="提案書サンプルの状態" loading="lazy"></small></div>
 
