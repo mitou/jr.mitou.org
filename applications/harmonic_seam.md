@@ -9,7 +9,12 @@ thumbnail: /assets/img/projects/2026/harmonic_seam.webp
 
 {% assign pj = site.data.projects | where_exp: "pj", "pj.id == 'harmonic_seam'" | first %}
 
-<p style='padding: 50px 0px 10px;'>{{ page.description }}</p>
+<p class='sample-nav-top'>
+  <a href='abecobe' title='abecobe - シンプルかつ難しいパズルゲーム'>&larr; 前の提案書</a>
+  <a href='fudey' title='Fudey - Sensory Calligraphy'>次の提案書 &rarr;</a>
+</p>
+
+<p style='padding: 30px 0px 10px;'>{{ page.description }}</p>
 
 <div class='flex'>
   <a class="button" href="/applications#sample">サンプル一覧に戻る</a>

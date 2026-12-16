@@ -9,7 +9,12 @@ thumbnail: /assets/img/projects/2024/jellyfish_alert.webp
 
 {% assign pj = site.data.projects | where_exp: "pj", "pj.id == 'jellyfish_alert'" | first %}
 
-<p style='padding: 50px 0px 10px;'>{{ page.description }}</p>
+<p class='sample-nav-top'>
+  <a href='uminavi' title='UmiNavi — 個人開発者のための水中ドローン向け自己位置推定システム'>&larr; 前の提案書</a>
+  <a href='tactica_note' title='TacticaNote - 育成年代の選手の言語化をサポートするサッカーノート'>次の提案書 &rarr;</a>
+</p>
+
+<p style='padding: 30px 0px 10px;'>{{ page.description }}</p>
 
 <div class='flex'>
   <a class="button" href="/applications#sample">サンプル一覧に戻る</a>

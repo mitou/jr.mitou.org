@@ -34,7 +34,12 @@ project_samples.each_with_index do |project, index|
 
     {% assign pj = site.data.projects | where_exp: "pj", "pj.id == '#{project[:id]}'" | first %}
 
-    <p style='padding: 50px 0px 10px;'>{{ page.description }}</p>
+    <p class='sample-nav-top'>
+      <a href='#{prev_project[:id]}' title='#{CGI.escapeHTML prev_project[:title]}'>&larr; 前の提案書</a>
+      <a href='#{next_project[:id]}' title='#{CGI.escapeHTML next_project[:title]}'>次の提案書 &rarr;</a>
+    </p>
+
+    <p style='padding: 30px 0px 10px;'>{{ page.description }}</p>
 
     <div class='flex'>
       <a class="button" href="/applications#sample">サンプル一覧に戻る</a>

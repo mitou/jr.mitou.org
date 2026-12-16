@@ -9,7 +9,12 @@ thumbnail: /assets/img/projects/2020/mer.webp
 
 {% assign pj = site.data.projects | where_exp: "pj", "pj.id == 'mer'" | first %}
 
-<p style='padding: 50px 0px 10px;'>{{ page.description }}</p>
+<p class='sample-nav-top'>
+  <a href='a9n' title='A9N: HALを用いて移植容易性を実現するマイクロカーネル'>&larr; 前の提案書</a>
+  <a href='noxicel' title='Noxicel - 英作文とAIを用いた英単語学習アプリ'>次の提案書 &rarr;</a>
+</p>
+
+<p style='padding: 30px 0px 10px;'>{{ page.description }}</p>
 
 <div class='flex'>
   <a class="button" href="/applications#sample">サンプル一覧に戻る</a>

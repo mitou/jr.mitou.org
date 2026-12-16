@@ -9,7 +9,12 @@ thumbnail: /assets/img/projects/2022/noxicel.webp
 
 {% assign pj = site.data.projects | where_exp: "pj", "pj.id == 'noxicel'" | first %}
 
-<p style='padding: 50px 0px 10px;'>{{ page.description }}</p>
+<p class='sample-nav-top'>
+  <a href='mer' title='Mer - 多機能電子リコーダー'>&larr; 前の提案書</a>
+  <a href='flight_fit_vr' title='-Flight Fit VR- 「飛行」をテーマに仮想空間で身体を鍛えるVR作品'>次の提案書 &rarr;</a>
+</p>
+
+<p style='padding: 30px 0px 10px;'>{{ page.description }}</p>
 
 <div class='flex'>
   <a class="button" href="/applications#sample">サンプル一覧に戻る</a>

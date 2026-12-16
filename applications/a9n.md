@@ -9,7 +9,12 @@ thumbnail: /assets/img/projects/2023/a9n.webp
 
 {% assign pj = site.data.projects | where_exp: "pj", "pj.id == 'a9n'" | first %}
 
-<p style='padding: 50px 0px 10px;'>{{ page.description }}</p>
+<p class='sample-nav-top'>
+  <a href='niwangojs' title='niwango.js - 動画のコメントでプログラミング可能なニワン語の実行エンジン'>&larr; 前の提案書</a>
+  <a href='mer' title='Mer - 多機能電子リコーダー'>次の提案書 &rarr;</a>
+</p>
+
+<p style='padding: 30px 0px 10px;'>{{ page.description }}</p>
 
 <div class='flex'>
   <a class="button" href="/applications#sample">サンプル一覧に戻る</a>

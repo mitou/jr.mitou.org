@@ -526,6 +526,13 @@ footer{
   }
 }
 
+.sample-nav-top{
+  display: flex;
+  justify-content: space-between;
+  margin: 30px 0 0;
+  font-size: 80%;
+}
+
 .tips{
   border: dotted 5px $main-color;
   border-radius: 8px;

@@ -9,7 +9,12 @@ thumbnail: /assets/img/projects/2023/niwangojs.webp
 
 {% assign pj = site.data.projects | where_exp: "pj", "pj.id == 'niwangojs'" | first %}
 
-<p style='padding: 50px 0px 10px;'>{{ page.description }}</p>
+<p class='sample-nav-top'>
+  <a href='tactica_note' title='TacticaNote - 育成年代の選手の言語化をサポートするサッカーノート'>&larr; 前の提案書</a>
+  <a href='a9n' title='A9N: HALを用いて移植容易性を実現するマイクロカーネル'>次の提案書 &rarr;</a>
+</p>
+
+<p style='padding: 30px 0px 10px;'>{{ page.description }}</p>
 
 <div class='flex'>
   <a class="button" href="/applications#sample">サンプル一覧に戻る</a>

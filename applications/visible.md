@@ -9,7 +9,12 @@ thumbnail: /assets/img/projects/2020/visible.webp
 
 {% assign pj = site.data.projects | where_exp: "pj", "pj.id == 'visible'" | first %}
 
-<p style='padding: 50px 0px 10px;'>{{ page.description }}</p>
+<p class='sample-nav-top'>
+  <a href='flight_fit_vr' title='-Flight Fit VR- 「飛行」をテーマに仮想空間で身体を鍛えるVR作品'>&larr; 前の提案書</a>
+  <a href='det_exploit' title='DetExploit - Windows用OSS脆弱性スキャナー'>次の提案書 &rarr;</a>
+</p>
+
+<p style='padding: 30px 0px 10px;'>{{ page.description }}</p>
 
 <div class='flex'>
   <a class="button" href="/applications#sample">サンプル一覧に戻る</a>
