@@ -32,7 +32,6 @@ thumbnail: /assets/img/projects/2024/jellyfish_alert.webp
 <p style='padding: 50px 0px 10px;'>{{ page.description }}</p>
 
 <div class='flex'>
-  <a class="button" href="/applications#sample">サンプル一覧に戻る</a>
   <a class="button" href="/applications/{{ pj.id }}.pdf">PDF で見る</a>
 </div>
 
@@ -53,7 +52,6 @@ thumbnail: /assets/img/projects/2024/jellyfish_alert.webp
 <p  style='margin-top: 40px;'>{{ pj.description }}</p>
 
 <div class='flex'>
-  <a class="button" href="/applications#sample">サンプル一覧に戻る</a>
   <a class="button" href='https://twitter.com/intent/tweet?text=提案書サンプル%20-%20クラゲアラート - 毒クラゲ漂着監視のためのエッジAIシステム&hashtags=未踏ジュニア&url={{ site.url }}/applications/{{ pj.id }}&lang=ja&related=mitoujr'>ツイートする</a>
 </div>
 
