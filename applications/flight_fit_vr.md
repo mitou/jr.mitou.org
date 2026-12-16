@@ -9,6 +9,26 @@ thumbnail: /assets/img/projects/2020/flight_fit_vr.webp
 
 {% assign pj = site.data.projects | where_exp: "pj", "pj.id == 'flight_fit_vr'" | first %}
 
+<nav class='top'>
+  <p class='nav prev'>
+    <a href='noxicel' title='Noxicel - 英作文とAIを用いた英単語学習アプリ'>
+      &larr; 前の提案書
+      <span class='nav-title'><br>Noxicel - 英作文とAIを用いた英単語学習アプリ</span>
+    </a>
+  </p>
+
+  <p class='nav toc'>
+    <a href='/applications#sample'>一覧に戻る</a>
+  </p>
+
+  <p class='nav next'>
+    <a href='visible' title='Visible ─ Webアクセシビリティー診断 &amp; 修正提案ツール'>
+      次の提案書 &rarr;
+      <span class='nav-title'><br>Visible ─ Webアクセシビリティー診断 & 修正提...</span>
+    </a>
+  </p>
+</nav>
+
 <p style='padding: 50px 0px 10px;'>{{ page.description }}</p>
 
 <div class='flex'>
@@ -41,16 +61,18 @@ thumbnail: /assets/img/projects/2020/flight_fit_vr.webp
   <p class='nav prev'>
     <a href='noxicel' title='Noxicel - 英作文とAIを用いた英単語学習アプリ'>
       &larr; 前の提案書
-      <br>
-      Noxicel - 英作文とAIを用いた英単語学習アプリ
+      <span class='nav-title'><br>Noxicel - 英作文とAIを用いた英単語学習アプリ</span>
     </a>
+  </p>
+
+  <p class='nav toc'>
+    <a href='/applications#sample'>一覧に戻る</a>
   </p>
 
   <p class='nav next'>
     <a href='visible' title='Visible ─ Webアクセシビリティー診断 &amp; 修正提案ツール'>
       次の提案書 &rarr;
-      <br>
-      Visible ─ Webアクセシビリティー診断 & 修正提...
+      <span class='nav-title'><br>Visible ─ Webアクセシビリティー診断 & 修正提...</span>
     </a>
   </p>
 </nav>

@@ -9,6 +9,26 @@ thumbnail: /assets/img/projects/2024/jellyfish_alert.webp
 
 {% assign pj = site.data.projects | where_exp: "pj", "pj.id == 'jellyfish_alert'" | first %}
 
+<nav class='top'>
+  <p class='nav prev'>
+    <a href='uminavi' title='UmiNavi — 個人開発者のための水中ドローン向け自己位置推定システム'>
+      &larr; 前の提案書
+      <span class='nav-title'><br>UmiNavi — 個人開発者のための水中ドローン向け自己位...</span>
+    </a>
+  </p>
+
+  <p class='nav toc'>
+    <a href='/applications#sample'>一覧に戻る</a>
+  </p>
+
+  <p class='nav next'>
+    <a href='tactica_note' title='TacticaNote - 育成年代の選手の言語化をサポートするサッカーノート'>
+      次の提案書 &rarr;
+      <span class='nav-title'><br>TacticaNote - 育成年代の選手の言語化をサポート...</span>
+    </a>
+  </p>
+</nav>
+
 <p style='padding: 50px 0px 10px;'>{{ page.description }}</p>
 
 <div class='flex'>
@@ -41,16 +61,18 @@ thumbnail: /assets/img/projects/2024/jellyfish_alert.webp
   <p class='nav prev'>
     <a href='uminavi' title='UmiNavi — 個人開発者のための水中ドローン向け自己位置推定システム'>
       &larr; 前の提案書
-      <br>
-      UmiNavi — 個人開発者のための水中ドローン向け自己位...
+      <span class='nav-title'><br>UmiNavi — 個人開発者のための水中ドローン向け自己位...</span>
     </a>
+  </p>
+
+  <p class='nav toc'>
+    <a href='/applications#sample'>一覧に戻る</a>
   </p>
 
   <p class='nav next'>
     <a href='tactica_note' title='TacticaNote - 育成年代の選手の言語化をサポートするサッカーノート'>
       次の提案書 &rarr;
-      <br>
-      TacticaNote - 育成年代の選手の言語化をサポート...
+      <span class='nav-title'><br>TacticaNote - 育成年代の選手の言語化をサポート...</span>
     </a>
   </p>
 </nav>

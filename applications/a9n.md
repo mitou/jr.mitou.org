@@ -9,6 +9,26 @@ thumbnail: /assets/img/projects/2023/a9n.webp
 
 {% assign pj = site.data.projects | where_exp: "pj", "pj.id == 'a9n'" | first %}
 
+<nav class='top'>
+  <p class='nav prev'>
+    <a href='niwangojs' title='niwango.js - 動画のコメントでプログラミング可能なニワン語の実行エンジン'>
+      &larr; 前の提案書
+      <span class='nav-title'><br>niwango.js - 動画のコメントでプログラミング可能...</span>
+    </a>
+  </p>
+
+  <p class='nav toc'>
+    <a href='/applications#sample'>一覧に戻る</a>
+  </p>
+
+  <p class='nav next'>
+    <a href='mer' title='Mer - 多機能電子リコーダー'>
+      次の提案書 &rarr;
+      <span class='nav-title'><br>Mer - 多機能電子リコーダー</span>
+    </a>
+  </p>
+</nav>
+
 <p style='padding: 50px 0px 10px;'>{{ page.description }}</p>
 
 <div class='flex'>
@@ -41,16 +61,18 @@ thumbnail: /assets/img/projects/2023/a9n.webp
   <p class='nav prev'>
     <a href='niwangojs' title='niwango.js - 動画のコメントでプログラミング可能なニワン語の実行エンジン'>
       &larr; 前の提案書
-      <br>
-      niwango.js - 動画のコメントでプログラミング可能...
+      <span class='nav-title'><br>niwango.js - 動画のコメントでプログラミング可能...</span>
     </a>
+  </p>
+
+  <p class='nav toc'>
+    <a href='/applications#sample'>一覧に戻る</a>
   </p>
 
   <p class='nav next'>
     <a href='mer' title='Mer - 多機能電子リコーダー'>
       次の提案書 &rarr;
-      <br>
-      Mer - 多機能電子リコーダー
+      <span class='nav-title'><br>Mer - 多機能電子リコーダー</span>
     </a>
   </p>
 </nav>

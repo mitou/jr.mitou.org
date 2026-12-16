@@ -9,6 +9,26 @@ thumbnail: /assets/img/projects/2024/tactica_note.webp
 
 {% assign pj = site.data.projects | where_exp: "pj", "pj.id == 'tactica_note'" | first %}
 
+<nav class='top'>
+  <p class='nav prev'>
+    <a href='jellyfish_alert' title='クラゲアラート - 毒クラゲ漂着監視のためのエッジAIシステム'>
+      &larr; 前の提案書
+      <span class='nav-title'><br>クラゲアラート - 毒クラゲ漂着監視のためのエッジAIシステム</span>
+    </a>
+  </p>
+
+  <p class='nav toc'>
+    <a href='/applications#sample'>一覧に戻る</a>
+  </p>
+
+  <p class='nav next'>
+    <a href='niwangojs' title='niwango.js - 動画のコメントでプログラミング可能なニワン語の実行エンジン'>
+      次の提案書 &rarr;
+      <span class='nav-title'><br>niwango.js - 動画のコメントでプログラミング可能...</span>
+    </a>
+  </p>
+</nav>
+
 <p style='padding: 50px 0px 10px;'>{{ page.description }}</p>
 
 <div class='flex'>
@@ -41,16 +61,18 @@ thumbnail: /assets/img/projects/2024/tactica_note.webp
   <p class='nav prev'>
     <a href='jellyfish_alert' title='クラゲアラート - 毒クラゲ漂着監視のためのエッジAIシステム'>
       &larr; 前の提案書
-      <br>
-      クラゲアラート - 毒クラゲ漂着監視のためのエッジAIシステム
+      <span class='nav-title'><br>クラゲアラート - 毒クラゲ漂着監視のためのエッジAIシステム</span>
     </a>
+  </p>
+
+  <p class='nav toc'>
+    <a href='/applications#sample'>一覧に戻る</a>
   </p>
 
   <p class='nav next'>
     <a href='niwangojs' title='niwango.js - 動画のコメントでプログラミング可能なニワン語の実行エンジン'>
       次の提案書 &rarr;
-      <br>
-      niwango.js - 動画のコメントでプログラミング可能...
+      <span class='nav-title'><br>niwango.js - 動画のコメントでプログラミング可能...</span>
     </a>
   </p>
 </nav>

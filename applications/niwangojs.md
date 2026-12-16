@@ -9,6 +9,26 @@ thumbnail: /assets/img/projects/2023/niwangojs.webp
 
 {% assign pj = site.data.projects | where_exp: "pj", "pj.id == 'niwangojs'" | first %}
 
+<nav class='top'>
+  <p class='nav prev'>
+    <a href='tactica_note' title='TacticaNote - 育成年代の選手の言語化をサポートするサッカーノート'>
+      &larr; 前の提案書
+      <span class='nav-title'><br>TacticaNote - 育成年代の選手の言語化をサポート...</span>
+    </a>
+  </p>
+
+  <p class='nav toc'>
+    <a href='/applications#sample'>一覧に戻る</a>
+  </p>
+
+  <p class='nav next'>
+    <a href='a9n' title='A9N: HALを用いて移植容易性を実現するマイクロカーネル'>
+      次の提案書 &rarr;
+      <span class='nav-title'><br>A9N: HALを用いて移植容易性を実現するマイクロカーネル</span>
+    </a>
+  </p>
+</nav>
+
 <p style='padding: 50px 0px 10px;'>{{ page.description }}</p>
 
 <div class='flex'>
@@ -41,16 +61,18 @@ thumbnail: /assets/img/projects/2023/niwangojs.webp
   <p class='nav prev'>
     <a href='tactica_note' title='TacticaNote - 育成年代の選手の言語化をサポートするサッカーノート'>
       &larr; 前の提案書
-      <br>
-      TacticaNote - 育成年代の選手の言語化をサポート...
+      <span class='nav-title'><br>TacticaNote - 育成年代の選手の言語化をサポート...</span>
     </a>
+  </p>
+
+  <p class='nav toc'>
+    <a href='/applications#sample'>一覧に戻る</a>
   </p>
 
   <p class='nav next'>
     <a href='a9n' title='A9N: HALを用いて移植容易性を実現するマイクロカーネル'>
       次の提案書 &rarr;
-      <br>
-      A9N: HALを用いて移植容易性を実現するマイクロカーネル
+      <span class='nav-title'><br>A9N: HALを用いて移植容易性を実現するマイクロカーネル</span>
     </a>
   </p>
 </nav>

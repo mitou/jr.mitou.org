@@ -9,6 +9,26 @@ thumbnail: /assets/img/projects/2019/amoyo.webp
 
 {% assign pj = site.data.projects | where_exp: "pj", "pj.id == 'amoyo'" | first %}
 
+<nav class='top'>
+  <p class='nav prev'>
+    <a href='det_exploit' title='DetExploit - Windows用OSS脆弱性スキャナー'>
+      &larr; 前の提案書
+      <span class='nav-title'><br>DetExploit - Windows用OSS脆弱性スキャナー</span>
+    </a>
+  </p>
+
+  <p class='nav toc'>
+    <a href='/applications#sample'>一覧に戻る</a>
+  </p>
+
+  <p class='nav next'>
+    <a href='abecobe' title='abecobe - シンプルかつ難しいパズルゲーム'>
+      次の提案書 &rarr;
+      <span class='nav-title'><br>abecobe - シンプルかつ難しいパズルゲーム</span>
+    </a>
+  </p>
+</nav>
+
 <p style='padding: 50px 0px 10px;'>{{ page.description }}</p>
 
 <div class='flex'>
@@ -41,16 +61,18 @@ thumbnail: /assets/img/projects/2019/amoyo.webp
   <p class='nav prev'>
     <a href='det_exploit' title='DetExploit - Windows用OSS脆弱性スキャナー'>
       &larr; 前の提案書
-      <br>
-      DetExploit - Windows用OSS脆弱性スキャナー
+      <span class='nav-title'><br>DetExploit - Windows用OSS脆弱性スキャナー</span>
     </a>
+  </p>
+
+  <p class='nav toc'>
+    <a href='/applications#sample'>一覧に戻る</a>
   </p>
 
   <p class='nav next'>
     <a href='abecobe' title='abecobe - シンプルかつ難しいパズルゲーム'>
       次の提案書 &rarr;
-      <br>
-      abecobe - シンプルかつ難しいパズルゲーム
+      <span class='nav-title'><br>abecobe - シンプルかつ難しいパズルゲーム</span>
     </a>
   </p>
 </nav>

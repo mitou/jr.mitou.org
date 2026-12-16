@@ -9,6 +9,26 @@ thumbnail: /assets/img/projects/2020/mer.webp
 
 {% assign pj = site.data.projects | where_exp: "pj", "pj.id == 'mer'" | first %}
 
+<nav class='top'>
+  <p class='nav prev'>
+    <a href='a9n' title='A9N: HALを用いて移植容易性を実現するマイクロカーネル'>
+      &larr; 前の提案書
+      <span class='nav-title'><br>A9N: HALを用いて移植容易性を実現するマイクロカーネル</span>
+    </a>
+  </p>
+
+  <p class='nav toc'>
+    <a href='/applications#sample'>一覧に戻る</a>
+  </p>
+
+  <p class='nav next'>
+    <a href='noxicel' title='Noxicel - 英作文とAIを用いた英単語学習アプリ'>
+      次の提案書 &rarr;
+      <span class='nav-title'><br>Noxicel - 英作文とAIを用いた英単語学習アプリ</span>
+    </a>
+  </p>
+</nav>
+
 <p style='padding: 50px 0px 10px;'>{{ page.description }}</p>
 
 <div class='flex'>
@@ -41,16 +61,18 @@ thumbnail: /assets/img/projects/2020/mer.webp
   <p class='nav prev'>
     <a href='a9n' title='A9N: HALを用いて移植容易性を実現するマイクロカーネル'>
       &larr; 前の提案書
-      <br>
-      A9N: HALを用いて移植容易性を実現するマイクロカーネル
+      <span class='nav-title'><br>A9N: HALを用いて移植容易性を実現するマイクロカーネル</span>
     </a>
+  </p>
+
+  <p class='nav toc'>
+    <a href='/applications#sample'>一覧に戻る</a>
   </p>
 
   <p class='nav next'>
     <a href='noxicel' title='Noxicel - 英作文とAIを用いた英単語学習アプリ'>
       次の提案書 &rarr;
-      <br>
-      Noxicel - 英作文とAIを用いた英単語学習アプリ
+      <span class='nav-title'><br>Noxicel - 英作文とAIを用いた英単語学習アプリ</span>
     </a>
   </p>
 </nav>
