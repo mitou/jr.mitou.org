@@ -21,6 +21,7 @@ class CustomChecks < ::HTMLProofer::Check
     puts "\tchecking ... " + current_filename.delete_prefix('_site').split('.').first
 
     check_meta_tags
+    check_nav_titles
     check_json_apis      if valid_and_equal_to?(BASE_PATH + '/apis.html')
     check_deadlines      if valid_and_equal_to?(BASE_PATH + '/guideline.html')
     check_stats_rates    if valid_and_equal_to?(BASE_PATH + '/stats.html')
@@ -181,6 +182,11 @@ class CustomChecks < ::HTMLProofer::Check
     creator_ids = creators.map{ |creator| creator[:id] }
     referred    = projects.flat_map{ |project| project[:creator_ids].to_a }.tally
 
+    # 前後の帯（_includes/prev-next-nav.html）は id で題名を引くので、id は年度をまたいでも重ねない
+    projects.map{ |project| project[:id] }.tally.select{ |_, count| count > 1 }.each_key do |project_id|
+      add_failure("Duplicated project ID in _data/projects.yml: #{project_id}")
+    end
+
     creator_ids.tally.select{ |_, count| count > 1 }.each_key do |creator_id|
       add_failure("Duplicated creator ID in _data/creators.yml: #{creator_id}")
     end
@@ -238,6 +244,15 @@ class CustomChecks < ::HTMLProofer::Check
           ERROR_MESSAGE
         ) unless stat[key] == expected
       end
+    end
+  end
+
+  # 前後の帯（_includes/prev-next-nav.html）の題名が空になっていないかチェックする。
+  # 部品は id で _data/projects.yml から題名を引くので、id が無い・英語の題名が無いと、黙って空の帯になる。
+  def check_nav_titles
+    @html.css('nav > p.prev > a, nav > p.next > a').each do |link|
+      title = link.at_css('br')&.xpath('following-sibling::node()')&.text.to_s.strip
+      add_failure("Blank title in prev/next nav: #{link['href']}") if title.empty? || link['title'].to_s.strip.empty?
     end
   end
 
