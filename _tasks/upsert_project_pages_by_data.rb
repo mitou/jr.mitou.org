@@ -1,10 +1,6 @@
 #!/usr/bin/env ruby
 
 require 'yaml'
-require 'cgi'
-#require 'active_support/all'
-require 'active_support/core_ext/string/filters'
-TRUNCATE_LENGTH = 33
 
 # 既存の日本語／英語ページを削除し、作り直す
 Dir.glob("./_posts/*.md"        ).each { |filename| File.delete(filename) }
@@ -181,31 +177,7 @@ projects.each_with_index do |project, index|
    <a href="/final" class="button">成果報告会の情報を見る</a>
    {% endif %}
 
-   <nav>
-     <p class='nav prev'>
-       <a href='#{prev_project[:id]}' title='{% if page.lang == "en" %}#{CGI.escapeHTML prev_project[:title_en].to_s}{% else %}#{CGI.escapeHTML prev_project[:title]}{% endif %}'>
-         &larr; {{ translations.navPrev[lang] }}
-         <br>
-         {% if page.lang == 'en' %}
-           #{ prev_project[:title_en].truncate(TRUNCATE_LENGTH) if project.has_english? }
-         {% else %}
-           #{ prev_project[:title].truncate(TRUNCATE_LENGTH) }
-         {% endif %}
-       </a>
-     </p>
-
-     <p class='nav next'>
-       <a href='#{next_project[:id]}' title='{% if page.lang == "en" %}#{CGI.escapeHTML next_project[:title_en].to_s}{% else %}#{CGI.escapeHTML next_project[:title]}{% endif %}'>
-         {{ translations.navNext[lang] }} &rarr;
-         <br>
-         {% if page.lang == 'en' %}
-           #{ next_project[:title_en].truncate(TRUNCATE_LENGTH) if project.has_english? }
-         {% else %}
-           #{ next_project[:title].truncate(TRUNCATE_LENGTH) }
-         {% endif %}
-       </a>
-     </p>
-   </nav>
+   {% include prev-next-nav.html prev='#{prev_project[:id]}' next='#{next_project[:id]}' %}
 
    {% include project-navigation.html %}
   SHARED_PROJECT_CONTENTS

@@ -123,31 +123,7 @@ twitter_card: summary_large_image
 <a href="/final" class="button">成果報告会の情報を見る</a>
 {% endif %}
 
-<nav>
-  <p class='nav prev'>
-    <a href='unframe' title='{% if page.lang == "en" %}Unframe - A Presentation App Using MR{% else %}Unframe - MRを使ったプレゼンテーションアプリ{% endif %}'>
-      &larr; {{ translations.navPrev[lang] }}
-      <br>
-      {% if page.lang == 'en' %}
-        Unframe - A Presentation App U...
-      {% else %}
-        Unframe - MRを使ったプレゼンテーションアプリ
-      {% endif %}
-    </a>
-  </p>
-
-  <p class='nav next'>
-    <a href='nagi' title='{% if page.lang == "en" %}nagi - A Device That Suppresses Unconscious Scratching in Atopic Dermatitis{% else %}nagi - アトピー性皮膚炎の無意識の掻破行動を抑制するデバイス{% endif %}'>
-      {{ translations.navNext[lang] }} &rarr;
-      <br>
-      {% if page.lang == 'en' %}
-        nagi - A Device That Suppresse...
-      {% else %}
-        nagi - アトピー性皮膚炎の無意識の掻破行動を抑制するデバイス
-      {% endif %}
-    </a>
-  </p>
-</nav>
+{% include prev-next-nav.html prev='unframe' next='nagi' %}
 
 {% include project-navigation.html %}
 

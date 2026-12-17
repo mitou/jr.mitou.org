@@ -123,31 +123,7 @@ twitter_card: summary_large_image
 <a href="/final" class="button">成果報告会の情報を見る</a>
 {% endif %}
 
-<nav>
-  <p class='nav prev'>
-    <a href='r-order' title='{% if page.lang == "en" %}R-Order - A Delivery Service Realizing the School Version of UberEats{% else %}R-Order - 学校版UberEatsを実現するデリバリーサービス{% endif %}'>
-      &larr; {{ translations.navPrev[lang] }}
-      <br>
-      {% if page.lang == 'en' %}
-        R-Order - A Delivery Service R...
-      {% else %}
-        R-Order - 学校版UberEatsを実現するデリバリ...
-      {% endif %}
-    </a>
-  </p>
-
-  <p class='nav next'>
-    <a href='michishirube' title='{% if page.lang == "en" %}Smart Guide Cane &#39;Michishirube&#39; ~ AI-Powered White Cane for Assisting the Visually Impaired ~{% else %}スマート盲導杖『みちしる兵衛』～AI搭載白杖による視覚障害者歩行支援～{% endif %}'>
-      {{ translations.navNext[lang] }} &rarr;
-      <br>
-      {% if page.lang == 'en' %}
-        Smart Guide Cane 'Michishirube...
-      {% else %}
-        スマート盲導杖『みちしる兵衛』～AI搭載白杖による視覚障害者...
-      {% endif %}
-    </a>
-  </p>
-</nav>
+{% include prev-next-nav.html prev='r-order' next='michishirube' %}
 
 {% include project-navigation.html %}
 

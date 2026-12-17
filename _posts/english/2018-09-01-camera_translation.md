@@ -123,31 +123,7 @@ twitter_card: summary_large_image
 <a href="/final" class="button">成果報告会の情報を見る</a>
 {% endif %}
 
-<nav>
-  <p class='nav prev'>
-    <a href='toubans' title='{% if page.lang == "en" %}Toubans! - A Duty Notification Service Configurable and Notifiable via LINE{% else %}Toubans! -LINEで設定・通知できる当番お知らせサービス{% endif %}'>
-      &larr; {{ translations.navPrev[lang] }}
-      <br>
-      {% if page.lang == 'en' %}
-        Toubans! - A Duty Notification...
-      {% else %}
-        Toubans! -LINEで設定・通知できる当番お知らせサービス
-      {% endif %}
-    </a>
-  </p>
-
-  <p class='nav next'>
-    <a href='life_watcher' title='{% if page.lang == "en" %}Life Watcher - An Alert System for Individuals with Sudden Changes in Chronic Conditions{% else %}Life Watcher - 急変する持病を持つ人のための警報システム{% endif %}'>
-      {{ translations.navNext[lang] }} &rarr;
-      <br>
-      {% if page.lang == 'en' %}
-        Life Watcher - An Alert System...
-      {% else %}
-        Life Watcher - 急変する持病を持つ人のための警...
-      {% endif %}
-    </a>
-  </p>
-</nav>
+{% include prev-next-nav.html prev='toubans' next='life_watcher' %}
 
 {% include project-navigation.html %}
 

@@ -122,31 +122,7 @@ twitter_card: summary_large_image
 <a href="/final" class="button">成果報告会の情報を見る</a>
 {% endif %}
 
-<nav>
-  <p class='nav prev'>
-    <a href='touch_buy' title='{% if page.lang == "en" %}TouchBuy - Exploring the Future of E-Commerce in VR{% else %}TouchBuy - VRにおけるECの在り方の模索{% endif %}'>
-      &larr; {{ translations.navPrev[lang] }}
-      <br>
-      {% if page.lang == 'en' %}
-        TouchBuy - Exploring the Futur...
-      {% else %}
-        TouchBuy - VRにおけるECの在り方の模索
-      {% endif %}
-    </a>
-  </p>
-
-  <p class='nav next'>
-    <a href='memory_capsule' title='{% if page.lang == "en" %}Memory Capsule - A Social Networking Service Connecting Through Capsules{% else %}メモリーカプセル - カプセルを通して繋がるSNS{% endif %}'>
-      {{ translations.navNext[lang] }} &rarr;
-      <br>
-      {% if page.lang == 'en' %}
-        Memory Capsule - A Social Netw...
-      {% else %}
-        メモリーカプセル - カプセルを通して繋がるSNS
-      {% endif %}
-    </a>
-  </p>
-</nav>
+{% include prev-next-nav.html prev='touch_buy' next='memory_capsule' %}
 
 {% include project-navigation.html %}
 

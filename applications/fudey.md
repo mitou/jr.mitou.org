@@ -9,21 +9,7 @@ thumbnail: /assets/img/projects/2025/fudey.webp
 
 {% assign pj = site.data.projects | where_exp: "pj", "pj.id == 'fudey'" | first %}
 
-<nav class='top'>
-  <p class='nav prev'>
-    <a href='harmonic_seam' title='HarmonicSeam - インタラクティブ音楽のための西洋音楽理論に基づく論理検証エンジン'>
-      &larr; 前の提案書
-      <span class='nav-title'><br>HarmonicSeam - インタラクティブ音楽のための西...</span>
-    </a>
-  </p>
-
-  <p class='nav next'>
-    <a href='uminavi' title='UmiNavi — 個人開発者のための水中ドローン向け自己位置推定システム'>
-      次の提案書 &rarr;
-      <span class='nav-title'><br>UmiNavi — 個人開発者のための水中ドローン向け自己位...</span>
-    </a>
-  </p>
-</nav>
+{% include prev-next-nav.html prev='harmonic_seam' next='uminavi' prev_label='前の提案書' next_label='次の提案書' class='top' %}
 
 <p style='padding: 50px 0px 10px;'>{{ page.description }}</p>
 
@@ -51,21 +37,7 @@ thumbnail: /assets/img/projects/2025/fudey.webp
   <a class="button" href='https://twitter.com/intent/tweet?text=提案書サンプル%20-%20Fudey - Sensory Calligraphy&hashtags=未踏ジュニア&url={{ site.url }}/applications/{{ pj.id }}&lang=ja&related=mitoujr'>ツイートする</a>
 </div>
 
-<nav>
-  <p class='nav prev'>
-    <a href='harmonic_seam' title='HarmonicSeam - インタラクティブ音楽のための西洋音楽理論に基づく論理検証エンジン'>
-      &larr; 前の提案書
-      <span class='nav-title'><br>HarmonicSeam - インタラクティブ音楽のための西...</span>
-    </a>
-  </p>
-
-  <p class='nav next'>
-    <a href='uminavi' title='UmiNavi — 個人開発者のための水中ドローン向け自己位置推定システム'>
-      次の提案書 &rarr;
-      <span class='nav-title'><br>UmiNavi — 個人開発者のための水中ドローン向け自己位...</span>
-    </a>
-  </p>
-</nav>
+{% include prev-next-nav.html prev='harmonic_seam' next='uminavi' prev_label='前の提案書' next_label='次の提案書' %}
 
 <ul style='list-style: none; text-align: center; padding: 30px 0px;'>
   <li style='display: inline-block; margin: auto 10px;'><a href='/applications#sample'>&raquo; 提案書サンプルの一覧に戻る</a></li>

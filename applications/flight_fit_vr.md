@@ -9,21 +9,7 @@ thumbnail: /assets/img/projects/2020/flight_fit_vr.webp
 
 {% assign pj = site.data.projects | where_exp: "pj", "pj.id == 'flight_fit_vr'" | first %}
 
-<nav class='top'>
-  <p class='nav prev'>
-    <a href='noxicel' title='Noxicel - 英作文とAIを用いた英単語学習アプリ'>
-      &larr; 前の提案書
-      <span class='nav-title'><br>Noxicel - 英作文とAIを用いた英単語学習アプリ</span>
-    </a>
-  </p>
-
-  <p class='nav next'>
-    <a href='visible' title='Visible ─ Webアクセシビリティー診断 &amp; 修正提案ツール'>
-      次の提案書 &rarr;
-      <span class='nav-title'><br>Visible ─ Webアクセシビリティー診断 & 修正提...</span>
-    </a>
-  </p>
-</nav>
+{% include prev-next-nav.html prev='noxicel' next='visible' prev_label='前の提案書' next_label='次の提案書' class='top' %}
 
 <p style='padding: 50px 0px 10px;'>{{ page.description }}</p>
 
@@ -51,21 +37,7 @@ thumbnail: /assets/img/projects/2020/flight_fit_vr.webp
   <a class="button" href='https://twitter.com/intent/tweet?text=提案書サンプル%20-%20-Flight Fit VR- 「飛行」をテーマに仮想空間で身体を鍛えるVR作品&hashtags=未踏ジュニア&url={{ site.url }}/applications/{{ pj.id }}&lang=ja&related=mitoujr'>ツイートする</a>
 </div>
 
-<nav>
-  <p class='nav prev'>
-    <a href='noxicel' title='Noxicel - 英作文とAIを用いた英単語学習アプリ'>
-      &larr; 前の提案書
-      <span class='nav-title'><br>Noxicel - 英作文とAIを用いた英単語学習アプリ</span>
-    </a>
-  </p>
-
-  <p class='nav next'>
-    <a href='visible' title='Visible ─ Webアクセシビリティー診断 &amp; 修正提案ツール'>
-      次の提案書 &rarr;
-      <span class='nav-title'><br>Visible ─ Webアクセシビリティー診断 & 修正提...</span>
-    </a>
-  </p>
-</nav>
+{% include prev-next-nav.html prev='noxicel' next='visible' prev_label='前の提案書' next_label='次の提案書' %}
 
 <ul style='list-style: none; text-align: center; padding: 30px 0px;'>
   <li style='display: inline-block; margin: auto 10px;'><a href='/applications#sample'>&raquo; 提案書サンプルの一覧に戻る</a></li>

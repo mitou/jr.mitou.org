@@ -123,31 +123,7 @@ twitter_card: summary_large_image
 <a href="/final" class="button">成果報告会の情報を見る</a>
 {% endif %}
 
-<nav>
-  <p class='nav prev'>
-    <a href='brush_talk' title='{% if page.lang == "en" %}Brush Talk: A Communication App for Young Children{% else %}ぶらっしゅとーく〜小さな子どものための筆談アプリ〜{% endif %}'>
-      &larr; {{ translations.navPrev[lang] }}
-      <br>
-      {% if page.lang == 'en' %}
-        Brush Talk: A Communication Ap...
-      {% else %}
-        ぶらっしゅとーく〜小さな子どものための筆談アプリ〜
-      {% endif %}
-    </a>
-  </p>
-
-  <p class='nav next'>
-    <a href='color_overlap' title='{% if page.lang == "en" %}Color Overlap - A Puzzle Game Using the Three Primary Colors of Light (RGB){% else %}Color Overlap - 光の三原色RGBを使ったパズルゲーム{% endif %}'>
-      {{ translations.navNext[lang] }} &rarr;
-      <br>
-      {% if page.lang == 'en' %}
-        Color Overlap - A Puzzle Game ...
-      {% else %}
-        Color Overlap - 光の三原色RGBを使ったパズ...
-      {% endif %}
-    </a>
-  </p>
-</nav>
+{% include prev-next-nav.html prev='brush_talk' next='color_overlap' %}
 
 {% include project-navigation.html %}
 

@@ -123,31 +123,7 @@ twitter_card: summary_large_image
 <a href="/final" class="button">成果報告会の情報を見る</a>
 {% endif %}
 
-<nav>
-  <p class='nav prev'>
-    <a href='papa' title='{% if page.lang == "en" %}Proposal for a Web Application to Support Information Sharing and Scheduling in School Settings{% else %}学校現場における情報共有やスケジューリングを支援するウェブアプリの提案{% endif %}'>
-      &larr; {{ translations.navPrev[lang] }}
-      <br>
-      {% if page.lang == 'en' %}
-        Proposal for a Web Application...
-      {% else %}
-        学校現場における情報共有やスケジューリングを支援するウェブア...
-      {% endif %}
-    </a>
-  </p>
-
-  <p class='nav next'>
-    <a href='narratica' title='{% if page.lang == "en" %}narratica: Story Consultant{% else %}narratica〜ストーリーコンサルタント〜{% endif %}'>
-      {{ translations.navNext[lang] }} &rarr;
-      <br>
-      {% if page.lang == 'en' %}
-        narratica: Story Consultant
-      {% else %}
-        narratica〜ストーリーコンサルタント〜
-      {% endif %}
-    </a>
-  </p>
-</nav>
+{% include prev-next-nav.html prev='papa' next='narratica' %}
 
 {% include project-navigation.html %}
 

@@ -122,31 +122,7 @@ twitter_card: summary_large_image
 <a href="/final" class="button">成果報告会の情報を見る</a>
 {% endif %}
 
-<nav>
-  <p class='nav prev'>
-    <a href='mock_up' title='{% if page.lang == "en" %}mock up: Video Editing Software Framework{% else %}mock up: 動画編集ソフトウェアフレームワーク{% endif %}'>
-      &larr; {{ translations.navPrev[lang] }}
-      <br>
-      {% if page.lang == 'en' %}
-        mock up: Video Editing Softwar...
-      {% else %}
-        mock up: 動画編集ソフトウェアフレームワーク
-      {% endif %}
-    </a>
-  </p>
-
-  <p class='nav next'>
-    <a href='mark_sdgs' title='{% if page.lang == "en" %}Mark Finder! for SDGs{% else %}マークみっけ！for SDGs{% endif %}'>
-      {{ translations.navNext[lang] }} &rarr;
-      <br>
-      {% if page.lang == 'en' %}
-        Mark Finder! for SDGs
-      {% else %}
-        マークみっけ！for SDGs
-      {% endif %}
-    </a>
-  </p>
-</nav>
+{% include prev-next-nav.html prev='mock_up' next='mark_sdgs' %}
 
 {% include project-navigation.html %}
 

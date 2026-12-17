@@ -122,31 +122,7 @@ twitter_card: summary_large_image
 <a href="/final" class="button">成果報告会の情報を見る</a>
 {% endif %}
 
-<nav>
-  <p class='nav prev'>
-    <a href='virtual_presents' title='{% if page.lang == "en" %}VirtualPresents - A Web Service for Use in Virtual Worlds{% else %}VirtualPresents - 仮想世界で用いるWebサービス{% endif %}'>
-      &larr; {{ translations.navPrev[lang] }}
-      <br>
-      {% if page.lang == 'en' %}
-        VirtualPresents - A Web Servic...
-      {% else %}
-        VirtualPresents - 仮想世界で用いるWebサービス
-      {% endif %}
-    </a>
-  </p>
-
-  <p class='nav next'>
-    <a href='mallet' title='{% if page.lang == "en" %}Mallet - A Simple Application Development Environment for Mobile Devices{% else %}Mallet - モバイル端末用簡易アプリ開発環境{% endif %}'>
-      {{ translations.navNext[lang] }} &rarr;
-      <br>
-      {% if page.lang == 'en' %}
-        Mallet - A Simple Application ...
-      {% else %}
-        Mallet - モバイル端末用簡易アプリ開発環境
-      {% endif %}
-    </a>
-  </p>
-</nav>
+{% include prev-next-nav.html prev='virtual_presents' next='mallet' %}
 
 {% include project-navigation.html %}
 

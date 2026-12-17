@@ -123,31 +123,7 @@ twitter_card: summary_large_image
 <a href="/final" class="button">成果報告会の情報を見る</a>
 {% endif %}
 
-<nav>
-  <p class='nav prev'>
-    <a href='anki_cookie' title='{% if page.lang == "en" %}Memory Cookies{% else %}暗記クッキー{% endif %}'>
-      &larr; {{ translations.navPrev[lang] }}
-      <br>
-      {% if page.lang == 'en' %}
-        Memory Cookies
-      {% else %}
-        暗記クッキー
-      {% endif %}
-    </a>
-  </p>
-
-  <p class='nav next'>
-    <a href='savacs' title='{% if page.lang == "en" %}Monitoring Photo Stand{% else %}見守りフォトスタンド{% endif %}'>
-      {{ translations.navNext[lang] }} &rarr;
-      <br>
-      {% if page.lang == 'en' %}
-        Monitoring Photo Stand
-      {% else %}
-        見守りフォトスタンド
-      {% endif %}
-    </a>
-  </p>
-</nav>
+{% include prev-next-nav.html prev='anki_cookie' next='savacs' %}
 
 {% include project-navigation.html %}
 

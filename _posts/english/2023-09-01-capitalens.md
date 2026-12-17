@@ -123,31 +123,7 @@ twitter_card: summary_large_image
 <a href="/final" class="button">成果報告会の情報を見る</a>
 {% endif %}
 
-<nav>
-  <p class='nav prev'>
-    <a href='stask' title='{% if page.lang == "en" %}Stask - An App to Assist Students with Task Progress{% else %}Stask - 学生の課題進捗を助けるアプリ{% endif %}'>
-      &larr; {{ translations.navPrev[lang] }}
-      <br>
-      {% if page.lang == 'en' %}
-        Stask - An App to Assist Stude...
-      {% else %}
-        Stask - 学生の課題進捗を助けるアプリ
-      {% endif %}
-    </a>
-  </p>
-
-  <p class='nav next'>
-    <a href='3d_printed_brushless_motor' title='{% if page.lang == "en" %}Creating a DIY Motor with a 3D Printer{% else %}3Dプリンタで作る自作モーター{% endif %}'>
-      {{ translations.navNext[lang] }} &rarr;
-      <br>
-      {% if page.lang == 'en' %}
-        Creating a DIY Motor with a 3D...
-      {% else %}
-        3Dプリンタで作る自作モーター
-      {% endif %}
-    </a>
-  </p>
-</nav>
+{% include prev-next-nav.html prev='stask' next='3d_printed_brushless_motor' %}
 
 {% include project-navigation.html %}
 

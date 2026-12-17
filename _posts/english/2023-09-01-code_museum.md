@@ -123,31 +123,7 @@ twitter_card: summary_large_image
 <a href="/final" class="button">成果報告会の情報を見る</a>
 {% endif %}
 
-<nav>
-  <p class='nav prev'>
-    <a href='3d_printed_brushless_motor' title='{% if page.lang == "en" %}Creating a DIY Motor with a 3D Printer{% else %}3Dプリンタで作る自作モーター{% endif %}'>
-      &larr; {{ translations.navPrev[lang] }}
-      <br>
-      {% if page.lang == 'en' %}
-        Creating a DIY Motor with a 3D...
-      {% else %}
-        3Dプリンタで作る自作モーター
-      {% endif %}
-    </a>
-  </p>
-
-  <p class='nav next'>
-    <a href='lescued' title='{% if page.lang == "en" %}lescued - A System for Generating Preferred Music Using AI{% else %}lescued - AIで好みの曲を生成するシステム{% endif %}'>
-      {{ translations.navNext[lang] }} &rarr;
-      <br>
-      {% if page.lang == 'en' %}
-        lescued - A System for Generat...
-      {% else %}
-        lescued - AIで好みの曲を生成するシステム
-      {% endif %}
-    </a>
-  </p>
-</nav>
+{% include prev-next-nav.html prev='3d_printed_brushless_motor' next='lescued' %}
 
 {% include project-navigation.html %}
 

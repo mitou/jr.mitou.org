@@ -123,31 +123,7 @@ twitter_card: summary_large_image
 <a href="/final" class="button">成果報告会の情報を見る</a>
 {% endif %}
 
-<nav>
-  <p class='nav prev'>
-    <a href='vreath' title='{% if page.lang == "en" %}Vreath - Development of a Unique Consensus Algorithm to Lower Barriers to Acquiring Cryptocurrency{% else %}Vreath - 暗号通貨の入手障壁を下げるための、独自合意アルゴリズムの開発{% endif %}'>
-      &larr; {{ translations.navPrev[lang] }}
-      <br>
-      {% if page.lang == 'en' %}
-        Vreath - Development of a Uniq...
-      {% else %}
-        Vreath - 暗号通貨の入手障壁を下げるための、独自合意...
-      {% endif %}
-    </a>
-  </p>
-
-  <p class='nav next'>
-    <a href='touch_buy' title='{% if page.lang == "en" %}TouchBuy - Exploring the Future of E-Commerce in VR{% else %}TouchBuy - VRにおけるECの在り方の模索{% endif %}'>
-      {{ translations.navNext[lang] }} &rarr;
-      <br>
-      {% if page.lang == 'en' %}
-        TouchBuy - Exploring the Futur...
-      {% else %}
-        TouchBuy - VRにおけるECの在り方の模索
-      {% endif %}
-    </a>
-  </p>
-</nav>
+{% include prev-next-nav.html prev='vreath' next='touch_buy' %}
 
 {% include project-navigation.html %}
 

@@ -520,10 +520,6 @@ footer{
     margin-top: 100px;
     background-color: $main-color;
     &.top { margin-top: 30px; }
-    .nav-title {
-      color: white;
-      @media screen and (max-width:$phone-width) { display: none; }
-    }
     // 前と次の列を同じ幅にして、題名の長さによらず両方に同じ幅を回す
     .prev { display: table-cell; color: white; text-align: left;  width: 50%; }
     .next { display: table-cell; color: white; text-align: right; width: 50%; }

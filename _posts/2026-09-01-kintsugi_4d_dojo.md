@@ -122,31 +122,7 @@ twitter_card: summary_large_image
 <a href="/final" class="button">成果報告会の情報を見る</a>
 {% endif %}
 
-<nav>
-  <p class='nav prev'>
-    <a href='aqua_beacon' title='{% if page.lang == "en" %}AquaBeacon - A System for Localization and Mapping Even in Seaweed Beds by Combining Light and Sound{% else %}AquaBeacon -光と音を組み合わせて藻場でも位置推定とマッピングを行うシステム-{% endif %}'>
-      &larr; {{ translations.navPrev[lang] }}
-      <br>
-      {% if page.lang == 'en' %}
-        AquaBeacon - A System for Loca...
-      {% else %}
-        AquaBeacon -光と音を組み合わせて藻場でも位置推定...
-      {% endif %}
-    </a>
-  </p>
-
-  <p class='nav next'>
-    <a href='harmonic_seam' title='{% if page.lang == "en" %}HarmonicSeam - A Logic Verification Engine Based on Western Music Theory for Interactive Music{% else %}HarmonicSeam - インタラクティブ音楽のための西洋音楽理論に基づく論理検証エンジン{% endif %}'>
-      {{ translations.navNext[lang] }} &rarr;
-      <br>
-      {% if page.lang == 'en' %}
-        HarmonicSeam - A Logic Verific...
-      {% else %}
-        HarmonicSeam - インタラクティブ音楽のための西...
-      {% endif %}
-    </a>
-  </p>
-</nav>
+{% include prev-next-nav.html prev='aqua_beacon' next='harmonic_seam' %}
 
 {% include project-navigation.html %}
 

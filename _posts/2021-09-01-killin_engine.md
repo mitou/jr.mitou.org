@@ -122,31 +122,7 @@ twitter_card: summary_large_image
 <a href="/final" class="button">成果報告会の情報を見る</a>
 {% endif %}
 
-<nav>
-  <p class='nav prev'>
-    <a href='anyget' title='{% if page.lang == "en" %}&gt;&gt;Anyget/ Bulletin Board Style Novel Writing Support Tool{% else %}&gt;&gt;Anyget/掲示板形式小説執筆支援ツール{% endif %}'>
-      &larr; {{ translations.navPrev[lang] }}
-      <br>
-      {% if page.lang == 'en' %}
-        >>Anyget/ Bulletin Board Style...
-      {% else %}
-        >>Anyget/掲示板形式小説執筆支援ツール
-      {% endif %}
-    </a>
-  </p>
-
-  <p class='nav next'>
-    <a href='web_koten' title='{% if page.lang == "en" %}Web Solo Exhibition - Exploring Online Exhibition Formats Leveraging the Web{% else %}Web個展 - Webであることを活かしたオンライン展示形式の模索{% endif %}'>
-      {{ translations.navNext[lang] }} &rarr;
-      <br>
-      {% if page.lang == 'en' %}
-        Web Solo Exhibition - Explorin...
-      {% else %}
-        Web個展 - Webであることを活かしたオンライン展示形式の模索
-      {% endif %}
-    </a>
-  </p>
-</nav>
+{% include prev-next-nav.html prev='anyget' next='web_koten' %}
 
 {% include project-navigation.html %}
 

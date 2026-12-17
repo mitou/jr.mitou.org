@@ -123,31 +123,7 @@ twitter_card: summary_large_image
 <a href="/final" class="button">成果報告会の情報を見る</a>
 {% endif %}
 
-<nav>
-  <p class='nav prev'>
-    <a href='stellaphonic' title='{% if page.lang == "en" %}Stellaphonic - A New Way of Stargazing That Lets You Feel the Universe Through Sound{% else %}Stellaphonic - 音で宇宙を感じる新しい天体観測{% endif %}'>
-      &larr; {{ translations.navPrev[lang] }}
-      <br>
-      {% if page.lang == 'en' %}
-        Stellaphonic - A New Way of St...
-      {% else %}
-        Stellaphonic - 音で宇宙を感じる新しい天体観測
-      {% endif %}
-    </a>
-  </p>
-
-  <p class='nav next'>
-    <a href='mahgician' title='{% if page.lang == "en" %}Mahgician - A Mahjong System That Blends the Real and the Digital with IoT Tiles{% else %}Mahgician - IoT牌によるリアルとデジタルを融合する麻雀システム{% endif %}'>
-      {{ translations.navNext[lang] }} &rarr;
-      <br>
-      {% if page.lang == 'en' %}
-        Mahgician - A Mahjong System T...
-      {% else %}
-        Mahgician - IoT牌によるリアルとデジタルを融合...
-      {% endif %}
-    </a>
-  </p>
-</nav>
+{% include prev-next-nav.html prev='stellaphonic' next='mahgician' %}
 
 {% include project-navigation.html %}
 

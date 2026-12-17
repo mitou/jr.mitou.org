@@ -123,31 +123,7 @@ twitter_card: summary_large_image
 <a href="/final" class="button">成果報告会の情報を見る</a>
 {% endif %}
 
-<nav>
-  <p class='nav prev'>
-    <a href='mimamori_compass' title='{% if page.lang == "en" %}Monitoring Compass - A Discovery Sharing System for Elderly People with Dementia{% else %}みまもりコンパス - 認知症高齢者のための発見共有システム{% endif %}'>
-      &larr; {{ translations.navPrev[lang] }}
-      <br>
-      {% if page.lang == 'en' %}
-        Monitoring Compass - A Discove...
-      {% else %}
-        みまもりコンパス - 認知症高齢者のための発見共有システム
-      {% endif %}
-    </a>
-  </p>
-
-  <p class='nav next'>
-    <a href='tutoriallm' title='{% if page.lang == "en" %}TutoriaLLM - Programming learning software with AI Tutorials{% else %}TutoriaLLM - AIチュートリアルを使ったプログラミング学習ソフトウェア{% endif %}'>
-      {{ translations.navNext[lang] }} &rarr;
-      <br>
-      {% if page.lang == 'en' %}
-        TutoriaLLM - Programming learn...
-      {% else %}
-        TutoriaLLM - AIチュートリアルを使ったプログラ...
-      {% endif %}
-    </a>
-  </p>
-</nav>
+{% include prev-next-nav.html prev='mimamori_compass' next='tutoriallm' %}
 
 {% include project-navigation.html %}
 

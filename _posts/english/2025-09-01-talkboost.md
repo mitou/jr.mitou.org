@@ -123,31 +123,7 @@ twitter_card: summary_large_image
 <a href="/final" class="button">成果報告会の情報を見る</a>
 {% endif %}
 
-<nav>
-  <p class='nav prev'>
-    <a href='nextrouter' title='{% if page.lang == "en" %}NextRouter - Development of a Router That Achieves High-Speed Communication by Utilizing Multiple Best-Effort Optical Lines{% else %}NextRouter -ベストエフォート型光回線を複数利用することで高速に通信を行うルータの開発-{% endif %}'>
-      &larr; {{ translations.navPrev[lang] }}
-      <br>
-      {% if page.lang == 'en' %}
-        NextRouter - Development of a ...
-      {% else %}
-        NextRouter -ベストエフォート型光回線を複数利用す...
-      {% endif %}
-    </a>
-  </p>
-
-  <p class='nav next'>
-    <a href='kigo' title='{% if page.lang == "en" %}KIGO - A Device to Bridge the Psychological Gap Between Deaf and Hearing People -{% else %}KIGO -ろう者と健常者の間の心理的な壁を越える装置-{% endif %}'>
-      {{ translations.navNext[lang] }} &rarr;
-      <br>
-      {% if page.lang == 'en' %}
-        KIGO - A Device to Bridge the ...
-      {% else %}
-        KIGO -ろう者と健常者の間の心理的な壁を越える装置-
-      {% endif %}
-    </a>
-  </p>
-</nav>
+{% include prev-next-nav.html prev='nextrouter' next='kigo' %}
 
 {% include project-navigation.html %}
 

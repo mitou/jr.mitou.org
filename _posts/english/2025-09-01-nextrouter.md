@@ -123,31 +123,7 @@ twitter_card: summary_large_image
 <a href="/final" class="button">成果報告会の情報を見る</a>
 {% endif %}
 
-<nav>
-  <p class='nav prev'>
-    <a href='aikyo' title='{% if page.lang == "en" %}aikyo - A backend framework for creating interconnected AI characters{% else %}aikyo - 相互につながるAIキャラクターを作成するバックエンドフレームワーク{% endif %}'>
-      &larr; {{ translations.navPrev[lang] }}
-      <br>
-      {% if page.lang == 'en' %}
-        aikyo - A backend framework fo...
-      {% else %}
-        aikyo - 相互につながるAIキャラクターを作成するバッ...
-      {% endif %}
-    </a>
-  </p>
-
-  <p class='nav next'>
-    <a href='talkboost' title='{% if page.lang == "en" %}TalkBoost - An application that promotes spontaneous speech and supports active communication for people who stutter{% else %}TalkBoost - 吃音者の発話の自発性を促進し、積極的に話すことを支援するアプリ{% endif %}'>
-      {{ translations.navNext[lang] }} &rarr;
-      <br>
-      {% if page.lang == 'en' %}
-        TalkBoost - An application tha...
-      {% else %}
-        TalkBoost - 吃音者の発話の自発性を促進し、積極的...
-      {% endif %}
-    </a>
-  </p>
-</nav>
+{% include prev-next-nav.html prev='aikyo' next='talkboost' %}
 
 {% include project-navigation.html %}
 

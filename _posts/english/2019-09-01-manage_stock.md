@@ -123,31 +123,7 @@ twitter_card: summary_large_image
 <a href="/final" class="button">成果報告会の情報を見る</a>
 {% endif %}
 
-<nav>
-  <p class='nav prev'>
-    <a href='abecobe' title='{% if page.lang == "en" %}abecobe - A Simple Yet Challenging Puzzle Game{% else %}abecobe - シンプルかつ難しいパズルゲーム{% endif %}'>
-      &larr; {{ translations.navPrev[lang] }}
-      <br>
-      {% if page.lang == 'en' %}
-        abecobe - A Simple Yet Challen...
-      {% else %}
-        abecobe - シンプルかつ難しいパズルゲーム
-      {% endif %}
-    </a>
-  </p>
-
-  <p class='nav next'>
-    <a href='relay_master' title='{% if page.lang == "en" %}Relay Master{% else %}リレーマスター{% endif %}'>
-      {{ translations.navNext[lang] }} &rarr;
-      <br>
-      {% if page.lang == 'en' %}
-        Relay Master
-      {% else %}
-        リレーマスター
-      {% endif %}
-    </a>
-  </p>
-</nav>
+{% include prev-next-nav.html prev='abecobe' next='relay_master' %}
 
 {% include project-navigation.html %}
 

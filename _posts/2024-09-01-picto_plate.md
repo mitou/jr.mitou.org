@@ -122,31 +122,7 @@ twitter_card: summary_large_image
 <a href="/final" class="button">成果報告会の情報を見る</a>
 {% endif %}
 
-<nav>
-  <p class='nav prev'>
-    <a href='jellyfish_alert' title='{% if page.lang == "en" %}Jellyfish Alert - Edge AI System for Monitoring the Arrival of Poisonous Jellyfish{% else %}クラゲアラート - 毒クラゲ漂着監視のためのエッジAIシステム{% endif %}'>
-      &larr; {{ translations.navPrev[lang] }}
-      <br>
-      {% if page.lang == 'en' %}
-        Jellyfish Alert - Edge AI Syst...
-      {% else %}
-        クラゲアラート - 毒クラゲ漂着監視のためのエッジAIシステム
-      {% endif %}
-    </a>
-  </p>
-
-  <p class='nav next'>
-    <a href='ai_study' title='{% if page.lang == "en" %}AI study - English Vocabulary Learning App Using Fill-in-the-Blank Questions with LLM{% else %}AI study - LLMによる穴埋め問題を活用した英単語学習アプリ{% endif %}'>
-      {{ translations.navNext[lang] }} &rarr;
-      <br>
-      {% if page.lang == 'en' %}
-        AI study - English Vocabulary ...
-      {% else %}
-        AI study - LLMによる穴埋め問題を活用した英単語...
-      {% endif %}
-    </a>
-  </p>
-</nav>
+{% include prev-next-nav.html prev='jellyfish_alert' next='ai_study' %}
 
 {% include project-navigation.html %}
 

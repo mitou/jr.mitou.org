@@ -9,21 +9,7 @@ thumbnail: /assets/img/projects/2023/niwangojs.webp
 
 {% assign pj = site.data.projects | where_exp: "pj", "pj.id == 'niwangojs'" | first %}
 
-<nav class='top'>
-  <p class='nav prev'>
-    <a href='tactica_note' title='TacticaNote - 育成年代の選手の言語化をサポートするサッカーノート'>
-      &larr; 前の提案書
-      <span class='nav-title'><br>TacticaNote - 育成年代の選手の言語化をサポート...</span>
-    </a>
-  </p>
-
-  <p class='nav next'>
-    <a href='a9n' title='A9N: HALを用いて移植容易性を実現するマイクロカーネル'>
-      次の提案書 &rarr;
-      <span class='nav-title'><br>A9N: HALを用いて移植容易性を実現するマイクロカーネル</span>
-    </a>
-  </p>
-</nav>
+{% include prev-next-nav.html prev='tactica_note' next='a9n' prev_label='前の提案書' next_label='次の提案書' class='top' %}
 
 <p style='padding: 50px 0px 10px;'>{{ page.description }}</p>
 
@@ -51,21 +37,7 @@ thumbnail: /assets/img/projects/2023/niwangojs.webp
   <a class="button" href='https://twitter.com/intent/tweet?text=提案書サンプル%20-%20niwango.js - 動画のコメントでプログラミング可能なニワン語の実行エンジン&hashtags=未踏ジュニア&url={{ site.url }}/applications/{{ pj.id }}&lang=ja&related=mitoujr'>ツイートする</a>
 </div>
 
-<nav>
-  <p class='nav prev'>
-    <a href='tactica_note' title='TacticaNote - 育成年代の選手の言語化をサポートするサッカーノート'>
-      &larr; 前の提案書
-      <span class='nav-title'><br>TacticaNote - 育成年代の選手の言語化をサポート...</span>
-    </a>
-  </p>
-
-  <p class='nav next'>
-    <a href='a9n' title='A9N: HALを用いて移植容易性を実現するマイクロカーネル'>
-      次の提案書 &rarr;
-      <span class='nav-title'><br>A9N: HALを用いて移植容易性を実現するマイクロカーネル</span>
-    </a>
-  </p>
-</nav>
+{% include prev-next-nav.html prev='tactica_note' next='a9n' prev_label='前の提案書' next_label='次の提案書' %}
 
 <ul style='list-style: none; text-align: center; padding: 30px 0px;'>
   <li style='display: inline-block; margin: auto 10px;'><a href='/applications#sample'>&raquo; 提案書サンプルの一覧に戻る</a></li>

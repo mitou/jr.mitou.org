@@ -123,31 +123,7 @@ twitter_card: summary_large_image
 <a href="/final" class="button">成果報告会の情報を見る</a>
 {% endif %}
 
-<nav>
-  <p class='nav prev'>
-    <a href='manage_stock' title='{% if page.lang == "en" %}ManageStock - Inventory Management App for Households{% else %}ManageStock - 家庭向け在庫管理アプリ{% endif %}'>
-      &larr; {{ translations.navPrev[lang] }}
-      <br>
-      {% if page.lang == 'en' %}
-        ManageStock - Inventory Manage...
-      {% else %}
-        ManageStock - 家庭向け在庫管理アプリ
-      {% endif %}
-    </a>
-  </p>
-
-  <p class='nav next'>
-    <a href='virtual_presents' title='{% if page.lang == "en" %}VirtualPresents - A Web Service for Use in Virtual Worlds{% else %}VirtualPresents - 仮想世界で用いるWebサービス{% endif %}'>
-      {{ translations.navNext[lang] }} &rarr;
-      <br>
-      {% if page.lang == 'en' %}
-        VirtualPresents - A Web Servic...
-      {% else %}
-        VirtualPresents - 仮想世界で用いるWebサービス
-      {% endif %}
-    </a>
-  </p>
-</nav>
+{% include prev-next-nav.html prev='manage_stock' next='virtual_presents' %}
 
 {% include project-navigation.html %}
 

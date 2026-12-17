@@ -123,31 +123,7 @@ twitter_card: summary_large_image
 <a href="/final" class="button">成果報告会の情報を見る</a>
 {% endif %}
 
-<nav>
-  <p class='nav prev'>
-    <a href='co_encoder' title='{% if page.lang == "en" %}Co-Encoder - Context Compression Encoder for LLMs{% else %}Co-Encoder - LLMのためのコンテキスト圧縮エンコーダ{% endif %}'>
-      &larr; {{ translations.navPrev[lang] }}
-      <br>
-      {% if page.lang == 'en' %}
-        Co-Encoder - Context Compressi...
-      {% else %}
-        Co-Encoder - LLMのためのコンテキスト圧縮エンコーダ
-      {% endif %}
-    </a>
-  </p>
-
-  <p class='nav next'>
-    <a href='qwet' title='{% if page.lang == "en" %}QWET - The World&#39;s First 3D Live Engine That Spreads Emotion{% else %}QWET -  感動を撒き散らす世界初3Dライブエンジン{% endif %}'>
-      {{ translations.navNext[lang] }} &rarr;
-      <br>
-      {% if page.lang == 'en' %}
-        QWET - The World's First 3D Li...
-      {% else %}
-        QWET -  感動を撒き散らす世界初3Dライブエンジン
-      {% endif %}
-    </a>
-  </p>
-</nav>
+{% include prev-next-nav.html prev='co_encoder' next='qwet' %}
 
 {% include project-navigation.html %}
 

@@ -122,31 +122,7 @@ twitter_card: summary_large_image
 <a href="/final" class="button">成果報告会の情報を見る</a>
 {% endif %}
 
-<nav>
-  <p class='nav prev'>
-    <a href='savacs' title='{% if page.lang == "en" %}Monitoring Photo Stand{% else %}見守りフォトスタンド{% endif %}'>
-      &larr; {{ translations.navPrev[lang] }}
-      <br>
-      {% if page.lang == 'en' %}
-        Monitoring Photo Stand
-      {% else %}
-        見守りフォトスタンド
-      {% endif %}
-    </a>
-  </p>
-
-  <p class='nav next'>
-    <a href='draw_code' title='{% if page.lang == "en" %}DrawCode: Create HTML Freely by Connecting Blocks{% else %}DrawCode　〜ブロックをつなげて自由にHTMLを描こう〜{% endif %}'>
-      {{ translations.navNext[lang] }} &rarr;
-      <br>
-      {% if page.lang == 'en' %}
-        DrawCode: Create HTML Freely b...
-      {% else %}
-        DrawCode　〜ブロックをつなげて自由にHTMLを描こう〜
-      {% endif %}
-    </a>
-  </p>
-</nav>
+{% include prev-next-nav.html prev='savacs' next='draw_code' %}
 
 {% include project-navigation.html %}
 

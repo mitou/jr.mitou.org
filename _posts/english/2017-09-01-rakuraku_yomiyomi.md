@@ -123,31 +123,7 @@ twitter_card: summary_large_image
 <a href="/final" class="button">成果報告会の情報を見る</a>
 {% endif %}
 
-<nav>
-  <p class='nav prev'>
-    <a href='vamboo' title='{% if page.lang == "en" %}Development of a Visual Programming Language that Introduces the Concept of FRP{% else %}FRPの概念に触れられるビジュアルプログラミング言語の開発{% endif %}'>
-      &larr; {{ translations.navPrev[lang] }}
-      <br>
-      {% if page.lang == 'en' %}
-        Development of a Visual Progra...
-      {% else %}
-        FRPの概念に触れられるビジュアルプログラミング言語の開発
-      {% endif %}
-    </a>
-  </p>
-
-  <p class='nav next'>
-    <a href='music_reminder' title='{% if page.lang == "en" %}Proposal for a Smartphone Application that Recommends Music Based on Personal Experiences{% else %}個人の経験に紐づいた楽曲を推薦するスマートフォンアプリケーションの提案{% endif %}'>
-      {{ translations.navNext[lang] }} &rarr;
-      <br>
-      {% if page.lang == 'en' %}
-        Proposal for a Smartphone Appl...
-      {% else %}
-        個人の経験に紐づいた楽曲を推薦するスマートフォンアプリケーシ...
-      {% endif %}
-    </a>
-  </p>
-</nav>
+{% include prev-next-nav.html prev='vamboo' next='music_reminder' %}
 
 {% include project-navigation.html %}
 

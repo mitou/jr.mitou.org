@@ -122,31 +122,7 @@ twitter_card: summary_large_image
 <a href="/final" class="button">成果報告会の情報を見る</a>
 {% endif %}
 
-<nav>
-  <p class='nav prev'>
-    <a href='spaghetian' title='{% if page.lang == "en" %}Spaghetian - Building a CPU Using Only Electricity and Electromagnets{% else %}Spaghetian - 電気と電磁石だけでCPUを自作する！{% endif %}'>
-      &larr; {{ translations.navPrev[lang] }}
-      <br>
-      {% if page.lang == 'en' %}
-        Spaghetian - Building a CPU Us...
-      {% else %}
-        Spaghetian - 電気と電磁石だけでCPUを自作する！
-      {% endif %}
-    </a>
-  </p>
-
-  <p class='nav next'>
-    <a href='poet' title='{% if page.lang == "en" %}Poet ~A Creative Tool for Poets~{% else %}Poet ~詩人のための創作ツール~{% endif %}'>
-      {{ translations.navNext[lang] }} &rarr;
-      <br>
-      {% if page.lang == 'en' %}
-        Poet ~A Creative Tool for Poets~
-      {% else %}
-        Poet ~詩人のための創作ツール~
-      {% endif %}
-    </a>
-  </p>
-</nav>
+{% include prev-next-nav.html prev='spaghetian' next='poet' %}
 
 {% include project-navigation.html %}
 

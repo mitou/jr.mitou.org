@@ -122,31 +122,7 @@ twitter_card: summary_large_image
 <a href="/final" class="button">成果報告会の情報を見る</a>
 {% endif %}
 
-<nav>
-  <p class='nav prev'>
-    <a href='critica' title='{% if page.lang == "en" %}critica - A Simple and Intuitive Feedback Collection Tool{% else %}critica  - 手軽で直感的なリアクション回収ツール{% endif %}'>
-      &larr; {{ translations.navPrev[lang] }}
-      <br>
-      {% if page.lang == 'en' %}
-        critica - A Simple and Intuiti...
-      {% else %}
-        critica  - 手軽で直感的なリアクション回収ツール
-      {% endif %}
-    </a>
-  </p>
-
-  <p class='nav next'>
-    <a href='levo' title='{% if page.lang == "en" %}Levo - A Completely New Futuristic Design for Airsoft Guns{% else %}Levo - 全く新しい近未来的デザインのエアソフトガン{% endif %}'>
-      {{ translations.navNext[lang] }} &rarr;
-      <br>
-      {% if page.lang == 'en' %}
-        Levo - A Completely New Futuri...
-      {% else %}
-        Levo - 全く新しい近未来的デザインのエアソフトガン
-      {% endif %}
-    </a>
-  </p>
-</nav>
+{% include prev-next-nav.html prev='critica' next='levo' %}
 
 {% include project-navigation.html %}
 

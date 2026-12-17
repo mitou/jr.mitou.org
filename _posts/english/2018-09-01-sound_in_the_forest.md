@@ -123,31 +123,7 @@ twitter_card: summary_large_image
 <a href="/final" class="button">成果報告会の情報を見る</a>
 {% endif %}
 
-<nav>
-  <p class='nav prev'>
-    <a href='memory_capsule' title='{% if page.lang == "en" %}Memory Capsule - A Social Networking Service Connecting Through Capsules{% else %}メモリーカプセル - カプセルを通して繋がるSNS{% endif %}'>
-      &larr; {{ translations.navPrev[lang] }}
-      <br>
-      {% if page.lang == 'en' %}
-        Memory Capsule - A Social Netw...
-      {% else %}
-        メモリーカプセル - カプセルを通して繋がるSNS
-      {% endif %}
-    </a>
-  </p>
-
-  <p class='nav next'>
-    <a href='toubans' title='{% if page.lang == "en" %}Toubans! - A Duty Notification Service Configurable and Notifiable via LINE{% else %}Toubans! -LINEで設定・通知できる当番お知らせサービス{% endif %}'>
-      {{ translations.navNext[lang] }} &rarr;
-      <br>
-      {% if page.lang == 'en' %}
-        Toubans! - A Duty Notification...
-      {% else %}
-        Toubans! -LINEで設定・通知できる当番お知らせサービス
-      {% endif %}
-    </a>
-  </p>
-</nav>
+{% include prev-next-nav.html prev='memory_capsule' next='toubans' %}
 
 {% include project-navigation.html %}
 

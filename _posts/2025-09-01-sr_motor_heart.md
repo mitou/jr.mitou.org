@@ -122,31 +122,7 @@ twitter_card: summary_large_image
 <a href="/final" class="button">成果報告会の情報を見る</a>
 {% endif %}
 
-<nav>
-  <p class='nav prev'>
-    <a href='gen5' title='{% if page.lang == "en" %}Gen5 - A Flexible Image Editing Editor Integrating Natural Language and GUI{% else %}Gen5 - 自然言語とGUIの融合による柔軟な画像編集エディタ{% endif %}'>
-      &larr; {{ translations.navPrev[lang] }}
-      <br>
-      {% if page.lang == 'en' %}
-        Gen5 - A Flexible Image Editin...
-      {% else %}
-        Gen5 - 自然言語とGUIの融合による柔軟な画像編集エディタ
-      {% endif %}
-    </a>
-  </p>
-
-  <p class='nav next'>
-    <a href='aikyo' title='{% if page.lang == "en" %}aikyo - A backend framework for creating interconnected AI characters{% else %}aikyo - 相互につながるAIキャラクターを作成するバックエンドフレームワーク{% endif %}'>
-      {{ translations.navNext[lang] }} &rarr;
-      <br>
-      {% if page.lang == 'en' %}
-        aikyo - A backend framework fo...
-      {% else %}
-        aikyo - 相互につながるAIキャラクターを作成するバッ...
-      {% endif %}
-    </a>
-  </p>
-</nav>
+{% include prev-next-nav.html prev='gen5' next='aikyo' %}
 
 {% include project-navigation.html %}
 
