@@ -124,5 +124,5 @@ navNext:
   ja: 次
   en: Next
 navToc:
-  ja: 一覧に戻る
+  ja: 一覧に<wbr>戻る
   en: Back to list

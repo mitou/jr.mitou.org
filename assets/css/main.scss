@@ -526,7 +526,10 @@ footer{
     }
     // 前と次の列を同じ幅にして、題名の長さによらず「一覧に戻る」を帯の中央に置く
     .prev { display: table-cell; color: white; text-align: left;  width: 50%; }
-    .toc  { display: table-cell; color: white; text-align: center; vertical-align: middle; white-space: nowrap; }
+    .toc  { display: table-cell; color: white; text-align: center; vertical-align: middle; white-space: nowrap;
+      // スマホでは <wbr> の位置だけで折り返し（「一覧に／戻る」）、前と次の題名に幅を回す
+      @media screen and (max-width:$phone-width) { white-space: normal; word-break: keep-all; }
+    }
     .next { display: table-cell; color: white; text-align: right; width: 50%; }
     a:link, .nav a:visited { color: white; }
   }
