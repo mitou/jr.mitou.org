@@ -135,6 +135,10 @@ twitter_card: summary_large_image
     </a>
   </p>
 
+  <p class='nav toc'>
+    <a href='{% if page.lang == "en" %}/english/projects/#2018{% else %}/projects/2018#lets_eigo_puzzle{% endif %}'>{{ translations.navToc[lang] }}</a>
+  </p>
+
   <p class='nav next'>
     <a href='smile_meeting_room' title='{% if page.lang == "en" %}Smile Conference Room - Efficient Use of Conference Rooms with IoT{% else %}スマイル会議室 - IoTで会議室の効率的な利用を{% endif %}'>
       {{ translations.navNext[lang] }} &rarr;

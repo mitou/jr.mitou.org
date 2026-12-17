@@ -135,6 +135,10 @@ twitter_card: summary_large_image
     </a>
   </p>
 
+  <p class='nav toc'>
+    <a href='{% if page.lang == "en" %}/english/projects/#2024{% else %}/projects/2024#maglev_sphere_mobility{% endif %}'>{{ translations.navToc[lang] }}</a>
+  </p>
+
   <p class='nav next'>
     <a href='tactica_note' title='{% if page.lang == "en" %}TacticaNote - A Soccer Notebook to Support Verbalization for Youth Players{% else %}TacticaNote - 育成年代の選手の言語化をサポートするサッカーノート{% endif %}'>
       {{ translations.navNext[lang] }} &rarr;

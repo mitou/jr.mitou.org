@@ -135,6 +135,10 @@ twitter_card: summary_large_image
     </a>
   </p>
 
+  <p class='nav toc'>
+    <a href='{% if page.lang == "en" %}/english/projects/#2018{% else %}/projects/2018#corkboard{% endif %}'>{{ translations.navToc[lang] }}</a>
+  </p>
+
   <p class='nav next'>
     <a href='touch_buy' title='{% if page.lang == "en" %}TouchBuy - Exploring the Future of E-Commerce in VR{% else %}TouchBuy - VRにおけるECの在り方の模索{% endif %}'>
       {{ translations.navNext[lang] }} &rarr;

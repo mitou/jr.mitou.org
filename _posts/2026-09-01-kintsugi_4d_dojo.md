@@ -135,6 +135,10 @@ twitter_card: summary_large_image
     </a>
   </p>
 
+  <p class='nav toc'>
+    <a href='{% if page.lang == "en" %}/english/projects/#2026{% else %}/projects/2026#kintsugi_4d_dojo{% endif %}'>{{ translations.navToc[lang] }}</a>
+  </p>
+
   <p class='nav next'>
     <a href='harmonic_seam' title='{% if page.lang == "en" %}HarmonicSeam - A Logic Verification Engine Based on Western Music Theory for Interactive Music{% else %}HarmonicSeam - インタラクティブ音楽のための西洋音楽理論に基づく論理検証エンジン{% endif %}'>
       {{ translations.navNext[lang] }} &rarr;

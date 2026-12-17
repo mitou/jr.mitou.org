@@ -136,6 +136,10 @@ twitter_card: summary_large_image
     </a>
   </p>
 
+  <p class='nav toc'>
+    <a href='{% if page.lang == "en" %}/english/projects/#2026{% else %}/projects/2026#aqua_beacon{% endif %}'>{{ translations.navToc[lang] }}</a>
+  </p>
+
   <p class='nav next'>
     <a href='kintsugi_4d_dojo' title='{% if page.lang == "en" %}Kintsugi 4D Dojo — An Experience and Support App That Makes Kintsugi a Lasting Memory{% else %}Kintsugi 4D Dojo ― 金継ぎを最高の思い出にする体験・支援アプリ{% endif %}'>
       {{ translations.navNext[lang] }} &rarr;

@@ -136,6 +136,10 @@ twitter_card: summary_large_image
     </a>
   </p>
 
+  <p class='nav toc'>
+    <a href='{% if page.lang == "en" %}/english/projects/#2026{% else %}/projects/2026#stellaphonic{% endif %}'>{{ translations.navToc[lang] }}</a>
+  </p>
+
   <p class='nav next'>
     <a href='minera_lens' title='{% if page.lang == "en" %}MineraLens - A 3D Learning App for Exploring the &quot;Why&quot; of Minerals Through Crystal Structures{% else %}MineraLens - 結晶構造から鉱物の「なぜ」を探る3D学習アプリ{% endif %}'>
       {{ translations.navNext[lang] }} &rarr;

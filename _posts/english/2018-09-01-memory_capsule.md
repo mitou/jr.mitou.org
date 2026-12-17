@@ -136,6 +136,10 @@ twitter_card: summary_large_image
     </a>
   </p>
 
+  <p class='nav toc'>
+    <a href='{% if page.lang == "en" %}/english/projects/#2018{% else %}/projects/2018#memory_capsule{% endif %}'>{{ translations.navToc[lang] }}</a>
+  </p>
+
   <p class='nav next'>
     <a href='sound_in_the_forest' title='{% if page.lang == "en" %}Sound in the forest - Representation of &quot;Moving Sound&quot; Using Multiple Smartphones{% else %}Sound in the forest - 複数のスマートフォンによる「動く音」の表現{% endif %}'>
       {{ translations.navNext[lang] }} &rarr;

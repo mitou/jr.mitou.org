@@ -136,6 +136,10 @@ twitter_card: summary_large_image
     </a>
   </p>
 
+  <p class='nav toc'>
+    <a href='{% if page.lang == "en" %}/english/projects/#2022{% else %}/projects/2022#craftere_post{% endif %}'>{{ translations.navToc[lang] }}</a>
+  </p>
+
   <p class='nav next'>
     <a href='fluxel' title='{% if page.lang == "en" %}Fluxel - Development and Application of a Magnetic Levitation Linear Electromagnetic Acceleration Launcher{% else %}Fluxel - 磁気浮上式リニア電磁加速投射機の開発と応用{% endif %}'>
       {{ translations.navNext[lang] }} &rarr;

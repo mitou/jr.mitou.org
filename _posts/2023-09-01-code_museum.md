@@ -135,6 +135,10 @@ twitter_card: summary_large_image
     </a>
   </p>
 
+  <p class='nav toc'>
+    <a href='{% if page.lang == "en" %}/english/projects/#2023{% else %}/projects/2023#code_museum{% endif %}'>{{ translations.navToc[lang] }}</a>
+  </p>
+
   <p class='nav next'>
     <a href='lescued' title='{% if page.lang == "en" %}lescued - A System for Generating Preferred Music Using AI{% else %}lescued - AIで好みの曲を生成するシステム{% endif %}'>
       {{ translations.navNext[lang] }} &rarr;

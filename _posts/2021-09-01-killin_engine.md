@@ -135,6 +135,10 @@ twitter_card: summary_large_image
     </a>
   </p>
 
+  <p class='nav toc'>
+    <a href='{% if page.lang == "en" %}/english/projects/#2021{% else %}/projects/2021#killin_engine{% endif %}'>{{ translations.navToc[lang] }}</a>
+  </p>
+
   <p class='nav next'>
     <a href='web_koten' title='{% if page.lang == "en" %}Web Solo Exhibition - Exploring Online Exhibition Formats Leveraging the Web{% else %}Web個展 - Webであることを活かしたオンライン展示形式の模索{% endif %}'>
       {{ translations.navNext[lang] }} &rarr;

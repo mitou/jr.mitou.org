@@ -136,6 +136,10 @@ twitter_card: summary_large_image
     </a>
   </p>
 
+  <p class='nav toc'>
+    <a href='{% if page.lang == "en" %}/english/projects/#2020{% else %}/projects/2020#spaghetian{% endif %}'>{{ translations.navToc[lang] }}</a>
+  </p>
+
   <p class='nav next'>
     <a href='color_overlap' title='{% if page.lang == "en" %}Color Overlap - A Puzzle Game Using the Three Primary Colors of Light (RGB){% else %}Color Overlap - 光の三原色RGBを使ったパズルゲーム{% endif %}'>
       {{ translations.navNext[lang] }} &rarr;

@@ -136,6 +136,10 @@ twitter_card: summary_large_image
     </a>
   </p>
 
+  <p class='nav toc'>
+    <a href='{% if page.lang == "en" %}/english/projects/#2018{% else %}/projects/2018#camera_translation{% endif %}'>{{ translations.navToc[lang] }}</a>
+  </p>
+
   <p class='nav next'>
     <a href='life_watcher' title='{% if page.lang == "en" %}Life Watcher - An Alert System for Individuals with Sudden Changes in Chronic Conditions{% else %}Life Watcher - 急変する持病を持つ人のための警報システム{% endif %}'>
       {{ translations.navNext[lang] }} &rarr;

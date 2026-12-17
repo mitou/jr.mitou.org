@@ -136,6 +136,10 @@ twitter_card: summary_large_image
     </a>
   </p>
 
+  <p class='nav toc'>
+    <a href='{% if page.lang == "en" %}/english/projects/#2026{% else %}/projects/2026#mahgician{% endif %}'>{{ translations.navToc[lang] }}</a>
+  </p>
+
   <p class='nav next'>
     <a href='origami_cp' title='{% if page.lang == "en" %}An Origami Crease Pattern Creation Tool Using LLMs{% else %}LLMを用いた折り紙展開図作成ツール{% endif %}'>
       {{ translations.navNext[lang] }} &rarr;

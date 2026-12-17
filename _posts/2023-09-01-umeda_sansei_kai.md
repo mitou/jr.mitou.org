@@ -135,6 +135,10 @@ twitter_card: summary_large_image
     </a>
   </p>
 
+  <p class='nav toc'>
+    <a href='{% if page.lang == "en" %}/english/projects/#2023{% else %}/projects/2023#umeda_sansei_kai{% endif %}'>{{ translations.navToc[lang] }}</a>
+  </p>
+
   <p class='nav next'>
     <a href='hato' title='{% if page.lang == "en" %}Hopefully Automatic Train Operation (HATO): Immersive Automatic Model Train Control System{% else %}Hopefully Automatic Train Operation: 没入感を高める!? Nゲージ列車 全自動走行システム{% endif %}'>
       {{ translations.navNext[lang] }} &rarr;

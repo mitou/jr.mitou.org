@@ -136,6 +136,10 @@ twitter_card: summary_large_image
     </a>
   </p>
 
+  <p class='nav toc'>
+    <a href='{% if page.lang == "en" %}/english/projects/#2019{% else %}/projects/2019#manage_stock{% endif %}'>{{ translations.navToc[lang] }}</a>
+  </p>
+
   <p class='nav next'>
     <a href='relay_master' title='{% if page.lang == "en" %}Relay Master{% else %}リレーマスター{% endif %}'>
       {{ translations.navNext[lang] }} &rarr;

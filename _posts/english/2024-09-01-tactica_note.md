@@ -136,6 +136,10 @@ twitter_card: summary_large_image
     </a>
   </p>
 
+  <p class='nav toc'>
+    <a href='{% if page.lang == "en" %}/english/projects/#2024{% else %}/projects/2024#tactica_note{% endif %}'>{{ translations.navToc[lang] }}</a>
+  </p>
+
   <p class='nav next'>
     <a href='fairy_guide' title='{% if page.lang == "en" %}FairyGuide - A Memorable Journey with a Talking Plush Toy{% else %}FairyGuide - しゃべるぬいぐるみとめぐる思い出に残る旅{% endif %}'>
       {{ translations.navNext[lang] }} &rarr;

@@ -136,6 +136,10 @@ twitter_card: summary_large_image
     </a>
   </p>
 
+  <p class='nav toc'>
+    <a href='{% if page.lang == "en" %}/english/projects/#2024{% else %}/projects/2024#picto_plate{% endif %}'>{{ translations.navToc[lang] }}</a>
+  </p>
+
   <p class='nav next'>
     <a href='ai_study' title='{% if page.lang == "en" %}AI study - English Vocabulary Learning App Using Fill-in-the-Blank Questions with LLM{% else %}AI study - LLMによる穴埋め問題を活用した英単語学習アプリ{% endif %}'>
       {{ translations.navNext[lang] }} &rarr;

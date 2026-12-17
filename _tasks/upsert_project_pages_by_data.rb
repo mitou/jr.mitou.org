@@ -194,6 +194,10 @@ projects.each_with_index do |project, index|
        </a>
      </p>
 
+     <p class='nav toc'>
+       <a href='{% if page.lang == "en" %}/english/projects/\##{project[:year]}{% else %}/projects/#{project[:year]}\##{project[:id]}{% endif %}'>{{ translations.navToc[lang] }}</a>
+     </p>
+
      <p class='nav next'>
        <a href='#{next_project[:id]}' title='{% if page.lang == "en" %}#{CGI.escapeHTML next_project[:title_en].to_s}{% else %}#{CGI.escapeHTML next_project[:title]}{% endif %}'>
          {{ translations.navNext[lang] }} &rarr;

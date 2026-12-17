@@ -136,6 +136,10 @@ twitter_card: summary_large_image
     </a>
   </p>
 
+  <p class='nav toc'>
+    <a href='{% if page.lang == "en" %}/english/projects/#2017{% else %}/projects/2017#narratica{% endif %}'>{{ translations.navToc[lang] }}</a>
+  </p>
+
   <p class='nav next'>
     <a href='savacs' title='{% if page.lang == "en" %}Monitoring Photo Stand{% else %}見守りフォトスタンド{% endif %}'>
       {{ translations.navNext[lang] }} &rarr;

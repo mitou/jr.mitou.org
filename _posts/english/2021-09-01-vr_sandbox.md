@@ -136,6 +136,10 @@ twitter_card: summary_large_image
     </a>
   </p>
 
+  <p class='nav toc'>
+    <a href='{% if page.lang == "en" %}/english/projects/#2021{% else %}/projects/2021#vr_sandbox{% endif %}'>{{ translations.navToc[lang] }}</a>
+  </p>
+
   <p class='nav next'>
     <a href='mark_sdgs' title='{% if page.lang == "en" %}Mark Finder! for SDGs{% else %}マークみっけ！for SDGs{% endif %}'>
       {{ translations.navNext[lang] }} &rarr;

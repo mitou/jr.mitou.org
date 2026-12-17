@@ -135,6 +135,10 @@ twitter_card: summary_large_image
     </a>
   </p>
 
+  <p class='nav toc'>
+    <a href='{% if page.lang == "en" %}/english/projects/#2024{% else %}/projects/2024#bento_color{% endif %}'>{{ translations.navToc[lang] }}</a>
+  </p>
+
   <p class='nav next'>
     <a href='mimamori_compass' title='{% if page.lang == "en" %}Monitoring Compass - A Discovery Sharing System for Elderly People with Dementia{% else %}みまもりコンパス - 認知症高齢者のための発見共有システム{% endif %}'>
       {{ translations.navNext[lang] }} &rarr;

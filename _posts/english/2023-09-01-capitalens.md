@@ -136,6 +136,10 @@ twitter_card: summary_large_image
     </a>
   </p>
 
+  <p class='nav toc'>
+    <a href='{% if page.lang == "en" %}/english/projects/#2023{% else %}/projects/2023#capitalens{% endif %}'>{{ translations.navToc[lang] }}</a>
+  </p>
+
   <p class='nav next'>
     <a href='3d_printed_brushless_motor' title='{% if page.lang == "en" %}Creating a DIY Motor with a 3D Printer{% else %}3Dプリンタで作る自作モーター{% endif %}'>
       {{ translations.navNext[lang] }} &rarr;

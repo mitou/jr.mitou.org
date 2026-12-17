@@ -136,6 +136,10 @@ twitter_card: summary_large_image
     </a>
   </p>
 
+  <p class='nav toc'>
+    <a href='{% if page.lang == "en" %}/english/projects/#2025{% else %}/projects/2025#talkboost{% endif %}'>{{ translations.navToc[lang] }}</a>
+  </p>
+
   <p class='nav next'>
     <a href='kigo' title='{% if page.lang == "en" %}KIGO - A Device to Bridge the Psychological Gap Between Deaf and Hearing People -{% else %}KIGO -ろう者と健常者の間の心理的な壁を越える装置-{% endif %}'>
       {{ translations.navNext[lang] }} &rarr;

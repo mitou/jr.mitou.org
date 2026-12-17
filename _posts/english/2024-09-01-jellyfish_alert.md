@@ -136,6 +136,10 @@ twitter_card: summary_large_image
     </a>
   </p>
 
+  <p class='nav toc'>
+    <a href='{% if page.lang == "en" %}/english/projects/#2024{% else %}/projects/2024#jellyfish_alert{% endif %}'>{{ translations.navToc[lang] }}</a>
+  </p>
+
   <p class='nav next'>
     <a href='picto_plate' title='{% if page.lang == "en" %}PictoPlate - An App to Solve Menu Issues in Restaurants{% else %}PictoPlate - レストランでのメニュー問題解決アプリ{% endif %}'>
       {{ translations.navNext[lang] }} &rarr;

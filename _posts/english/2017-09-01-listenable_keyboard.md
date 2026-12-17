@@ -136,6 +136,10 @@ twitter_card: summary_large_image
     </a>
   </p>
 
+  <p class='nav toc'>
+    <a href='{% if page.lang == "en" %}/english/projects/#2017{% else %}/projects/2017#listenable_keyboard{% endif %}'>{{ translations.navToc[lang] }}</a>
+  </p>
+
   <p class='nav next'>
     <a href='smile_iot' title='{% if page.lang == "en" %}SmileI/OT{% else %}SmileI/OT{% endif %}'>
       {{ translations.navNext[lang] }} &rarr;

@@ -136,6 +136,10 @@ twitter_card: summary_large_image
     </a>
   </p>
 
+  <p class='nav toc'>
+    <a href='{% if page.lang == "en" %}/english/projects/#2024{% else %}/projects/2024#tutoriallm{% endif %}'>{{ translations.navToc[lang] }}</a>
+  </p>
+
   <p class='nav next'>
     <a href='qwet' title='{% if page.lang == "en" %}QWET - The World&#39;s First 3D Live Engine That Spreads Emotion{% else %}QWET -  感動を撒き散らす世界初3Dライブエンジン{% endif %}'>
       {{ translations.navNext[lang] }} &rarr;

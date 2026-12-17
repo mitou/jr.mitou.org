@@ -135,6 +135,10 @@ twitter_card: summary_large_image
     </a>
   </p>
 
+  <p class='nav toc'>
+    <a href='{% if page.lang == "en" %}/english/projects/#2024{% else %}/projects/2024#fairy_guide{% endif %}'>{{ translations.navToc[lang] }}</a>
+  </p>
+
   <p class='nav next'>
     <a href='inton' title='{% if page.lang == "en" %}INTON - Intonation Practice App for Broadcasting Club Members{% else %}INTON - 放送部員のためのイントネーション練習アプリ{% endif %}'>
       {{ translations.navNext[lang] }} &rarr;

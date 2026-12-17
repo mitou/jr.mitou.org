@@ -123,3 +123,6 @@ navPrev:
 navNext:
   ja: 次
   en: Next
+navToc:
+  ja: 一覧に戻る
+  en: Back to list

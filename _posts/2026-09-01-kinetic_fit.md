@@ -135,6 +135,10 @@ twitter_card: summary_large_image
     </a>
   </p>
 
+  <p class='nav toc'>
+    <a href='{% if page.lang == "en" %}/english/projects/#2026{% else %}/projects/2026#kinetic_fit{% endif %}'>{{ translations.navToc[lang] }}</a>
+  </p>
+
   <p class='nav next'>
     <a href='pentect' title='{% if page.lang == "en" %}Pentect - A Secure Proxy for Safely Passing Confidential Information to AI{% else %}Pentect - 機密情報をAIに安全に渡すためのセキュアプロキシ{% endif %}'>
       {{ translations.navNext[lang] }} &rarr;

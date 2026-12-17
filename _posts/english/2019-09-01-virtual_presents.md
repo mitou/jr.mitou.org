@@ -136,6 +136,10 @@ twitter_card: summary_large_image
     </a>
   </p>
 
+  <p class='nav toc'>
+    <a href='{% if page.lang == "en" %}/english/projects/#2019{% else %}/projects/2019#virtual_presents{% endif %}'>{{ translations.navToc[lang] }}</a>
+  </p>
+
   <p class='nav next'>
     <a href='edge_guided_anime_characters_generation' title='{% if page.lang == "en" %}Edge-guided Anime Characters Generation{% else %}Edge-guided Anime Characters Generation{% endif %}'>
       {{ translations.navNext[lang] }} &rarr;

@@ -136,6 +136,10 @@ twitter_card: summary_large_image
     </a>
   </p>
 
+  <p class='nav toc'>
+    <a href='{% if page.lang == "en" %}/english/projects/#2026{% else %}/projects/2026#invisible_mind{% endif %}'>{{ translations.navToc[lang] }}</a>
+  </p>
+
   <p class='nav next'>
     <a href='aqua_beacon' title='{% if page.lang == "en" %}AquaBeacon - A System for Localization and Mapping Even in Seaweed Beds by Combining Light and Sound{% else %}AquaBeacon -光と音を組み合わせて藻場でも位置推定とマッピングを行うシステム-{% endif %}'>
       {{ translations.navNext[lang] }} &rarr;

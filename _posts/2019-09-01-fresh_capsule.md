@@ -135,6 +135,10 @@ twitter_card: summary_large_image
     </a>
   </p>
 
+  <p class='nav toc'>
+    <a href='{% if page.lang == "en" %}/english/projects/#2019{% else %}/projects/2019#fresh_capsule{% endif %}'>{{ translations.navToc[lang] }}</a>
+  </p>
+
   <p class='nav next'>
     <a href='smart_vj' title='{% if page.lang == "en" %}SmartVJ - A New Form of Participatory Media Art{% else %}SmartVJ - 参加型の新しいメディアアート{% endif %}'>
       {{ translations.navNext[lang] }} &rarr;

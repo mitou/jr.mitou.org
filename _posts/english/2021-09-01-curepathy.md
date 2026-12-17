@@ -136,6 +136,10 @@ twitter_card: summary_large_image
     </a>
   </p>
 
+  <p class='nav toc'>
+    <a href='{% if page.lang == "en" %}/english/projects/#2021{% else %}/projects/2021#curepathy{% endif %}'>{{ translations.navToc[lang] }}</a>
+  </p>
+
   <p class='nav next'>
     <a href='researcheck' title='{% if page.lang == "en" %}Researcheck - Research Study Support Application{% else %}Researcheck-調べ学習サポートアプリ-{% endif %}'>
       {{ translations.navNext[lang] }} &rarr;

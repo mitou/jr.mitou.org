@@ -136,6 +136,10 @@ twitter_card: summary_large_image
     </a>
   </p>
 
+  <p class='nav toc'>
+    <a href='{% if page.lang == "en" %}/english/projects/#2020{% else %}/projects/2020#brush_talk{% endif %}'>{{ translations.navToc[lang] }}</a>
+  </p>
+
   <p class='nav next'>
     <a href='spaghetian' title='{% if page.lang == "en" %}Spaghetian - Building a CPU Using Only Electricity and Electromagnets{% else %}Spaghetian - 電気と電磁石だけでCPUを自作する！{% endif %}'>
       {{ translations.navNext[lang] }} &rarr;

@@ -136,6 +136,10 @@ twitter_card: summary_large_image
     </a>
   </p>
 
+  <p class='nav toc'>
+    <a href='{% if page.lang == "en" %}/english/projects/#2017{% else %}/projects/2017#music_reminder{% endif %}'>{{ translations.navToc[lang] }}</a>
+  </p>
+
   <p class='nav next'>
     <a href='papa' title='{% if page.lang == "en" %}Proposal for a Web Application to Support Information Sharing and Scheduling in School Settings{% else %}学校現場における情報共有やスケジューリングを支援するウェブアプリの提案{% endif %}'>
       {{ translations.navNext[lang] }} &rarr;

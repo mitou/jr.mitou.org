@@ -136,6 +136,10 @@ twitter_card: summary_large_image
     </a>
   </p>
 
+  <p class='nav toc'>
+    <a href='{% if page.lang == "en" %}/english/projects/#2023{% else %}/projects/2023#niwangojs{% endif %}'>{{ translations.navToc[lang] }}</a>
+  </p>
+
   <p class='nav next'>
     <a href='stask' title='{% if page.lang == "en" %}Stask - An App to Assist Students with Task Progress{% else %}Stask - 学生の課題進捗を助けるアプリ{% endif %}'>
       {{ translations.navNext[lang] }} &rarr;

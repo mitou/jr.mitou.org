@@ -135,6 +135,10 @@ twitter_card: summary_large_image
     </a>
   </p>
 
+  <p class='nav toc'>
+    <a href='{% if page.lang == "en" %}/english/projects/#2024{% else %}/projects/2024#mimamori_compass{% endif %}'>{{ translations.navToc[lang] }}</a>
+  </p>
+
   <p class='nav next'>
     <a href='co_encoder' title='{% if page.lang == "en" %}Co-Encoder - Context Compression Encoder for LLMs{% else %}Co-Encoder - LLMのためのコンテキスト圧縮エンコーダ{% endif %}'>
       {{ translations.navNext[lang] }} &rarr;

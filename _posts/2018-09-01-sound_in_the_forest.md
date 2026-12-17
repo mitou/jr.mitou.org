@@ -135,6 +135,10 @@ twitter_card: summary_large_image
     </a>
   </p>
 
+  <p class='nav toc'>
+    <a href='{% if page.lang == "en" %}/english/projects/#2018{% else %}/projects/2018#sound_in_the_forest{% endif %}'>{{ translations.navToc[lang] }}</a>
+  </p>
+
   <p class='nav next'>
     <a href='toubans' title='{% if page.lang == "en" %}Toubans! - A Duty Notification Service Configurable and Notifiable via LINE{% else %}Toubans! -LINEで設定・通知できる当番お知らせサービス{% endif %}'>
       {{ translations.navNext[lang] }} &rarr;

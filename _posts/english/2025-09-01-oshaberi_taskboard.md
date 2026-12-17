@@ -138,6 +138,10 @@ twitter_card: summary_large_image
     </a>
   </p>
 
+  <p class='nav toc'>
+    <a href='{% if page.lang == "en" %}/english/projects/#2025{% else %}/projects/2025#oshaberi_taskboard{% endif %}'>{{ translations.navToc[lang] }}</a>
+  </p>
+
   <p class='nav next'>
     <a href='mathmosis' title='{% if page.lang == "en" %}Mathmosis - A Tablet Application Equipped with an AI for Supporting Mathematics Learning{% else %}Mathmosis - 数学学習支援AIを搭載したタブレット向けアプリ{% endif %}'>
       {{ translations.navNext[lang] }} &rarr;

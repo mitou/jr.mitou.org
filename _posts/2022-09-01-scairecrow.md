@@ -135,6 +135,10 @@ twitter_card: summary_large_image
     </a>
   </p>
 
+  <p class='nav toc'>
+    <a href='{% if page.lang == "en" %}/english/projects/#2022{% else %}/projects/2022#scairecrow{% endif %}'>{{ translations.navToc[lang] }}</a>
+  </p>
+
   <p class='nav next'>
     <a href='sanitas' title='{% if page.lang == "en" %}Sanitas: An App Supporting Beauty and Health by Sharing Effort Data{% else %}Sanitas 努力量を共有して美容と健康を支えるアプリ{% endif %}'>
       {{ translations.navNext[lang] }} &rarr;

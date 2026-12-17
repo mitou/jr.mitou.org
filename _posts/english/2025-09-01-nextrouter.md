@@ -136,6 +136,10 @@ twitter_card: summary_large_image
     </a>
   </p>
 
+  <p class='nav toc'>
+    <a href='{% if page.lang == "en" %}/english/projects/#2025{% else %}/projects/2025#nextrouter{% endif %}'>{{ translations.navToc[lang] }}</a>
+  </p>
+
   <p class='nav next'>
     <a href='talkboost' title='{% if page.lang == "en" %}TalkBoost - An application that promotes spontaneous speech and supports active communication for people who stutter{% else %}TalkBoost - 吃音者の発話の自発性を促進し、積極的に話すことを支援するアプリ{% endif %}'>
       {{ translations.navNext[lang] }} &rarr;

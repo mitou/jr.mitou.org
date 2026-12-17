@@ -136,6 +136,10 @@ twitter_card: summary_large_image
     </a>
   </p>
 
+  <p class='nav toc'>
+    <a href='{% if page.lang == "en" %}/english/projects/#2026{% else %}/projects/2026#jenga_builder{% endif %}'>{{ translations.navToc[lang] }}</a>
+  </p>
+
   <p class='nav next'>
     <a href='aroute' title='{% if page.lang == "en" %}~ARoute~ &quot;A 3D Map for Intuitively Understanding Train Stations&quot;{% else %}~ARoute~「駅構内を直感的に理解できる3Dマップ」{% endif %}'>
       {{ translations.navNext[lang] }} &rarr;

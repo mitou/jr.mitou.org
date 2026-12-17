@@ -136,6 +136,10 @@ twitter_card: summary_large_image
     </a>
   </p>
 
+  <p class='nav toc'>
+    <a href='{% if page.lang == "en" %}/english/projects/#2022{% else %}/projects/2022#nu_desktop{% endif %}'>{{ translations.navToc[lang] }}</a>
+  </p>
+
   <p class='nav next'>
     <a href='noxicel' title='{% if page.lang == "en" %}Noxicel - An English Vocabulary Learning App Using English Composition and AI{% else %}Noxicel - 英作文とAIを用いた英単語学習アプリ{% endif %}'>
       {{ translations.navNext[lang] }} &rarr;

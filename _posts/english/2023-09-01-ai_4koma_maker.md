@@ -136,6 +136,10 @@ twitter_card: summary_large_image
     </a>
   </p>
 
+  <p class='nav toc'>
+    <a href='{% if page.lang == "en" %}/english/projects/#2023{% else %}/projects/2023#ai_4koma_maker{% endif %}'>{{ translations.navToc[lang] }}</a>
+  </p>
+
   <p class='nav next'>
     <a href='be_free' title='{% if page.lang == "en" %}Be Free - An App That Allows Non-Speakers to Communicate Freely{% else %}Be Free - 話せない人が自由に会話できるアプリ{% endif %}'>
       {{ translations.navNext[lang] }} &rarr;

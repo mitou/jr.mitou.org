@@ -135,6 +135,10 @@ twitter_card: summary_large_image
     </a>
   </p>
 
+  <p class='nav toc'>
+    <a href='{% if page.lang == "en" %}/english/projects/#2017{% else %}/projects/2017#fall_in_friends{% endif %}'>{{ translations.navToc[lang] }}</a>
+  </p>
+
   <p class='nav next'>
     <a href='draw_code' title='{% if page.lang == "en" %}DrawCode: Create HTML Freely by Connecting Blocks{% else %}DrawCode　〜ブロックをつなげて自由にHTMLを描こう〜{% endif %}'>
       {{ translations.navNext[lang] }} &rarr;

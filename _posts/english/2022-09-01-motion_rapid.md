@@ -136,6 +136,10 @@ twitter_card: summary_large_image
     </a>
   </p>
 
+  <p class='nav toc'>
+    <a href='{% if page.lang == "en" %}/english/projects/#2022{% else %}/projects/2022#motion_rapid{% endif %}'>{{ translations.navToc[lang] }}</a>
+  </p>
+
   <p class='nav next'>
     <a href='michishirube' title='{% if page.lang == "en" %}Smart Guide Cane &#39;Michishirube&#39; ~ AI-Powered White Cane for Assisting the Visually Impaired ~{% else %}スマート盲導杖『みちしる兵衛』～AI搭載白杖による視覚障害者歩行支援～{% endif %}'>
       {{ translations.navNext[lang] }} &rarr;

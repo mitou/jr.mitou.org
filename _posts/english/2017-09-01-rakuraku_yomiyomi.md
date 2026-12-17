@@ -136,6 +136,10 @@ twitter_card: summary_large_image
     </a>
   </p>
 
+  <p class='nav toc'>
+    <a href='{% if page.lang == "en" %}/english/projects/#2017{% else %}/projects/2017#rakuraku_yomiyomi{% endif %}'>{{ translations.navToc[lang] }}</a>
+  </p>
+
   <p class='nav next'>
     <a href='music_reminder' title='{% if page.lang == "en" %}Proposal for a Smartphone Application that Recommends Music Based on Personal Experiences{% else %}個人の経験に紐づいた楽曲を推薦するスマートフォンアプリケーションの提案{% endif %}'>
       {{ translations.navNext[lang] }} &rarr;

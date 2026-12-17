@@ -136,6 +136,10 @@ twitter_card: summary_large_image
     </a>
   </p>
 
+  <p class='nav toc'>
+    <a href='{% if page.lang == "en" %}/english/projects/#2018{% else %}/projects/2018#smile_meeting_room{% endif %}'>{{ translations.navToc[lang] }}</a>
+  </p>
+
   <p class='nav next'>
     <a href='vreath' title='{% if page.lang == "en" %}Vreath - Development of a Unique Consensus Algorithm to Lower Barriers to Acquiring Cryptocurrency{% else %}Vreath - 暗号通貨の入手障壁を下げるための、独自合意アルゴリズムの開発{% endif %}'>
       {{ translations.navNext[lang] }} &rarr;

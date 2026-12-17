@@ -136,6 +136,10 @@ twitter_card: summary_large_image
     </a>
   </p>
 
+  <p class='nav toc'>
+    <a href='{% if page.lang == "en" %}/english/projects/#2021{% else %}/projects/2021#cybotanic{% endif %}'>{{ translations.navToc[lang] }}</a>
+  </p>
+
   <p class='nav next'>
     <a href='telport' title='{% if page.lang == "en" %}TELPort: High-Speed Communication Protocol Using Sound Waves and Transmission/Reception Application via Speaker and Microphone{% else %}TELPort/テルポート：音波による高速通信プロトコル及び、スピーカーとマイクを介した送受信アプリ{% endif %}'>
       {{ translations.navNext[lang] }} &rarr;

@@ -135,6 +135,10 @@ twitter_card: summary_large_image
     </a>
   </p>
 
+  <p class='nav toc'>
+    <a href='{% if page.lang == "en" %}/english/projects/#2024{% else %}/projects/2024#reproduce{% endif %}'>{{ translations.navToc[lang] }}</a>
+  </p>
+
   <p class='nav next'>
     <a href='maglev_sphere_mobility' title='{% if page.lang == "en" %}Development of a Magnetic Levitation Spherical Drive Mobility System{% else %}磁気浮上型球体駆動モビリティーの開発{% endif %}'>
       {{ translations.navNext[lang] }} &rarr;

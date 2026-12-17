@@ -135,6 +135,10 @@ twitter_card: summary_large_image
     </a>
   </p>
 
+  <p class='nav toc'>
+    <a href='{% if page.lang == "en" %}/english/projects/#2016{% else %}/projects/2016#vr_picture_book_maker{% endif %}'>{{ translations.navToc[lang] }}</a>
+  </p>
+
   <p class='nav next'>
     <a href='smart_pen' title='{% if page.lang == "en" %}Smart Pen{% else %}スマートペン{% endif %}'>
       {{ translations.navNext[lang] }} &rarr;

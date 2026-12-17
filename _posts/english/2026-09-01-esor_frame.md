@@ -136,6 +136,10 @@ twitter_card: summary_large_image
     </a>
   </p>
 
+  <p class='nav toc'>
+    <a href='{% if page.lang == "en" %}/english/projects/#2026{% else %}/projects/2026#esor_frame{% endif %}'>{{ translations.navToc[lang] }}</a>
+  </p>
+
   <p class='nav next'>
     <a href='nagi' title='{% if page.lang == "en" %}nagi - A Device That Suppresses Unconscious Scratching in Atopic Dermatitis{% else %}nagi - アトピー性皮膚炎の無意識の掻破行動を抑制するデバイス{% endif %}'>
       {{ translations.navNext[lang] }} &rarr;

@@ -136,6 +136,10 @@ twitter_card: summary_large_image
     </a>
   </p>
 
+  <p class='nav toc'>
+    <a href='{% if page.lang == "en" %}/english/projects/#2017{% else %}/projects/2017#anki_cookie{% endif %}'>{{ translations.navToc[lang] }}</a>
+  </p>
+
   <p class='nav next'>
     <a href='narratica' title='{% if page.lang == "en" %}narratica: Story Consultant{% else %}narratica〜ストーリーコンサルタント〜{% endif %}'>
       {{ translations.navNext[lang] }} &rarr;

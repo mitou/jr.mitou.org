@@ -136,6 +136,10 @@ twitter_card: summary_large_image
     </a>
   </p>
 
+  <p class='nav toc'>
+    <a href='{% if page.lang == "en" %}/english/projects/#2019{% else %}/projects/2019#relay_master{% endif %}'>{{ translations.navToc[lang] }}</a>
+  </p>
+
   <p class='nav next'>
     <a href='virtual_presents' title='{% if page.lang == "en" %}VirtualPresents - A Web Service for Use in Virtual Worlds{% else %}VirtualPresents - 仮想世界で用いるWebサービス{% endif %}'>
       {{ translations.navNext[lang] }} &rarr;

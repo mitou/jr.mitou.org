@@ -136,6 +136,10 @@ twitter_card: summary_large_image
     </a>
   </p>
 
+  <p class='nav toc'>
+    <a href='{% if page.lang == "en" %}/english/projects/#2026{% else %}/projects/2026#minera_lens{% endif %}'>{{ translations.navToc[lang] }}</a>
+  </p>
+
   <p class='nav next'>
     <a href='mahgician' title='{% if page.lang == "en" %}Mahgician - A Mahjong System That Blends the Real and the Digital with IoT Tiles{% else %}Mahgician - IoT牌によるリアルとデジタルを融合する麻雀システム{% endif %}'>
       {{ translations.navNext[lang] }} &rarr;

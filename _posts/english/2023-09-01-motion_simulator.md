@@ -136,6 +136,10 @@ twitter_card: summary_large_image
     </a>
   </p>
 
+  <p class='nav toc'>
+    <a href='{% if page.lang == "en" %}/english/projects/#2023{% else %}/projects/2023#motion_simulator{% endif %}'>{{ translations.navToc[lang] }}</a>
+  </p>
+
   <p class='nav next'>
     <a href='bakusoku_agv' title='{% if page.lang == "en" %}Development of a New Independent Steering Mechanism and AGV Module Using It{% else %}新型独立ステアリング機構の開発およびそれを用いたAGVモジュールの開発{% endif %}'>
       {{ translations.navNext[lang] }} &rarr;

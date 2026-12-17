@@ -136,6 +136,10 @@ twitter_card: summary_large_image
     </a>
   </p>
 
+  <p class='nav toc'>
+    <a href='{% if page.lang == "en" %}/english/projects/#2024{% else %}/projects/2024#sakubun_otasuke{% endif %}'>{{ translations.navToc[lang] }}</a>
+  </p>
+
   <p class='nav next'>
     <a href='bento_color' title='{% if page.lang == "en" %}BentoColor - An App for Easily Creating Colorful Bento Boxes Using Templates{% else %}BentoColor - テンプレートを使って簡単に彩り豊かなお弁当を作るアプリ{% endif %}'>
       {{ translations.navNext[lang] }} &rarr;

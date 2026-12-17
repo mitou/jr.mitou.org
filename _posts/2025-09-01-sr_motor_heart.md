@@ -135,6 +135,10 @@ twitter_card: summary_large_image
     </a>
   </p>
 
+  <p class='nav toc'>
+    <a href='{% if page.lang == "en" %}/english/projects/#2025{% else %}/projects/2025#sr_motor_heart{% endif %}'>{{ translations.navToc[lang] }}</a>
+  </p>
+
   <p class='nav next'>
     <a href='aikyo' title='{% if page.lang == "en" %}aikyo - A backend framework for creating interconnected AI characters{% else %}aikyo - 相互につながるAIキャラクターを作成するバックエンドフレームワーク{% endif %}'>
       {{ translations.navNext[lang] }} &rarr;

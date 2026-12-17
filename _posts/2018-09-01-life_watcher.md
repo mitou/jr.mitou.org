@@ -135,6 +135,10 @@ twitter_card: summary_large_image
     </a>
   </p>
 
+  <p class='nav toc'>
+    <a href='{% if page.lang == "en" %}/english/projects/#2018{% else %}/projects/2018#life_watcher{% endif %}'>{{ translations.navToc[lang] }}</a>
+  </p>
+
   <p class='nav next'>
     <a href='utips' title='{% if page.lang == "en" %}UTIPS - Household Information Sharing Service{% else %}UTIPS - 家事の情報共有サービス{% endif %}'>
       {{ translations.navNext[lang] }} &rarr;

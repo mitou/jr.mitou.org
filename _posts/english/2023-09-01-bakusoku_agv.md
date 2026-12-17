@@ -136,6 +136,10 @@ twitter_card: summary_large_image
     </a>
   </p>
 
+  <p class='nav toc'>
+    <a href='{% if page.lang == "en" %}/english/projects/#2023{% else %}/projects/2023#bakusoku_agv{% endif %}'>{{ translations.navToc[lang] }}</a>
+  </p>
+
   <p class='nav next'>
     <a href='niwangojs' title='{% if page.lang == "en" %}niwango.js - An Execution Engine for Niwango, Programmable via Video Comments{% else %}niwango.js - 動画のコメントでプログラミング可能なニワン語の実行エンジン{% endif %}'>
       {{ translations.navNext[lang] }} &rarr;

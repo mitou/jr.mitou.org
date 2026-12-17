@@ -135,6 +135,10 @@ twitter_card: summary_large_image
     </a>
   </p>
 
+  <p class='nav toc'>
+    <a href='{% if page.lang == "en" %}/english/projects/#2023{% else %}/projects/2023#3d_printed_brushless_motor{% endif %}'>{{ translations.navToc[lang] }}</a>
+  </p>
+
   <p class='nav next'>
     <a href='code_museum' title='{% if page.lang == "en" %}Code Museum - A Source Code Editor Specializing Only in Reading{% else %}Code Museum - 読むことだけに特化したソースコードエディタ{% endif %}'>
       {{ translations.navNext[lang] }} &rarr;

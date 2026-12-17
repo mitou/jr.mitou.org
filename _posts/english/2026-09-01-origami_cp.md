@@ -136,6 +136,10 @@ twitter_card: summary_large_image
     </a>
   </p>
 
+  <p class='nav toc'>
+    <a href='{% if page.lang == "en" %}/english/projects/#2026{% else %}/projects/2026#origami_cp{% endif %}'>{{ translations.navToc[lang] }}</a>
+  </p>
+
   <p class='nav next'>
     <a href='omochi' title='{% if page.lang == "en" %}Omochi - A Common Control Interface for Every Program{% else %}Omochi - あらゆるプログラムに、共通の操作口を{% endif %}'>
       {{ translations.navNext[lang] }} &rarr;

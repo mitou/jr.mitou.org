@@ -135,6 +135,10 @@ twitter_card: summary_large_image
     </a>
   </p>
 
+  <p class='nav toc'>
+    <a href='{% if page.lang == "en" %}/english/projects/#2019{% else %}/projects/2019#edge_guided_anime_characters_generation{% endif %}'>{{ translations.navToc[lang] }}</a>
+  </p>
+
   <p class='nav next'>
     <a href='mallet' title='{% if page.lang == "en" %}Mallet - A Simple Application Development Environment for Mobile Devices{% else %}Mallet - モバイル端末用簡易アプリ開発環境{% endif %}'>
       {{ translations.navNext[lang] }} &rarr;

@@ -135,6 +135,10 @@ twitter_card: summary_large_image
     </a>
   </p>
 
+  <p class='nav toc'>
+    <a href='{% if page.lang == "en" %}/english/projects/#2025{% else %}/projects/2025#mathmosis{% endif %}'>{{ translations.navToc[lang] }}</a>
+  </p>
+
   <p class='nav next'>
     <a href='paper_cad' title='{% if page.lang == "en" %}Paper CAD - An Integrated 2D/3D CAD System for Easy Design of Architectural Models{% else %}Paper CAD - ミニチュア建物を簡単に設計するための2D/3D統合CAD{% endif %}'>
       {{ translations.navNext[lang] }} &rarr;

@@ -136,6 +136,10 @@ twitter_card: summary_large_image
     </a>
   </p>
 
+  <p class='nav toc'>
+    <a href='{% if page.lang == "en" %}/english/projects/#2023{% else %}/projects/2023#voice_genius{% endif %}'>{{ translations.navToc[lang] }}</a>
+  </p>
+
   <p class='nav next'>
     <a href='a9n' title='{% if page.lang == "en" %}A9N: A Microkernel Achieving Portability Using HAL{% else %}A9N: HALを用いて移植容易性を実現するマイクロカーネル{% endif %}'>
       {{ translations.navNext[lang] }} &rarr;

@@ -135,6 +135,10 @@ twitter_card: summary_large_image
     </a>
   </p>
 
+  <p class='nav toc'>
+    <a href='{% if page.lang == "en" %}/english/projects/#2024{% else %}/projects/2024#co_encoder{% endif %}'>{{ translations.navToc[lang] }}</a>
+  </p>
+
   <p class='nav next'>
     <a href='tutoriallm' title='{% if page.lang == "en" %}TutoriaLLM - Programming learning software with AI Tutorials{% else %}TutoriaLLM - AIチュートリアルを使ったプログラミング学習ソフトウェア{% endif %}'>
       {{ translations.navNext[lang] }} &rarr;
