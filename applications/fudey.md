@@ -7,38 +7,4 @@ description: |
 thumbnail: /assets/img/projects/2025/fudey.webp
 ---
 
-{% assign pj = site.data.projects | where_exp: "pj", "pj.id == 'fudey'" | first %}
-
-{% include prev-next-nav.html prev='harmonic_seam' next='uminavi' prev_label='前の提案書' next_label='次の提案書' class='top' %}
-
-<p style='padding: 50px 0px 10px;'>{{ page.description }}</p>
-
-{% include render-pdf.html project_id=pj.id %}
-
-<div class='flex'>
-  <a class="button" href="/applications/{{ pj.id }}.pdf">PDF で見る</a>
-</div>
-
-<div class='note' style='margin: 30px auto 50px;'><small>上記の提案書の状態から、約半年間の支援を得た結果が下記の<a href='#final'>成果報告会での発表</a>となります。<br><br><img src="/assets/img/schedule_sample.webp" alt="提案書サンプルの状態" loading="lazy"></small></div>
-
-<h3 id='final' style='margin-top: 60px;'>
-   <a href='#final'><i class='fa-solid fa-graduation-cap'></i></a>
-   {{ pj.title }}
-   <a href='/projects/{{ pj.year }}/{{ pj.id }}'><i class='fa-solid fa-arrow-up-right-from-square'></i></a>
-</h3>
-
-<div class="youtube">
-  {% include youtube-embed.html id=pj.final start=pj.final_start %}
-</div>
-
-<p  style='margin-top: 40px;'>{{ pj.description }}</p>
-
-<div class='flex'>
-  <a class="button" href='https://twitter.com/intent/tweet?text=提案書サンプル%20-%20Fudey - Sensory Calligraphy&hashtags=未踏ジュニア&url={{ site.url }}/applications/{{ pj.id }}&lang=ja&related=mitoujr'>ツイートする</a>
-</div>
-
-{% include prev-next-nav.html prev='harmonic_seam' next='uminavi' prev_label='前の提案書' next_label='次の提案書' %}
-
-<ul style='list-style: none; text-align: center; padding: 30px 0px;'>
-  <li style='display: inline-block; margin: auto 10px;'><a href='/applications#sample'>&raquo; 提案書サンプルの一覧に戻る</a></li>
-</ul>
+{% include sample-page.html id='fudey' prev='harmonic_seam' next='uminavi' %}

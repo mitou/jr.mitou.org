@@ -1,7 +1,6 @@
 #!/usr/bin/env ruby
 
 require 'yaml'
-require 'cgi'
 
 # 既存のサンプルページを削除する。後で作り直す。
 Dir.glob("./applications/*.md"  ).each { File.delete(it) unless it.split('/').last.start_with? 'index.md' }
@@ -18,10 +17,6 @@ project_samples.each_with_index do |project, index|
   prev_project  = project_samples.rotate(project_index - 1).first
   next_project  = project_samples.rotate(project_index + 1).first
 
-  # 前後の提案書への帯（_includes/prev-next-nav.html）。ページの上と下に置く
-  sample_nav     = "{% include prev-next-nav.html prev='#{prev_project[:id]}' next='#{next_project[:id]}' prev_label='前の提案書' next_label='次の提案書' %}"
-  sample_nav_top = sample_nav.sub(' %}', " class='top' %}")
-
   sample_path = "./applications/#{project[:id]}.md"
   sample_page = <<~PROJECT_SAMPLE_PAGE
     ---
@@ -33,41 +28,7 @@ project_samples.each_with_index do |project, index|
     thumbnail: /assets/img/projects/#{project[:year]}/#{project[:id]}.webp
     ---
 
-    {% assign pj = site.data.projects | where_exp: "pj", "pj.id == '#{project[:id]}'" | first %}
-
-    #{sample_nav_top}
-
-    <p style='padding: 50px 0px 10px;'>{{ page.description }}</p>
-
-    {% include render-pdf.html project_id=pj.id %}
-
-    <div class='flex'>
-      <a class="button" href="/applications/{{ pj.id }}.pdf">PDF で見る</a>
-    </div>
-
-    <div class='note' style='margin: 30px auto 50px;'><small>上記の提案書の状態から、約半年間の支援を得た結果が下記の<a href='#final'>成果報告会での発表</a>となります。<br><br><img src="/assets/img/schedule_sample.webp" alt="提案書サンプルの状態" loading="lazy"></small></div>
-
-    <h3 id='final' style='margin-top: 60px;'>
-       <a href='#final'><i class='fa-solid fa-graduation-cap'></i></a>
-       {{ pj.title }}
-       <a href='/projects/{{ pj.year }}/{{ pj.id }}'><i class='fa-solid fa-arrow-up-right-from-square'></i></a>
-    </h3>
-
-    <div class="youtube">
-      {% include youtube-embed.html id=pj.final start=pj.final_start %}
-    </div>
-
-    <p  style='margin-top: 40px;'>{{ pj.description }}</p>
-
-    <div class='flex'>
-      <a class="button" href='https://twitter.com/intent/tweet?text=提案書サンプル%20-%20#{CGI.escapeHTML project[:title]}&hashtags=未踏ジュニア&url={{ site.url }}/applications/{{ pj.id }}&lang=ja&related=mitoujr'>ツイートする</a>
-    </div>
-
-    #{sample_nav}
-
-    <ul style='list-style: none; text-align: center; padding: 30px 0px;'>
-      <li style='display: inline-block; margin: auto 10px;'><a href='/applications#sample'>&raquo; 提案書サンプルの一覧に戻る</a></li>
-    </ul>
+    {% include sample-page.html id='#{project[:id]}' prev='#{prev_project[:id]}' next='#{next_project[:id]}' %}
   PROJECT_SAMPLE_PAGE
 
   #puts sample_page
