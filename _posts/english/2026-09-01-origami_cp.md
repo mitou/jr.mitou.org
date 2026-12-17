@@ -123,31 +123,7 @@ twitter_card: summary_large_image
 <a href="/final" class="button">成果報告会の情報を見る</a>
 {% endif %}
 
-<nav>
-  <p class='nav prev'>
-    <a href='mahgician' title='{% if page.lang == "en" %}Mahgician - A Mahjong System That Blends the Real and the Digital with IoT Tiles{% else %}Mahgician - IoT牌によるリアルとデジタルを融合する麻雀システム{% endif %}'>
-      &larr; {{ translations.navPrev[lang] }}
-      <br>
-      {% if page.lang == 'en' %}
-        Mahgician - A Mahjong System T...
-      {% else %}
-        Mahgician - IoT牌によるリアルとデジタルを融合...
-      {% endif %}
-    </a>
-  </p>
-
-  <p class='nav next'>
-    <a href='omochi' title='{% if page.lang == "en" %}Omochi - A Common Control Interface for Every Program{% else %}Omochi - あらゆるプログラムに、共通の操作口を{% endif %}'>
-      {{ translations.navNext[lang] }} &rarr;
-      <br>
-      {% if page.lang == 'en' %}
-        Omochi - A Common Control Inte...
-      {% else %}
-        Omochi - あらゆるプログラムに、共通の操作口を
-      {% endif %}
-    </a>
-  </p>
-</nav>
+{% include prev-next-nav.html prev='mahgician' next='omochi' %}
 
 {% include project-navigation.html %}
 

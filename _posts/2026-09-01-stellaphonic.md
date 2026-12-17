@@ -122,31 +122,7 @@ twitter_card: summary_large_image
 <a href="/final" class="button">成果報告会の情報を見る</a>
 {% endif %}
 
-<nav>
-  <p class='nav prev'>
-    <a href='pentect' title='{% if page.lang == "en" %}Pentect - A Secure Proxy for Safely Passing Confidential Information to AI{% else %}Pentect - 機密情報をAIに安全に渡すためのセキュアプロキシ{% endif %}'>
-      &larr; {{ translations.navPrev[lang] }}
-      <br>
-      {% if page.lang == 'en' %}
-        Pentect - A Secure Proxy for S...
-      {% else %}
-        Pentect - 機密情報をAIに安全に渡すためのセキュア...
-      {% endif %}
-    </a>
-  </p>
-
-  <p class='nav next'>
-    <a href='minera_lens' title='{% if page.lang == "en" %}MineraLens - A 3D Learning App for Exploring the &quot;Why&quot; of Minerals Through Crystal Structures{% else %}MineraLens - 結晶構造から鉱物の「なぜ」を探る3D学習アプリ{% endif %}'>
-      {{ translations.navNext[lang] }} &rarr;
-      <br>
-      {% if page.lang == 'en' %}
-        MineraLens - A 3D Learning App...
-      {% else %}
-        MineraLens - 結晶構造から鉱物の「なぜ」を探る3...
-      {% endif %}
-    </a>
-  </p>
-</nav>
+{% include prev-next-nav.html prev='pentect' next='minera_lens' %}
 
 {% include project-navigation.html %}
 

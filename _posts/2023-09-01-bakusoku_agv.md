@@ -122,31 +122,7 @@ twitter_card: summary_large_image
 <a href="/final" class="button">成果報告会の情報を見る</a>
 {% endif %}
 
-<nav>
-  <p class='nav prev'>
-    <a href='motion_simulator' title='{% if page.lang == "en" %}Creating a Motion Simulator from Scratch{% else %}ゼロから作るMotion Simulator{% endif %}'>
-      &larr; {{ translations.navPrev[lang] }}
-      <br>
-      {% if page.lang == 'en' %}
-        Creating a Motion Simulator fr...
-      {% else %}
-        ゼロから作るMotion Simulator
-      {% endif %}
-    </a>
-  </p>
-
-  <p class='nav next'>
-    <a href='niwangojs' title='{% if page.lang == "en" %}niwango.js - An Execution Engine for Niwango, Programmable via Video Comments{% else %}niwango.js - 動画のコメントでプログラミング可能なニワン語の実行エンジン{% endif %}'>
-      {{ translations.navNext[lang] }} &rarr;
-      <br>
-      {% if page.lang == 'en' %}
-        niwango.js - An Execution Engi...
-      {% else %}
-        niwango.js - 動画のコメントでプログラミング可能...
-      {% endif %}
-    </a>
-  </p>
-</nav>
+{% include prev-next-nav.html prev='motion_simulator' next='niwangojs' %}
 
 {% include project-navigation.html %}
 

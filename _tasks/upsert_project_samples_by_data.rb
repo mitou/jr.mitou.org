@@ -2,9 +2,6 @@
 
 require 'yaml'
 require 'cgi'
-#require 'active_support/all'
-require 'active_support/core_ext/string/filters'
-TRUNCATE_LENGTH = 33
 
 # 既存のサンプルページを削除する。後で作り直す。
 Dir.glob("./applications/*.md"  ).each { File.delete(it) unless it.split('/').last.start_with? 'index.md' }
@@ -21,23 +18,9 @@ project_samples.each_with_index do |project, index|
   prev_project  = project_samples.rotate(project_index - 1).first
   next_project  = project_samples.rotate(project_index + 1).first
 
-  sample_nav = <<~SAMPLE_NAV.chomp
-    <nav>
-      <p class='nav prev'>
-        <a href='#{prev_project[:id]}' title='#{CGI.escapeHTML prev_project[:title]}'>
-          &larr; 前の提案書
-          <span class='nav-title'><br>#{ prev_project[:title].truncate(TRUNCATE_LENGTH) }</span>
-        </a>
-      </p>
-
-      <p class='nav next'>
-        <a href='#{next_project[:id]}' title='#{CGI.escapeHTML next_project[:title]}'>
-          次の提案書 &rarr;
-          <span class='nav-title'><br>#{ next_project[:title].truncate(TRUNCATE_LENGTH) }</span>
-        </a>
-      </p>
-    </nav>
-  SAMPLE_NAV
+  # 前後の提案書への帯（_includes/prev-next-nav.html）。ページの上と下に置く
+  sample_nav     = "{% include prev-next-nav.html prev='#{prev_project[:id]}' next='#{next_project[:id]}' prev_label='前の提案書' next_label='次の提案書' %}"
+  sample_nav_top = sample_nav.sub(' %}', " class='top' %}")
 
   sample_path = "./applications/#{project[:id]}.md"
   sample_page = <<~PROJECT_SAMPLE_PAGE
@@ -52,7 +35,7 @@ project_samples.each_with_index do |project, index|
 
     {% assign pj = site.data.projects | where_exp: "pj", "pj.id == '#{project[:id]}'" | first %}
 
-    #{sample_nav.sub("<nav>", "<nav class='top'>")}
+    #{sample_nav_top}
 
     <p style='padding: 50px 0px 10px;'>{{ page.description }}</p>
 

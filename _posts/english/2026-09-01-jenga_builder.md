@@ -123,31 +123,7 @@ twitter_card: summary_large_image
 <a href="/final" class="button">成果報告会の情報を見る</a>
 {% endif %}
 
-<nav>
-  <p class='nav prev'>
-    <a href='r_akanaly' title='{% if page.lang == "en" %}r_AKanaly - A Fully Automated Computer Virus Analyzer Using a Custom Agent{% else %}r_AKanaly - 独自エージェントによる全自動コンピューターウイルス解析機{% endif %}'>
-      &larr; {{ translations.navPrev[lang] }}
-      <br>
-      {% if page.lang == 'en' %}
-        r_AKanaly - A Fully Automated ...
-      {% else %}
-        r_AKanaly - 独自エージェントによる全自動コンピュ...
-      {% endif %}
-    </a>
-  </p>
-
-  <p class='nav next'>
-    <a href='aroute' title='{% if page.lang == "en" %}~ARoute~ &quot;A 3D Map for Intuitively Understanding Train Stations&quot;{% else %}~ARoute~「駅構内を直感的に理解できる3Dマップ」{% endif %}'>
-      {{ translations.navNext[lang] }} &rarr;
-      <br>
-      {% if page.lang == 'en' %}
-        ~ARoute~ "A 3D Map for Intuiti...
-      {% else %}
-        ~ARoute~「駅構内を直感的に理解できる3Dマップ」
-      {% endif %}
-    </a>
-  </p>
-</nav>
+{% include prev-next-nav.html prev='r_akanaly' next='aroute' %}
 
 {% include project-navigation.html %}
 

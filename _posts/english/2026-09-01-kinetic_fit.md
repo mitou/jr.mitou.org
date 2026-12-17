@@ -123,31 +123,7 @@ twitter_card: summary_large_image
 <a href="/final" class="button">成果報告会の情報を見る</a>
 {% endif %}
 
-<nav>
-  <p class='nav prev'>
-    <a href='harmonic_seam' title='{% if page.lang == "en" %}HarmonicSeam - A Logic Verification Engine Based on Western Music Theory for Interactive Music{% else %}HarmonicSeam - インタラクティブ音楽のための西洋音楽理論に基づく論理検証エンジン{% endif %}'>
-      &larr; {{ translations.navPrev[lang] }}
-      <br>
-      {% if page.lang == 'en' %}
-        HarmonicSeam - A Logic Verific...
-      {% else %}
-        HarmonicSeam - インタラクティブ音楽のための西...
-      {% endif %}
-    </a>
-  </p>
-
-  <p class='nav next'>
-    <a href='pentect' title='{% if page.lang == "en" %}Pentect - A Secure Proxy for Safely Passing Confidential Information to AI{% else %}Pentect - 機密情報をAIに安全に渡すためのセキュアプロキシ{% endif %}'>
-      {{ translations.navNext[lang] }} &rarr;
-      <br>
-      {% if page.lang == 'en' %}
-        Pentect - A Secure Proxy for S...
-      {% else %}
-        Pentect - 機密情報をAIに安全に渡すためのセキュア...
-      {% endif %}
-    </a>
-  </p>
-</nav>
+{% include prev-next-nav.html prev='harmonic_seam' next='pentect' %}
 
 {% include project-navigation.html %}
 

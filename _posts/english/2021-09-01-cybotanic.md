@@ -123,31 +123,7 @@ twitter_card: summary_large_image
 <a href="/final" class="button">成果報告会の情報を見る</a>
 {% endif %}
 
-<nav>
-  <p class='nav prev'>
-    <a href='mark_sdgs' title='{% if page.lang == "en" %}Mark Finder! for SDGs{% else %}マークみっけ！for SDGs{% endif %}'>
-      &larr; {{ translations.navPrev[lang] }}
-      <br>
-      {% if page.lang == 'en' %}
-        Mark Finder! for SDGs
-      {% else %}
-        マークみっけ！for SDGs
-      {% endif %}
-    </a>
-  </p>
-
-  <p class='nav next'>
-    <a href='telport' title='{% if page.lang == "en" %}TELPort: High-Speed Communication Protocol Using Sound Waves and Transmission/Reception Application via Speaker and Microphone{% else %}TELPort/テルポート：音波による高速通信プロトコル及び、スピーカーとマイクを介した送受信アプリ{% endif %}'>
-      {{ translations.navNext[lang] }} &rarr;
-      <br>
-      {% if page.lang == 'en' %}
-        TELPort: High-Speed Communicat...
-      {% else %}
-        TELPort/テルポート：音波による高速通信プロトコル及び...
-      {% endif %}
-    </a>
-  </p>
-</nav>
+{% include prev-next-nav.html prev='mark_sdgs' next='telport' %}
 
 {% include project-navigation.html %}
 

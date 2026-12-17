@@ -122,31 +122,7 @@ twitter_card: summary_large_image
 <a href="/final" class="button">成果報告会の情報を見る</a>
 {% endif %}
 
-<nav>
-  <p class='nav prev'>
-    <a href='tactica_note' title='{% if page.lang == "en" %}TacticaNote - A Soccer Notebook to Support Verbalization for Youth Players{% else %}TacticaNote - 育成年代の選手の言語化をサポートするサッカーノート{% endif %}'>
-      &larr; {{ translations.navPrev[lang] }}
-      <br>
-      {% if page.lang == 'en' %}
-        TacticaNote - A Soccer Noteboo...
-      {% else %}
-        TacticaNote - 育成年代の選手の言語化をサポート...
-      {% endif %}
-    </a>
-  </p>
-
-  <p class='nav next'>
-    <a href='inton' title='{% if page.lang == "en" %}INTON - Intonation Practice App for Broadcasting Club Members{% else %}INTON - 放送部員のためのイントネーション練習アプリ{% endif %}'>
-      {{ translations.navNext[lang] }} &rarr;
-      <br>
-      {% if page.lang == 'en' %}
-        INTON - Intonation Practice Ap...
-      {% else %}
-        INTON - 放送部員のためのイントネーション練習アプリ
-      {% endif %}
-    </a>
-  </p>
-</nav>
+{% include prev-next-nav.html prev='tactica_note' next='inton' %}
 
 {% include project-navigation.html %}
 

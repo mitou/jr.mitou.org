@@ -123,31 +123,7 @@ twitter_card: summary_large_image
 <a href="/final" class="button">成果報告会の情報を見る</a>
 {% endif %}
 
-<nav>
-  <p class='nav prev'>
-    <a href='curepathy' title='{% if page.lang == "en" %}Curepathy - An App to Deepen Children&#39;s Interests{% else %}Curepathy -子供の興味を深めるアプリ-{% endif %}'>
-      &larr; {{ translations.navPrev[lang] }}
-      <br>
-      {% if page.lang == 'en' %}
-        Curepathy - An App to Deepen C...
-      {% else %}
-        Curepathy -子供の興味を深めるアプリ-
-      {% endif %}
-    </a>
-  </p>
-
-  <p class='nav next'>
-    <a href='augment' title='{% if page.lang == "en" %}Augment - A Music Game Utilizing Real-Time Scale Estimation{% else %}Augment － リアルタイム音階推定を用いた音楽ゲーム{% endif %}'>
-      {{ translations.navNext[lang] }} &rarr;
-      <br>
-      {% if page.lang == 'en' %}
-        Augment - A Music Game Utilizi...
-      {% else %}
-        Augment － リアルタイム音階推定を用いた音楽ゲーム
-      {% endif %}
-    </a>
-  </p>
-</nav>
+{% include prev-next-nav.html prev='curepathy' next='augment' %}
 
 {% include project-navigation.html %}
 

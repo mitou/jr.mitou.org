@@ -123,31 +123,7 @@ twitter_card: summary_large_image
 <a href="/final" class="button">成果報告会の情報を見る</a>
 {% endif %}
 
-<nav>
-  <p class='nav prev'>
-    <a href='maglev_sphere_mobility' title='{% if page.lang == "en" %}Development of a Magnetic Levitation Spherical Drive Mobility System{% else %}磁気浮上型球体駆動モビリティーの開発{% endif %}'>
-      &larr; {{ translations.navPrev[lang] }}
-      <br>
-      {% if page.lang == 'en' %}
-        Development of a Magnetic Levi...
-      {% else %}
-        磁気浮上型球体駆動モビリティーの開発
-      {% endif %}
-    </a>
-  </p>
-
-  <p class='nav next'>
-    <a href='fairy_guide' title='{% if page.lang == "en" %}FairyGuide - A Memorable Journey with a Talking Plush Toy{% else %}FairyGuide - しゃべるぬいぐるみとめぐる思い出に残る旅{% endif %}'>
-      {{ translations.navNext[lang] }} &rarr;
-      <br>
-      {% if page.lang == 'en' %}
-        FairyGuide - A Memorable Journ...
-      {% else %}
-        FairyGuide - しゃべるぬいぐるみとめぐる思い出に残る旅
-      {% endif %}
-    </a>
-  </p>
-</nav>
+{% include prev-next-nav.html prev='maglev_sphere_mobility' next='fairy_guide' %}
 
 {% include project-navigation.html %}
 

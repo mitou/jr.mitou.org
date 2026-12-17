@@ -123,31 +123,7 @@ twitter_card: summary_large_image
 <a href="/final" class="button">成果報告会の情報を見る</a>
 {% endif %}
 
-<nav>
-  <p class='nav prev'>
-    <a href='motion_rapid' title='{% if page.lang == "en" %}Motion Rapid - A Tool for Creating CSS Animations with a Video Editing Software-like UI{% else %}Motion Rapid - 動画編集ソフトのようなUIでCSSアニメーションを作成するツール{% endif %}'>
-      &larr; {{ translations.navPrev[lang] }}
-      <br>
-      {% if page.lang == 'en' %}
-        Motion Rapid - A Tool for Crea...
-      {% else %}
-        Motion Rapid - 動画編集ソフトのようなUIでC...
-      {% endif %}
-    </a>
-  </p>
-
-  <p class='nav next'>
-    <a href='hak' title='{% if page.lang == "en" %}HAK - Hand Action Keyboard - A Wearable Input Device That Does Not Require Physical Touch{% else %}HAK － Hand Action Keyboard － 物理的なタッチを必要としない装着型入力デバイス{% endif %}'>
-      {{ translations.navNext[lang] }} &rarr;
-      <br>
-      {% if page.lang == 'en' %}
-        HAK - Hand Action Keyboard - A...
-      {% else %}
-        HAK － Hand Action Keyboard － 物...
-      {% endif %}
-    </a>
-  </p>
-</nav>
+{% include prev-next-nav.html prev='motion_rapid' next='hak' %}
 
 {% include project-navigation.html %}
 

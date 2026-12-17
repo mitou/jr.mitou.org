@@ -123,31 +123,7 @@ twitter_card: summary_large_image
 <a href="/final" class="button">成果報告会の情報を見る</a>
 {% endif %}
 
-<nav>
-  <p class='nav prev'>
-    <a href='rocat' title='{% if page.lang == "en" %}Rocat: STEM Education Using Model Rockets{% else %}Rocat ～モデルロケットを使ったSTEM教育～{% endif %}'>
-      &larr; {{ translations.navPrev[lang] }}
-      <br>
-      {% if page.lang == 'en' %}
-        Rocat: STEM Education Using Mo...
-      {% else %}
-        Rocat ～モデルロケットを使ったSTEM教育～
-      {% endif %}
-    </a>
-  </p>
-
-  <p class='nav next'>
-    <a href='guinfra' title='{% if page.lang == "en" %}GUInfra: Building Infrastructure with a GUI{% else %}GUInfra〜GUIで建てるインフラストラクチャー〜{% endif %}'>
-      {{ translations.navNext[lang] }} &rarr;
-      <br>
-      {% if page.lang == 'en' %}
-        GUInfra: Building Infrastructu...
-      {% else %}
-        GUInfra〜GUIで建てるインフラストラクチャー〜
-      {% endif %}
-    </a>
-  </p>
-</nav>
+{% include prev-next-nav.html prev='rocat' next='guinfra' %}
 
 {% include project-navigation.html %}
 

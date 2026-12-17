@@ -1,0 +1,33 @@
+{%- comment -%}
+  前後のページへの緑の帯。採択プロジェクトのページと提案書サンプルのページで使う。
+  prev / next: 前後のプロジェクトの id（_data/projects.yml）。リンク先もこの id
+  prev_label / next_label: 無ければ translations の navPrev / navNext
+  class: 帯に付ける class（ページ上部の帯は top）
+{%- endcomment -%}
+{%- assign nav_lang = page.lang | default: 'ja' -%}
+{%- assign nav_prev = site.data.projects | where: 'id', include.prev | first -%}
+{%- assign nav_next = site.data.projects | where: 'id', include.next | first -%}
+{%- if nav_lang == 'en' -%}
+  {%- assign nav_prev_title = nav_prev.title_en -%}
+  {%- assign nav_next_title = nav_next.title_en -%}
+{%- else -%}
+  {%- assign nav_prev_title = nav_prev.title -%}
+  {%- assign nav_next_title = nav_next.title -%}
+{%- endif -%}
+<nav{% if include.class %} class='{{ include.class }}'{% endif %}>
+  <p class='nav prev'>
+    <a href='{{ include.prev }}' title='{{ nav_prev_title | escape }}'>
+      &larr; {{ include.prev_label | default: site.data.translations.navPrev[nav_lang] }}
+      <br>
+      {{ nav_prev_title | truncate: 33 }}
+    </a>
+  </p>
+
+  <p class='nav next'>
+    <a href='{{ include.next }}' title='{{ nav_next_title | escape }}'>
+      {{ include.next_label | default: site.data.translations.navNext[nav_lang] }} &rarr;
+      <br>
+      {{ nav_next_title | truncate: 33 }}
+    </a>
+  </p>
+</nav>

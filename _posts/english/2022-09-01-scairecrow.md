@@ -123,31 +123,7 @@ twitter_card: summary_large_image
 <a href="/final" class="button">成果報告会の情報を見る</a>
 {% endif %}
 
-<nav>
-  <p class='nav prev'>
-    <a href='noxicel' title='{% if page.lang == "en" %}Noxicel - An English Vocabulary Learning App Using English Composition and AI{% else %}Noxicel - 英作文とAIを用いた英単語学習アプリ{% endif %}'>
-      &larr; {{ translations.navPrev[lang] }}
-      <br>
-      {% if page.lang == 'en' %}
-        Noxicel - An English Vocabular...
-      {% else %}
-        Noxicel - 英作文とAIを用いた英単語学習アプリ
-      {% endif %}
-    </a>
-  </p>
-
-  <p class='nav next'>
-    <a href='sanitas' title='{% if page.lang == "en" %}Sanitas: An App Supporting Beauty and Health by Sharing Effort Data{% else %}Sanitas 努力量を共有して美容と健康を支えるアプリ{% endif %}'>
-      {{ translations.navNext[lang] }} &rarr;
-      <br>
-      {% if page.lang == 'en' %}
-        Sanitas: An App Supporting Bea...
-      {% else %}
-        Sanitas 努力量を共有して美容と健康を支えるアプリ
-      {% endif %}
-    </a>
-  </p>
-</nav>
+{% include prev-next-nav.html prev='noxicel' next='sanitas' %}
 
 {% include project-navigation.html %}
 

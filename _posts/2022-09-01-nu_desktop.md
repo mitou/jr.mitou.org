@@ -122,31 +122,7 @@ twitter_card: summary_large_image
 <a href="/final" class="button">成果報告会の情報を見る</a>
 {% endif %}
 
-<nav>
-  <p class='nav prev'>
-    <a href='hak' title='{% if page.lang == "en" %}HAK - Hand Action Keyboard - A Wearable Input Device That Does Not Require Physical Touch{% else %}HAK － Hand Action Keyboard － 物理的なタッチを必要としない装着型入力デバイス{% endif %}'>
-      &larr; {{ translations.navPrev[lang] }}
-      <br>
-      {% if page.lang == 'en' %}
-        HAK - Hand Action Keyboard - A...
-      {% else %}
-        HAK － Hand Action Keyboard － 物...
-      {% endif %}
-    </a>
-  </p>
-
-  <p class='nav next'>
-    <a href='noxicel' title='{% if page.lang == "en" %}Noxicel - An English Vocabulary Learning App Using English Composition and AI{% else %}Noxicel - 英作文とAIを用いた英単語学習アプリ{% endif %}'>
-      {{ translations.navNext[lang] }} &rarr;
-      <br>
-      {% if page.lang == 'en' %}
-        Noxicel - An English Vocabular...
-      {% else %}
-        Noxicel - 英作文とAIを用いた英単語学習アプリ
-      {% endif %}
-    </a>
-  </p>
-</nav>
+{% include prev-next-nav.html prev='hak' next='noxicel' %}
 
 {% include project-navigation.html %}
 

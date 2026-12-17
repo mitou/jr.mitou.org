@@ -122,31 +122,7 @@ twitter_card: summary_large_image
 <a href="/final" class="button">成果報告会の情報を見る</a>
 {% endif %}
 
-<nav>
-  <p class='nav prev'>
-    <a href='capitalens' title='{% if page.lang == "en" %}Capitalens{% else %}Capitalens{% endif %}'>
-      &larr; {{ translations.navPrev[lang] }}
-      <br>
-      {% if page.lang == 'en' %}
-        Capitalens
-      {% else %}
-        Capitalens
-      {% endif %}
-    </a>
-  </p>
-
-  <p class='nav next'>
-    <a href='code_museum' title='{% if page.lang == "en" %}Code Museum - A Source Code Editor Specializing Only in Reading{% else %}Code Museum - 読むことだけに特化したソースコードエディタ{% endif %}'>
-      {{ translations.navNext[lang] }} &rarr;
-      <br>
-      {% if page.lang == 'en' %}
-        Code Museum - A Source Code Ed...
-      {% else %}
-        Code Museum - 読むことだけに特化したソースコー...
-      {% endif %}
-    </a>
-  </p>
-</nav>
+{% include prev-next-nav.html prev='capitalens' next='code_museum' %}
 
 {% include project-navigation.html %}
 

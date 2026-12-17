@@ -9,21 +9,7 @@ thumbnail: /assets/img/projects/2025/uminavi.webp
 
 {% assign pj = site.data.projects | where_exp: "pj", "pj.id == 'uminavi'" | first %}
 
-<nav class='top'>
-  <p class='nav prev'>
-    <a href='fudey' title='Fudey - Sensory Calligraphy'>
-      &larr; 前の提案書
-      <span class='nav-title'><br>Fudey - Sensory Calligraphy</span>
-    </a>
-  </p>
-
-  <p class='nav next'>
-    <a href='jellyfish_alert' title='クラゲアラート - 毒クラゲ漂着監視のためのエッジAIシステム'>
-      次の提案書 &rarr;
-      <span class='nav-title'><br>クラゲアラート - 毒クラゲ漂着監視のためのエッジAIシステム</span>
-    </a>
-  </p>
-</nav>
+{% include prev-next-nav.html prev='fudey' next='jellyfish_alert' prev_label='前の提案書' next_label='次の提案書' class='top' %}
 
 <p style='padding: 50px 0px 10px;'>{{ page.description }}</p>
 
@@ -51,21 +37,7 @@ thumbnail: /assets/img/projects/2025/uminavi.webp
   <a class="button" href='https://twitter.com/intent/tweet?text=提案書サンプル%20-%20UmiNavi — 個人開発者のための水中ドローン向け自己位置推定システム&hashtags=未踏ジュニア&url={{ site.url }}/applications/{{ pj.id }}&lang=ja&related=mitoujr'>ツイートする</a>
 </div>
 
-<nav>
-  <p class='nav prev'>
-    <a href='fudey' title='Fudey - Sensory Calligraphy'>
-      &larr; 前の提案書
-      <span class='nav-title'><br>Fudey - Sensory Calligraphy</span>
-    </a>
-  </p>
-
-  <p class='nav next'>
-    <a href='jellyfish_alert' title='クラゲアラート - 毒クラゲ漂着監視のためのエッジAIシステム'>
-      次の提案書 &rarr;
-      <span class='nav-title'><br>クラゲアラート - 毒クラゲ漂着監視のためのエッジAIシステム</span>
-    </a>
-  </p>
-</nav>
+{% include prev-next-nav.html prev='fudey' next='jellyfish_alert' prev_label='前の提案書' next_label='次の提案書' %}
 
 <ul style='list-style: none; text-align: center; padding: 30px 0px;'>
   <li style='display: inline-block; margin: auto 10px;'><a href='/applications#sample'>&raquo; 提案書サンプルの一覧に戻る</a></li>

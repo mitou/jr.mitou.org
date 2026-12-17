@@ -9,21 +9,7 @@ thumbnail: /assets/img/projects/2020/mer.webp
 
 {% assign pj = site.data.projects | where_exp: "pj", "pj.id == 'mer'" | first %}
 
-<nav class='top'>
-  <p class='nav prev'>
-    <a href='a9n' title='A9N: HALを用いて移植容易性を実現するマイクロカーネル'>
-      &larr; 前の提案書
-      <span class='nav-title'><br>A9N: HALを用いて移植容易性を実現するマイクロカーネル</span>
-    </a>
-  </p>
-
-  <p class='nav next'>
-    <a href='noxicel' title='Noxicel - 英作文とAIを用いた英単語学習アプリ'>
-      次の提案書 &rarr;
-      <span class='nav-title'><br>Noxicel - 英作文とAIを用いた英単語学習アプリ</span>
-    </a>
-  </p>
-</nav>
+{% include prev-next-nav.html prev='a9n' next='noxicel' prev_label='前の提案書' next_label='次の提案書' class='top' %}
 
 <p style='padding: 50px 0px 10px;'>{{ page.description }}</p>
 
@@ -51,21 +37,7 @@ thumbnail: /assets/img/projects/2020/mer.webp
   <a class="button" href='https://twitter.com/intent/tweet?text=提案書サンプル%20-%20Mer - 多機能電子リコーダー&hashtags=未踏ジュニア&url={{ site.url }}/applications/{{ pj.id }}&lang=ja&related=mitoujr'>ツイートする</a>
 </div>
 
-<nav>
-  <p class='nav prev'>
-    <a href='a9n' title='A9N: HALを用いて移植容易性を実現するマイクロカーネル'>
-      &larr; 前の提案書
-      <span class='nav-title'><br>A9N: HALを用いて移植容易性を実現するマイクロカーネル</span>
-    </a>
-  </p>
-
-  <p class='nav next'>
-    <a href='noxicel' title='Noxicel - 英作文とAIを用いた英単語学習アプリ'>
-      次の提案書 &rarr;
-      <span class='nav-title'><br>Noxicel - 英作文とAIを用いた英単語学習アプリ</span>
-    </a>
-  </p>
-</nav>
+{% include prev-next-nav.html prev='a9n' next='noxicel' prev_label='前の提案書' next_label='次の提案書' %}
 
 <ul style='list-style: none; text-align: center; padding: 30px 0px;'>
   <li style='display: inline-block; margin: auto 10px;'><a href='/applications#sample'>&raquo; 提案書サンプルの一覧に戻る</a></li>

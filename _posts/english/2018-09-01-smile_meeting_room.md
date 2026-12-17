@@ -123,31 +123,7 @@ twitter_card: summary_large_image
 <a href="/final" class="button">成果報告会の情報を見る</a>
 {% endif %}
 
-<nav>
-  <p class='nav prev'>
-    <a href='lets_eigo_puzzle' title='{% if page.lang == "en" %}Let&#39;s English Puzzle! - Learn English Vocabulary Enjoyably with Transforming Cubes{% else %}Let&#39;sえいごパズル! - 変化するキューブで楽しく学ぶ英単語{% endif %}'>
-      &larr; {{ translations.navPrev[lang] }}
-      <br>
-      {% if page.lang == 'en' %}
-        Let's English Puzzle! - Learn ...
-      {% else %}
-        Let'sえいごパズル! - 変化するキューブで楽しく学ぶ英単語
-      {% endif %}
-    </a>
-  </p>
-
-  <p class='nav next'>
-    <a href='vreath' title='{% if page.lang == "en" %}Vreath - Development of a Unique Consensus Algorithm to Lower Barriers to Acquiring Cryptocurrency{% else %}Vreath - 暗号通貨の入手障壁を下げるための、独自合意アルゴリズムの開発{% endif %}'>
-      {{ translations.navNext[lang] }} &rarr;
-      <br>
-      {% if page.lang == 'en' %}
-        Vreath - Development of a Uniq...
-      {% else %}
-        Vreath - 暗号通貨の入手障壁を下げるための、独自合意...
-      {% endif %}
-    </a>
-  </p>
-</nav>
+{% include prev-next-nav.html prev='lets_eigo_puzzle' next='vreath' %}
 
 {% include project-navigation.html %}
 

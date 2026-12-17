@@ -9,21 +9,7 @@ thumbnail: /assets/img/projects/2026/harmonic_seam.webp
 
 {% assign pj = site.data.projects | where_exp: "pj", "pj.id == 'harmonic_seam'" | first %}
 
-<nav class='top'>
-  <p class='nav prev'>
-    <a href='abecobe' title='abecobe - シンプルかつ難しいパズルゲーム'>
-      &larr; 前の提案書
-      <span class='nav-title'><br>abecobe - シンプルかつ難しいパズルゲーム</span>
-    </a>
-  </p>
-
-  <p class='nav next'>
-    <a href='fudey' title='Fudey - Sensory Calligraphy'>
-      次の提案書 &rarr;
-      <span class='nav-title'><br>Fudey - Sensory Calligraphy</span>
-    </a>
-  </p>
-</nav>
+{% include prev-next-nav.html prev='abecobe' next='fudey' prev_label='前の提案書' next_label='次の提案書' class='top' %}
 
 <p style='padding: 50px 0px 10px;'>{{ page.description }}</p>
 
@@ -51,21 +37,7 @@ thumbnail: /assets/img/projects/2026/harmonic_seam.webp
   <a class="button" href='https://twitter.com/intent/tweet?text=提案書サンプル%20-%20HarmonicSeam - インタラクティブ音楽のための西洋音楽理論に基づく論理検証エンジン&hashtags=未踏ジュニア&url={{ site.url }}/applications/{{ pj.id }}&lang=ja&related=mitoujr'>ツイートする</a>
 </div>
 
-<nav>
-  <p class='nav prev'>
-    <a href='abecobe' title='abecobe - シンプルかつ難しいパズルゲーム'>
-      &larr; 前の提案書
-      <span class='nav-title'><br>abecobe - シンプルかつ難しいパズルゲーム</span>
-    </a>
-  </p>
-
-  <p class='nav next'>
-    <a href='fudey' title='Fudey - Sensory Calligraphy'>
-      次の提案書 &rarr;
-      <span class='nav-title'><br>Fudey - Sensory Calligraphy</span>
-    </a>
-  </p>
-</nav>
+{% include prev-next-nav.html prev='abecobe' next='fudey' prev_label='前の提案書' next_label='次の提案書' %}
 
 <ul style='list-style: none; text-align: center; padding: 30px 0px;'>
   <li style='display: inline-block; margin: auto 10px;'><a href='/applications#sample'>&raquo; 提案書サンプルの一覧に戻る</a></li>
