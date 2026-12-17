@@ -17,10 +17,6 @@ thumbnail: /assets/img/projects/2022/noxicel.webp
     </a>
   </p>
 
-  <p class='nav toc'>
-    <a href='/applications#sample'>一覧に戻る</a>
-  </p>
-
   <p class='nav next'>
     <a href='flight_fit_vr' title='-Flight Fit VR- 「飛行」をテーマに仮想空間で身体を鍛えるVR作品'>
       次の提案書 &rarr;
@@ -63,10 +59,6 @@ thumbnail: /assets/img/projects/2022/noxicel.webp
     </a>
   </p>
 
-  <p class='nav toc'>
-    <a href='/applications#sample'>一覧に戻る</a>
-  </p>
-
   <p class='nav next'>
     <a href='flight_fit_vr' title='-Flight Fit VR- 「飛行」をテーマに仮想空間で身体を鍛えるVR作品'>
       次の提案書 &rarr;
@@ -74,3 +66,7 @@ thumbnail: /assets/img/projects/2022/noxicel.webp
     </a>
   </p>
 </nav>
+
+<ul style='list-style: none; text-align: center; padding: 30px 0px;'>
+  <li style='display: inline-block; margin: auto 10px;'><a href='/applications#sample'>&raquo; 提案書サンプルの一覧に戻る</a></li>
+</ul>

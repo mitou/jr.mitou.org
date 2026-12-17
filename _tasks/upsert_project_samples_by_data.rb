@@ -30,10 +30,6 @@ project_samples.each_with_index do |project, index|
         </a>
       </p>
 
-      <p class='nav toc'>
-        <a href='/applications#sample'>一覧に戻る</a>
-      </p>
-
       <p class='nav next'>
         <a href='#{next_project[:id]}' title='#{CGI.escapeHTML next_project[:title]}'>
           次の提案書 &rarr;
@@ -85,6 +81,10 @@ project_samples.each_with_index do |project, index|
     </div>
 
     #{sample_nav}
+
+    <ul style='list-style: none; text-align: center; padding: 30px 0px;'>
+      <li style='display: inline-block; margin: auto 10px;'><a href='/applications#sample'>&raquo; 提案書サンプルの一覧に戻る</a></li>
+    </ul>
   PROJECT_SAMPLE_PAGE
 
   #puts sample_page
