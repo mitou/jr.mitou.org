@@ -17,10 +17,6 @@ thumbnail: /assets/img/projects/2020/visible.webp
     </a>
   </p>
 
-  <p class='nav toc'>
-    <a href='/applications#sample'>一覧に戻る</a>
-  </p>
-
   <p class='nav next'>
     <a href='det_exploit' title='DetExploit - Windows用OSS脆弱性スキャナー'>
       次の提案書 &rarr;
@@ -63,10 +59,6 @@ thumbnail: /assets/img/projects/2020/visible.webp
     </a>
   </p>
 
-  <p class='nav toc'>
-    <a href='/applications#sample'>一覧に戻る</a>
-  </p>
-
   <p class='nav next'>
     <a href='det_exploit' title='DetExploit - Windows用OSS脆弱性スキャナー'>
       次の提案書 &rarr;
@@ -74,3 +66,7 @@ thumbnail: /assets/img/projects/2020/visible.webp
     </a>
   </p>
 </nav>
+
+<ul style='list-style: none; text-align: center; padding: 30px 0px;'>
+  <li style='display: inline-block; margin: auto 10px;'><a href='/applications#sample'>&raquo; 提案書サンプルの一覧に戻る</a></li>
+</ul>
