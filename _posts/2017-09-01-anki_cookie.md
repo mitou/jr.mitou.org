@@ -1,5 +1,5 @@
 ---
-layout: project
+layout: post
 title: |
   暗記クッキー
 description: |
@@ -9,3 +9,5 @@ thumbnail: /assets/img/projects/2017/anki_cookie.webp
 twitter_card: summary_large_image
 
 ---
+
+{% include project.html %}

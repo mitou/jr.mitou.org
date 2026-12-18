@@ -1,5 +1,5 @@
 ---
-layout: project
+layout: post
 title: |
   MineraLens - 結晶構造から鉱物の「なぜ」を探る3D学習アプリ
 description: |
@@ -9,3 +9,5 @@ thumbnail: /assets/img/projects/2026/minera_lens.webp
 twitter_card: summary_large_image
 
 ---
+
+{% include project.html %}

@@ -1,5 +1,5 @@
 ---
-layout: project
+layout: post
 title: |
   メモリーカプセル - カプセルを通して繋がるSNS
 description: |
@@ -9,3 +9,5 @@ thumbnail: /assets/img/projects/2018/memory_capsule.webp
 twitter_card: summary_large_image
 
 ---
+
+{% include project.html %}

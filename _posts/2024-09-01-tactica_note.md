@@ -1,5 +1,5 @@
 ---
-layout: project
+layout: post
 title: |
   TacticaNote - 育成年代の選手の言語化をサポートするサッカーノート
 description: |
@@ -9,3 +9,5 @@ thumbnail: /assets/img/projects/2024/tactica_note.webp
 twitter_card: summary_large_image
 
 ---
+
+{% include project.html %}

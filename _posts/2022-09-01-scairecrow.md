@@ -1,5 +1,5 @@
 ---
-layout: project
+layout: post
 title: |
   scairecrow - カラスからゴミを守るシステム
 description: |
@@ -9,3 +9,5 @@ thumbnail: /assets/img/projects/2022/scairecrow.webp
 twitter_card: summary_large_image
 
 ---
+
+{% include project.html %}

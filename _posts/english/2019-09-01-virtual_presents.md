@@ -1,6 +1,6 @@
 ---
 lang: en
-layout: project
+layout: post
 title: |
   VirtualPresents - A Web Service for Use in Virtual Worlds
 description: |
@@ -10,3 +10,5 @@ thumbnail: /assets/img/projects/2019/virtual_presents.webp
 twitter_card: summary_large_image
 
 ---
+
+{% include project.html %}

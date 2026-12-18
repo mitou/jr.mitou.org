@@ -1,5 +1,5 @@
 ---
-layout: project
+layout: post
 title: |
   reprODucE - 生物学に特化したシミュレーションソフト
 description: |
@@ -9,3 +9,5 @@ thumbnail: /assets/img/projects/2024/reproduce.webp
 twitter_card: summary_large_image
 
 ---
+
+{% include project.html %}

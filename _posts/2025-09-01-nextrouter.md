@@ -1,5 +1,5 @@
 ---
-layout: project
+layout: post
 title: |
   NextRouter -ベストエフォート型光回線を複数利用することで高速に通信を行うルータの開発-
 description: |
@@ -9,3 +9,5 @@ thumbnail: /assets/img/projects/2025/nextrouter.webp
 twitter_card: summary_large_image
 
 ---
+
+{% include project.html %}

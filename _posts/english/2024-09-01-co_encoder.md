@@ -1,6 +1,6 @@
 ---
 lang: en
-layout: project
+layout: post
 title: |
   Co-Encoder - Context Compression Encoder for LLMs
 description: |
@@ -10,3 +10,5 @@ thumbnail: /assets/img/projects/2024/co_encoder.webp
 twitter_card: summary_large_image
 
 ---
+
+{% include project.html %}

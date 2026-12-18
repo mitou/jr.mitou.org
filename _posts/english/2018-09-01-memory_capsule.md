@@ -1,6 +1,6 @@
 ---
 lang: en
-layout: project
+layout: post
 title: |
   Memory Capsule - A Social Networking Service Connecting Through Capsules
 description: |
@@ -10,3 +10,5 @@ thumbnail: /assets/img/projects/2018/memory_capsule.webp
 twitter_card: summary_large_image
 
 ---
+
+{% include project.html %}

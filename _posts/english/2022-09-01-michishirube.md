@@ -1,6 +1,6 @@
 ---
 lang: en
-layout: project
+layout: post
 title: |
   Smart Guide Cane 'Michishirube' ~ AI-Powered White Cane for Assisting the Visually Impaired ~
 description: |
@@ -10,3 +10,5 @@ thumbnail: /assets/img/projects/2022/michishirube.webp
 twitter_card: summary_large_image
 
 ---
+
+{% include project.html %}

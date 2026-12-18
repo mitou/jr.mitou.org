@@ -1,5 +1,5 @@
 ---
-layout: project
+layout: post
 title: |
   JengaBuilder - フィジカルAIによるジェンガタワーの全自動セットアップ
 description: |
@@ -9,3 +9,5 @@ thumbnail: /assets/img/projects/2026/jenga_builder.webp
 twitter_card: summary_large_image
 
 ---
+
+{% include project.html %}

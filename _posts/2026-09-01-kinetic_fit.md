@@ -1,5 +1,5 @@
 ---
-layout: project
+layout: post
 title: |
   kinetic fit - スマホでスキャンするだけであなただけのキーボードを
 description: |
@@ -9,3 +9,5 @@ thumbnail: /assets/img/projects/2026/kinetic_fit.webp
 twitter_card: summary_large_image
 
 ---
+
+{% include project.html %}

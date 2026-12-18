@@ -1,6 +1,6 @@
 ---
 lang: en
-layout: project
+layout: post
 title: |
   AquaBeacon - A System for Localization and Mapping Even in Seaweed Beds by Combining Light and Sound
 description: |
@@ -10,3 +10,5 @@ thumbnail: /assets/img/projects/2026/aqua_beacon.webp
 twitter_card: summary_large_image
 
 ---
+
+{% include project.html %}

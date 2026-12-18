@@ -1,6 +1,6 @@
 ---
 lang: en
-layout: project
+layout: post
 title: |
   InvisibleMind - An Economics Education App Using an Artificial Economy with LLM Agents
 description: |
@@ -10,3 +10,5 @@ thumbnail: /assets/img/projects/2026/invisible_mind.webp
 twitter_card: summary_large_image
 
 ---
+
+{% include project.html %}

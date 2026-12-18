@@ -1,5 +1,5 @@
 ---
-layout: project
+layout: post
 title: |
   CrafterePost - Minecraft建築物3D共有Webサービス
 description: |
@@ -9,3 +9,5 @@ thumbnail: /assets/img/projects/2022/craftere_post.webp
 twitter_card: summary_large_image
 
 ---
+
+{% include project.html %}

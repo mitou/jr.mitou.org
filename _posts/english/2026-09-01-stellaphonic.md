@@ -1,6 +1,6 @@
 ---
 lang: en
-layout: project
+layout: post
 title: |
   Stellaphonic - A New Way of Stargazing That Lets You Feel the Universe Through Sound
 description: |
@@ -10,3 +10,5 @@ thumbnail: /assets/img/projects/2026/stellaphonic.webp
 twitter_card: summary_large_image
 
 ---
+
+{% include project.html %}

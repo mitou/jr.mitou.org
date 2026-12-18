@@ -1,6 +1,6 @@
 ---
 lang: en
-layout: project
+layout: post
 title: |
   AI 4-Panel Manga Maker
 description: |
@@ -10,3 +10,5 @@ thumbnail: /assets/img/projects/2023/ai_4koma_maker.webp
 twitter_card: summary_large_image
 
 ---
+
+{% include project.html %}

@@ -1,6 +1,6 @@
 ---
 lang: en
-layout: project
+layout: post
 title: |
   ManageStock - Inventory Management App for Households
 description: |
@@ -10,3 +10,5 @@ thumbnail: /assets/img/projects/2019/manage_stock.webp
 twitter_card: summary_large_image
 
 ---
+
+{% include project.html %}

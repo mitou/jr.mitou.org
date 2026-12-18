@@ -1,5 +1,5 @@
 ---
-layout: project
+layout: post
 title: |
   おしゃべりなタスクボード – アナログ的な操作で子供の自己管理を補助できる、忘れ防止装置
 description: |
@@ -9,3 +9,5 @@ thumbnail: /assets/img/projects/2025/oshaberi_taskboard.webp
 twitter_card: summary_large_image
 
 ---
+
+{% include project.html %}

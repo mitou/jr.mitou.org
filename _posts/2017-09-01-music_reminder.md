@@ -1,5 +1,5 @@
 ---
-layout: project
+layout: post
 title: |
   個人の経験に紐づいた楽曲を推薦するスマートフォンアプリケーションの提案
 description: |
@@ -9,3 +9,5 @@ thumbnail: /assets/img/projects/2017/music_reminder.webp
 twitter_card: summary_large_image
 
 ---
+
+{% include project.html %}

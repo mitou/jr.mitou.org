@@ -1,6 +1,6 @@
 ---
 lang: en
-layout: project
+layout: post
 title: |
   Curepathy - An App to Deepen Children's Interests
 description: |
@@ -10,3 +10,5 @@ thumbnail: /assets/img/projects/2021/curepathy.webp
 twitter_card: summary_large_image
 
 ---
+
+{% include project.html %}

@@ -1,6 +1,6 @@
 ---
 lang: en
-layout: project
+layout: post
 title: |
   Chatty Task Board – A Device to Prevent Forgetfulness and Support Children’s Self-Management Through Analog-like operation
 description: |
@@ -12,3 +12,5 @@ thumbnail: /assets/img/projects/2025/oshaberi_taskboard.webp
 twitter_card: summary_large_image
 
 ---
+
+{% include project.html %}

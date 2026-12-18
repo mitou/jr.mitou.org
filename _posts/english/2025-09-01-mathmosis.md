@@ -1,6 +1,6 @@
 ---
 lang: en
-layout: project
+layout: post
 title: |
   Mathmosis - A Tablet Application Equipped with an AI for Supporting Mathematics Learning
 description: |
@@ -10,3 +10,5 @@ thumbnail: /assets/img/projects/2025/mathmosis.webp
 twitter_card: summary_large_image
 
 ---
+
+{% include project.html %}

@@ -1,6 +1,6 @@
 ---
 lang: en
-layout: project
+layout: post
 title: |
   Code Museum - A Source Code Editor Specializing Only in Reading
 description: |
@@ -10,3 +10,5 @@ thumbnail: /assets/img/projects/2023/code_museum.webp
 twitter_card: summary_large_image
 
 ---
+
+{% include project.html %}

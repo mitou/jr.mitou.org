@@ -1,5 +1,5 @@
 ---
-layout: project
+layout: post
 title: |
   BentoColor - テンプレートを使って簡単に彩り豊かなお弁当を作るアプリ
 description: |
@@ -9,3 +9,5 @@ thumbnail: /assets/img/projects/2024/bento_color.webp
 twitter_card: summary_large_image
 
 ---
+
+{% include project.html %}

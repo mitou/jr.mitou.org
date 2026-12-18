@@ -1,5 +1,5 @@
 ---
-layout: project
+layout: post
 title: |
   Voice Genius - AI x ゆっくり解説
 description: |
@@ -9,3 +9,5 @@ thumbnail: /assets/img/projects/2023/voice_genius.webp
 twitter_card: summary_large_image
 
 ---
+
+{% include project.html %}

@@ -1,6 +1,6 @@
 ---
 lang: en
-layout: project
+layout: post
 title: |
   Sound in the forest - Representation of "Moving Sound" Using Multiple Smartphones
 description: |
@@ -10,3 +10,5 @@ thumbnail: /assets/img/projects/2018/sound_in_the_forest.webp
 twitter_card: summary_large_image
 
 ---
+
+{% include project.html %}

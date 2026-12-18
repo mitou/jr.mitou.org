@@ -1,5 +1,5 @@
 ---
-layout: project
+layout: post
 title: |
   TalkBoost - 吃音者の発話の自発性を促進し、積極的に話すことを支援するアプリ
 description: |
@@ -9,3 +9,5 @@ thumbnail: /assets/img/projects/2025/talkboost.webp
 twitter_card: summary_large_image
 
 ---
+
+{% include project.html %}

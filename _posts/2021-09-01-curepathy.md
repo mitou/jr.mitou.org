@@ -1,5 +1,5 @@
 ---
-layout: project
+layout: post
 title: |
   Curepathy -子供の興味を深めるアプリ-
 description: |
@@ -9,3 +9,5 @@ thumbnail: /assets/img/projects/2021/curepathy.webp
 twitter_card: summary_large_image
 
 ---
+
+{% include project.html %}

@@ -1,5 +1,5 @@
 ---
-layout: project
+layout: post
 title: |
   らくらく読み読み
 description: |
@@ -9,3 +9,5 @@ thumbnail: /assets/img/projects/2017/rakuraku_yomiyomi.webp
 twitter_card: summary_large_image
 
 ---
+
+{% include project.html %}

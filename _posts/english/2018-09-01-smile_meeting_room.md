@@ -1,6 +1,6 @@
 ---
 lang: en
-layout: project
+layout: post
 title: |
   Smile Conference Room - Efficient Use of Conference Rooms with IoT
 description: |
@@ -10,3 +10,5 @@ thumbnail: /assets/img/projects/2018/smile_meeting_room.webp
 twitter_card: summary_large_image
 
 ---
+
+{% include project.html %}

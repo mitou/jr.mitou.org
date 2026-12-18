@@ -1,6 +1,6 @@
 ---
 lang: en
-layout: project
+layout: post
 title: |
   GliderGun - A Suite of Tools for Easily Creating Browser-Based Operating Systems
 description: |
@@ -10,3 +10,5 @@ thumbnail: /assets/img/projects/2020/glider_gun.webp
 twitter_card: summary_large_image
 
 ---
+
+{% include project.html %}

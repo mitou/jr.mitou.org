@@ -1,6 +1,6 @@
 ---
 lang: en
-layout: project
+layout: post
 title: |
   Development of a New Independent Steering Mechanism and AGV Module Using It
 description: |
@@ -10,3 +10,5 @@ thumbnail: /assets/img/projects/2023/bakusoku_agv.webp
 twitter_card: summary_large_image
 
 ---
+
+{% include project.html %}

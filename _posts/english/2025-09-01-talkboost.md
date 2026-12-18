@@ -1,6 +1,6 @@
 ---
 lang: en
-layout: project
+layout: post
 title: |
   TalkBoost - An application that promotes spontaneous speech and supports active communication for people who stutter
 description: |
@@ -10,3 +10,5 @@ thumbnail: /assets/img/projects/2025/talkboost.webp
 twitter_card: summary_large_image
 
 ---
+
+{% include project.html %}

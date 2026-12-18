@@ -1,6 +1,6 @@
 ---
 lang: en
-layout: project
+layout: post
 title: |
   Let's English Puzzle! - Learn English Vocabulary Enjoyably with Transforming Cubes
 description: |
@@ -10,3 +10,5 @@ thumbnail: /assets/img/projects/2018/lets_eigo_puzzle.webp
 twitter_card: summary_large_image
 
 ---
+
+{% include project.html %}

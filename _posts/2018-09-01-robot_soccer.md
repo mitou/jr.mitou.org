@@ -1,5 +1,5 @@
 ---
-layout: project
+layout: post
 title: |
   強化学習を用いたロボットサッカーシミュレーション
 description: |
@@ -9,3 +9,5 @@ thumbnail: /assets/img/projects/2018/robot_soccer.webp
 twitter_card: summary_large_image
 
 ---
+
+{% include project.html %}

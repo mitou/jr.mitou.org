@@ -1,5 +1,5 @@
 ---
-layout: project
+layout: post
 title: |
   KillinEngine -マルチプレイ型ゲーム制作エンジン-
 description: |
@@ -9,3 +9,5 @@ thumbnail: /assets/img/projects/2021/killin_engine.webp
 twitter_card: summary_large_image
 
 ---
+
+{% include project.html %}

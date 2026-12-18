@@ -1,5 +1,5 @@
 ---
-layout: project
+layout: post
 title: |
   人工心臓に応用するためのシンクロナスリラクタンスモーターの開発
 description: |
@@ -9,3 +9,5 @@ thumbnail: /assets/img/projects/2025/sr_motor_heart.webp
 twitter_card: summary_large_image
 
 ---
+
+{% include project.html %}

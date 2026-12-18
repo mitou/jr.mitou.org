@@ -1,5 +1,5 @@
 ---
-layout: project
+layout: post
 title: |
   Capitalens
 description: |
@@ -9,3 +9,5 @@ thumbnail: /assets/img/projects/2023/capitalens.webp
 twitter_card: summary_large_image
 
 ---
+
+{% include project.html %}

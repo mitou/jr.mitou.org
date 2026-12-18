@@ -1,5 +1,5 @@
 ---
-layout: project
+layout: post
 title: |
   TutoriaLLM - AIチュートリアルを使ったプログラミング学習ソフトウェア
 description: |
@@ -9,3 +9,5 @@ thumbnail: /assets/img/projects/2024/tutoriallm.webp
 twitter_card: summary_large_image
 
 ---
+
+{% include project.html %}

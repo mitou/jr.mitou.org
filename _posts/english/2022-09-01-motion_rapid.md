@@ -1,6 +1,6 @@
 ---
 lang: en
-layout: project
+layout: post
 title: |
   Motion Rapid - A Tool for Creating CSS Animations with a Video Editing Software-like UI
 description: |
@@ -10,3 +10,5 @@ thumbnail: /assets/img/projects/2022/motion_rapid.webp
 twitter_card: summary_large_image
 
 ---
+
+{% include project.html %}

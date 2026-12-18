@@ -1,5 +1,5 @@
 ---
-layout: project
+layout: post
 title: |
   Sound in the forest - 複数のスマートフォンによる「動く音」の表現
 description: |
@@ -9,3 +9,5 @@ thumbnail: /assets/img/projects/2018/sound_in_the_forest.webp
 twitter_card: summary_large_image
 
 ---
+
+{% include project.html %}

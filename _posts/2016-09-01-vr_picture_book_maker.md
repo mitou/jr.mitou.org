@@ -1,5 +1,5 @@
 ---
-layout: project
+layout: post
 title: |
   VR絵本メーカー
 description: |
@@ -9,3 +9,5 @@ thumbnail: /assets/img/projects/2016/vr_picture_book_maker.webp
 twitter_card: summary_large_image
 
 ---
+
+{% include project.html %}

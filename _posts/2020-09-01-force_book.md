@@ -1,5 +1,5 @@
 ---
-layout: project
+layout: post
 title: |
   ForceBook - つよつよ自作ノートPC
 description: |
@@ -9,3 +9,5 @@ thumbnail: /assets/img/projects/2020/force_book.webp
 twitter_card: summary_large_image
 
 ---
+
+{% include project.html %}

@@ -1,5 +1,5 @@
 ---
-layout: project
+layout: post
 title: |
   HarmonicSeam - インタラクティブ音楽のための西洋音楽理論に基づく論理検証エンジン
 description: |
@@ -9,3 +9,5 @@ thumbnail: /assets/img/projects/2026/harmonic_seam.webp
 twitter_card: summary_large_image
 
 ---
+
+{% include project.html %}

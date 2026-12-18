@@ -1,6 +1,6 @@
 ---
 lang: en
-layout: project
+layout: post
 title: |
   Voice Commander: Commands × Poses × Che
 description: |
@@ -10,3 +10,5 @@ thumbnail: /assets/img/projects/2016/voice_commander.webp
 twitter_card: summary_large_image
 
 ---
+
+{% include project.html %}

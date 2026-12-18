@@ -1,5 +1,5 @@
 ---
-layout: project
+layout: post
 title: |
   新型独立ステアリング機構の開発およびそれを用いたAGVモジュールの開発
 description: |
@@ -9,3 +9,5 @@ thumbnail: /assets/img/projects/2023/bakusoku_agv.webp
 twitter_card: summary_large_image
 
 ---
+
+{% include project.html %}

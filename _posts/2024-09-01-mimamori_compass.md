@@ -1,5 +1,5 @@
 ---
-layout: project
+layout: post
 title: |
   みまもりコンパス - 認知症高齢者のための発見共有システム
 description: |
@@ -9,3 +9,5 @@ thumbnail: /assets/img/projects/2024/mimamori_compass.webp
 twitter_card: summary_large_image
 
 ---
+
+{% include project.html %}

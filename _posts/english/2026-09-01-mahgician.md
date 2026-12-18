@@ -1,6 +1,6 @@
 ---
 lang: en
-layout: project
+layout: post
 title: |
   Mahgician - A Mahjong System That Blends the Real and the Digital with IoT Tiles
 description: |
@@ -10,3 +10,5 @@ thumbnail: /assets/img/projects/2026/mahgician.webp
 twitter_card: summary_large_image
 
 ---
+
+{% include project.html %}

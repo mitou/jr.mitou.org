@@ -1,6 +1,6 @@
 ---
 lang: en
-layout: project
+layout: post
 title: |
   Spaghetian - Building a CPU Using Only Electricity and Electromagnets
 description: |
@@ -10,3 +10,5 @@ thumbnail: /assets/img/projects/2020/spaghetian.webp
 twitter_card: summary_large_image
 
 ---
+
+{% include project.html %}

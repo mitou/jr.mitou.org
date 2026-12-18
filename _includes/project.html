@@ -1,10 +1,7 @@
----
-layout: post
----
 {%- comment -%}
-  採択プロジェクトのページ（_posts/*.md・_posts/english/*.md）の本文。各ページは front matter だけを持つ。
+  採択プロジェクトのページ（_posts/*.md・_posts/english/*.md）の本文。各ページは引数なしでこの部品を呼ぶ。
   プロジェクトは permalink の末尾の id で引く。前後は _data/projects.yml の同じ年度の並びで決める（先頭の前は末尾、末尾の次は先頭）。
-  本文に Markdown を含むので、capture して markdownify する（レイアウトは Markdown に変換されないため）。
+  レイアウトでなく include にしているのは、本文をページの content に残し、feed.xml に本文を載せるため。
 {%- endcomment -%}
 {% assign project_id = page.permalink | split: '/' | last %}
 {% assign pj         = site.data.projects | where: 'id', project_id | first %}
@@ -15,7 +12,6 @@ layout: post
 {% assign prev_id    = same_year[prev_index].id %}
 {% assign next_id    = same_year[next_index].id %}
 
-{% capture project_body %}
 {% assign translations = site.data.translations %}
 {% assign lang         = page.lang | default: 'ja' %}
 
@@ -135,5 +131,3 @@ layout: post
 <script type="application/ld+json">
   {% include project-json-ld.json project_id=pj.id %}
 </script>
-{% endcapture %}
-{{ project_body | markdownify }}

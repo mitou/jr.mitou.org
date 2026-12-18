@@ -1,6 +1,6 @@
 ---
 lang: en
-layout: project
+layout: post
 title: |
   Robot Soccer Simulation Using Reinforcement Learning
 description: |
@@ -10,3 +10,5 @@ thumbnail: /assets/img/projects/2018/robot_soccer.webp
 twitter_card: summary_large_image
 
 ---
+
+{% include project.html %}

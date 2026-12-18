@@ -1,6 +1,6 @@
 ---
 lang: en
-layout: project
+layout: post
 title: |
   Creating a DIY Motor with a 3D Printer
 description: |
@@ -10,3 +10,5 @@ thumbnail: /assets/img/projects/2023/3d_printed_brushless_motor.webp
 twitter_card: summary_large_image
 
 ---
+
+{% include project.html %}

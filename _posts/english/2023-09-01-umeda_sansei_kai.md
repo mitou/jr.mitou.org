@@ -1,6 +1,6 @@
 ---
 lang: en
-layout: project
+layout: post
 title: |
   Name Attack Power Display Device - Umeda III (Revised)
 description: |
@@ -10,3 +10,5 @@ thumbnail: /assets/img/projects/2023/umeda_sansei_kai.webp
 twitter_card: summary_large_image
 
 ---
+
+{% include project.html %}

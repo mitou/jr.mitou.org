@@ -30,7 +30,7 @@ projects.each_with_index do |project, index|
   path_ja = "./_posts/#{project[:year]}-09-01-#{project[:id]}.md"
   page_ja = <<~JA_PROJECT_FRONTMATTER
     ---
-    layout: project
+    layout: post
     title: |
       #{project[:title]}
     description: |
@@ -46,7 +46,7 @@ projects.each_with_index do |project, index|
   page_en = <<~EN_PROJECT_FRONTMATTER
     ---
     lang: en
-    layout: project
+    layout: post
     title: |
       #{project[:title_en]}
     description: |
@@ -58,10 +58,11 @@ projects.each_with_index do |project, index|
     ---
   EN_PROJECT_FRONTMATTER
 
-  # 本文は日本語と英語で共通のレイアウト _layouts/project.html にあり、各ページは front matter だけを持つ
+  # 本文は日本語と英語で共通の部品 _includes/project.html にあり、各ページは引数なしで呼ぶだけ（id と前後は部品の中で求める）
+  page_shared_contents = "{% include project.html %}\n"
   #binding.irb; exit
-  File.write(path_ja, page_ja)
-  File.write(path_en, page_en) if project.has_english?
+  File.write(path_ja, page_ja + "\n" + page_shared_contents)
+  File.write(path_en, page_en + "\n" + page_shared_contents) if project.has_english?
 
   # テストで SCHEMA_DATA_TYPE を検証できるよう、日本語／英語の *.json ページを追加する
   File.write path_ja.gsub(".md", ".json"), <<~PROJECT_JSON_JA

@@ -1,5 +1,5 @@
 ---
-layout: project
+layout: post
 title: |
   Code Museum - 読むことだけに特化したソースコードエディタ
 description: |
@@ -9,3 +9,5 @@ thumbnail: /assets/img/projects/2023/code_museum.webp
 twitter_card: summary_large_image
 
 ---
+
+{% include project.html %}

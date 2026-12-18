@@ -1,5 +1,5 @@
 ---
-layout: project
+layout: post
 title: |
   Spaghetian - 電気と電磁石だけでCPUを自作する！
 description: |
@@ -9,3 +9,5 @@ thumbnail: /assets/img/projects/2020/spaghetian.webp
 twitter_card: summary_large_image
 
 ---
+
+{% include project.html %}

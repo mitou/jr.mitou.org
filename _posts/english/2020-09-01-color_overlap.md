@@ -1,6 +1,6 @@
 ---
 lang: en
-layout: project
+layout: post
 title: |
   Color Overlap - A Puzzle Game Using the Three Primary Colors of Light (RGB)
 description: |
@@ -10,3 +10,5 @@ thumbnail: /assets/img/projects/2020/color_overlap.webp
 twitter_card: summary_large_image
 
 ---
+
+{% include project.html %}

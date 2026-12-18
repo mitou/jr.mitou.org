@@ -1,6 +1,6 @@
 ---
 lang: en
-layout: project
+layout: post
 title: |
   narratica: Story Consultant
 description: |
@@ -10,3 +10,5 @@ thumbnail: /assets/img/projects/2017/narratica.webp
 twitter_card: summary_large_image
 
 ---
+
+{% include project.html %}

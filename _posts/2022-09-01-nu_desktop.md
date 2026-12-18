@@ -1,5 +1,5 @@
 ---
-layout: project
+layout: post
 title: |
   NuDesktop - 軽量かつ柔軟なデスクトップ環境
 description: |
@@ -9,3 +9,5 @@ thumbnail: /assets/img/projects/2022/nu_desktop.webp
 twitter_card: summary_large_image
 
 ---
+
+{% include project.html %}

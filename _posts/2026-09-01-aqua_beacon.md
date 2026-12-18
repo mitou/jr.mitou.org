@@ -1,5 +1,5 @@
 ---
-layout: project
+layout: post
 title: |
   AquaBeacon -光と音を組み合わせて藻場でも位置推定とマッピングを行うシステム-
 description: |
@@ -9,3 +9,5 @@ thumbnail: /assets/img/projects/2026/aqua_beacon.webp
 twitter_card: summary_large_image
 
 ---
+
+{% include project.html %}

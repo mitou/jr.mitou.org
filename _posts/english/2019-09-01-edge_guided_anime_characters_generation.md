@@ -1,6 +1,6 @@
 ---
 lang: en
-layout: project
+layout: post
 title: |
   Edge-guided Anime Characters Generation
 description: |
@@ -10,3 +10,5 @@ thumbnail: /assets/img/projects/2019/edge_guided_anime_characters_generation.web
 twitter_card: summary_large_image
 
 ---
+
+{% include project.html %}

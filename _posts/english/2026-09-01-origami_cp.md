@@ -1,6 +1,6 @@
 ---
 lang: en
-layout: project
+layout: post
 title: |
   An Origami Crease Pattern Creation Tool Using LLMs
 description: |
@@ -10,3 +10,5 @@ thumbnail: /assets/img/projects/2026/origami_cp.webp
 twitter_card: summary_large_image
 
 ---
+
+{% include project.html %}

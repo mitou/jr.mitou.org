@@ -1,6 +1,6 @@
 ---
 lang: en
-layout: project
+layout: post
 title: |
   Essay Assistance App - An App to Help Those Who Struggle with Writing Essays
 description: |
@@ -10,3 +10,5 @@ thumbnail: /assets/img/projects/2024/sakubun_otasuke.webp
 twitter_card: summary_large_image
 
 ---
+
+{% include project.html %}

@@ -1,5 +1,5 @@
 ---
-layout: project
+layout: post
 title: |
   Life Watcher - 急変する持病を持つ人のための警報システム
 description: |
@@ -9,3 +9,5 @@ thumbnail: /assets/img/projects/2018/life_watcher.webp
 twitter_card: summary_large_image
 
 ---
+
+{% include project.html %}

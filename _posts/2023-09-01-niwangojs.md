@@ -1,5 +1,5 @@
 ---
-layout: project
+layout: post
 title: |
   niwango.js - 動画のコメントでプログラミング可能なニワン語の実行エンジン
 description: |
@@ -9,3 +9,5 @@ thumbnail: /assets/img/projects/2023/niwangojs.webp
 twitter_card: summary_large_image
 
 ---
+
+{% include project.html %}

@@ -1,5 +1,5 @@
 ---
-layout: project
+layout: post
 title: |
   VirtualPresents - 仮想世界で用いるWebサービス
 description: |
@@ -9,3 +9,5 @@ thumbnail: /assets/img/projects/2019/virtual_presents.webp
 twitter_card: summary_large_image
 
 ---
+
+{% include project.html %}

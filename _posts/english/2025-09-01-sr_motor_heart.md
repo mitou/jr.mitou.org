@@ -1,6 +1,6 @@
 ---
 lang: en
-layout: project
+layout: post
 title: |
   Development of a Synchronous Reluctance Motor for Application in Artificial Hearts
 description: |
@@ -10,3 +10,5 @@ thumbnail: /assets/img/projects/2025/sr_motor_heart.webp
 twitter_card: summary_large_image
 
 ---
+
+{% include project.html %}

@@ -1,5 +1,5 @@
 ---
-layout: project
+layout: post
 title: |
   VRSandbox：誰でも簡単3Dモデリングツール
 description: |
@@ -9,3 +9,5 @@ thumbnail: /assets/img/projects/2021/vr_sandbox.webp
 twitter_card: summary_large_image
 
 ---
+
+{% include project.html %}
