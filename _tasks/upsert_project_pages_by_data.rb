@@ -58,8 +58,8 @@ projects.each_with_index do |project, index|
     ---
   EN_PROJECT_FRONTMATTER
 
-  # 本文は日本語と英語で共通の部品 _includes/project-page.html にあり、各ページは引数なしで呼ぶだけ（id と前後は部品の中で求める）
-  page_shared_contents = "{% include project-page.html %}\n"
+  # 本文は日本語と英語で共通の部品 _includes/project-page.html にあり、各ページは自分の id だけを渡す（前後は部品の中で求める）
+  page_shared_contents = "{% include project-page.html id='#{project[:id]}' %}\n"
   #binding.irb; exit
   File.write(path_ja, page_ja + "\n" + page_shared_contents)
   File.write(path_en, page_en + "\n" + page_shared_contents) if project.has_english?

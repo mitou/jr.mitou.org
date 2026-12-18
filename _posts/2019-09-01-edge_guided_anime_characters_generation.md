@@ -10,4 +10,4 @@ twitter_card: summary_large_image
 
 ---
 
-{% include project-page.html %}
+{% include project-page.html id='edge_guided_anime_characters_generation' %}

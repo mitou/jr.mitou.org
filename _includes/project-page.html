@@ -1,10 +1,9 @@
 {%- comment -%}
-  採択プロジェクトのページ（_posts/*.md・_posts/english/*.md）の本文。各ページは引数なしでこの部品を呼ぶ。
-  プロジェクトは permalink の末尾の id で引く。前後は _data/projects.yml の同じ年度の並びで決める（先頭の前は末尾、末尾の次は先頭）。
+  採択プロジェクトのページ（_posts/*.md・_posts/english/*.md）の本文。各ページは自分の id だけを渡して呼ぶ。
+  id: このページのプロジェクトの id（_data/projects.yml）。前後は _data/projects.yml の同じ年度の並びで決める（先頭の前は末尾、末尾の次は先頭）。
   レイアウトでなく include にしているのは、本文をページの content に残し、feed.xml に本文を載せるため。
 {%- endcomment -%}
-{% assign project_id = page.permalink | split: '/' | last %}
-{% assign pj         = site.data.projects | where: 'id', project_id | first %}
+{% assign pj         = site.data.projects | where: 'id', include.id | first %}
 {% assign same_year  = site.data.projects | where: 'year', pj.year %}
 {% for p in same_year %}{% if p.id == pj.id %}{% assign pj_index = forloop.index0 %}{% endif %}{% endfor %}
 {% assign prev_index = pj_index | plus: same_year.size | minus: 1 | modulo: same_year.size %}
