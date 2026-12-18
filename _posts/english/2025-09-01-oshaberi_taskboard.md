@@ -13,4 +13,4 @@ twitter_card: summary_large_image
 
 ---
 
-{% include project.html %}
+{% include project-page.html %}
