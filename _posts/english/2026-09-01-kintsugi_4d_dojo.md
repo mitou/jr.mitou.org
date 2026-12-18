@@ -1,6 +1,6 @@
 ---
 lang: en
-layout: post
+layout: project
 title: |
   Kintsugi 4D Dojo — An Experience and Support App That Makes Kintsugi a Lasting Memory
 description: |
@@ -10,5 +10,3 @@ thumbnail: /assets/img/projects/2026/kintsugi_4d_dojo.webp
 twitter_card: summary_large_image
 
 ---
-
-{% include project-page.html id='kintsugi_4d_dojo' prev='aqua_beacon' next='harmonic_seam' %}

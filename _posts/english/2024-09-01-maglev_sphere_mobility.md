@@ -1,6 +1,6 @@
 ---
 lang: en
-layout: post
+layout: project
 title: |
   Development of a Magnetic Levitation Spherical Drive Mobility System
 description: |
@@ -10,5 +10,3 @@ thumbnail: /assets/img/projects/2024/maglev_sphere_mobility.webp
 twitter_card: summary_large_image
 
 ---
-
-{% include project-page.html id='maglev_sphere_mobility' prev='reproduce' next='tactica_note' %}

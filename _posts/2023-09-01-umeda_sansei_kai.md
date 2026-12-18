@@ -1,5 +1,5 @@
 ---
-layout: post
+layout: project
 title: |
   人名攻撃力表示装置 - 梅田三世 (改)
 description: |
@@ -9,5 +9,3 @@ thumbnail: /assets/img/projects/2023/umeda_sansei_kai.webp
 twitter_card: summary_large_image
 
 ---
-
-{% include project-page.html id='umeda_sansei_kai' prev='be_free' next='hato' %}

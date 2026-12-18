@@ -1,5 +1,5 @@
 ---
-layout: post
+layout: project
 title: |
   PictoPlate - レストランでのメニュー問題解決アプリ
 description: |
@@ -9,5 +9,3 @@ thumbnail: /assets/img/projects/2024/picto_plate.webp
 twitter_card: summary_large_image
 
 ---
-
-{% include project-page.html id='picto_plate' prev='jellyfish_alert' next='ai_study' %}

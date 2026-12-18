@@ -1,5 +1,5 @@
 ---
-layout: post
+layout: project
 title: |
   Mathmosis - 数学学習支援AIを搭載したタブレット向けアプリ
 description: |
@@ -9,5 +9,3 @@ thumbnail: /assets/img/projects/2025/mathmosis.webp
 twitter_card: summary_large_image
 
 ---
-
-{% include project-page.html id='mathmosis' prev='oshaberi_taskboard' next='paper_cad' %}

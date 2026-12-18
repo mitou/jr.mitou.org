@@ -1,5 +1,5 @@
 ---
-layout: post
+layout: project
 title: |
   Cybotanic：サイボーグ化された植物。
 description: |
@@ -9,5 +9,3 @@ thumbnail: /assets/img/projects/2021/cybotanic.webp
 twitter_card: summary_large_image
 
 ---
-
-{% include project-page.html id='cybotanic' prev='mark_sdgs' next='telport' %}

@@ -1,5 +1,5 @@
 ---
-layout: post
+layout: project
 title: |
   GliderGun - ブラウザOSを簡単に作成できるツール郡
 description: |
@@ -9,5 +9,3 @@ thumbnail: /assets/img/projects/2020/glider_gun.webp
 twitter_card: summary_large_image
 
 ---
-
-{% include project-page.html id='glider_gun' prev='skimer' next='align' %}

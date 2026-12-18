@@ -1,5 +1,5 @@
 ---
-layout: post
+layout: project
 title: |
   Voice Commander ～命令×ポーズ×チェス～
 description: |
@@ -9,5 +9,3 @@ thumbnail: /assets/img/projects/2016/voice_commander.webp
 twitter_card: summary_large_image
 
 ---
-
-{% include project-page.html id='voice_commander' prev='smart_pen' next='vr_picture_book_maker' %}

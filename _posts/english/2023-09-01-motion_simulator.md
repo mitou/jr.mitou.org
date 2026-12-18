@@ -1,6 +1,6 @@
 ---
 lang: en
-layout: post
+layout: project
 title: |
   Creating a Motion Simulator from Scratch
 description: |
@@ -10,5 +10,3 @@ thumbnail: /assets/img/projects/2023/motion_simulator.webp
 twitter_card: summary_large_image
 
 ---
-
-{% include project-page.html id='motion_simulator' prev='hato' next='bakusoku_agv' %}

@@ -1,5 +1,5 @@
 ---
-layout: post
+layout: project
 title: |
   CrafterePost - Minecraft建築物3D共有Webサービス
 description: |
@@ -9,5 +9,3 @@ thumbnail: /assets/img/projects/2022/craftere_post.webp
 twitter_card: summary_large_image
 
 ---
-
-{% include project-page.html id='craftere_post' prev='study_rec' next='fluxel' %}

@@ -1,6 +1,6 @@
 ---
 lang: en
-layout: post
+layout: project
 title: |
   NextRouter - Development of a Router That Achieves High-Speed Communication by Utilizing Multiple Best-Effort Optical Lines
 description: |
@@ -10,5 +10,3 @@ thumbnail: /assets/img/projects/2025/nextrouter.webp
 twitter_card: summary_large_image
 
 ---
-
-{% include project-page.html id='nextrouter' prev='aikyo' next='talkboost' %}

@@ -1,5 +1,5 @@
 ---
-layout: post
+layout: project
 title: |
   Mahgician - IoT牌によるリアルとデジタルを融合する麻雀システム
 description: |
@@ -9,5 +9,3 @@ thumbnail: /assets/img/projects/2026/mahgician.webp
 twitter_card: summary_large_image
 
 ---
-
-{% include project-page.html id='mahgician' prev='minera_lens' next='origami_cp' %}

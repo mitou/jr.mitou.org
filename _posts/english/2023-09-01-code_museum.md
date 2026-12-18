@@ -1,6 +1,6 @@
 ---
 lang: en
-layout: post
+layout: project
 title: |
   Code Museum - A Source Code Editor Specializing Only in Reading
 description: |
@@ -10,5 +10,3 @@ thumbnail: /assets/img/projects/2023/code_museum.webp
 twitter_card: summary_large_image
 
 ---
-
-{% include project-page.html id='code_museum' prev='3d_printed_brushless_motor' next='lescued' %}

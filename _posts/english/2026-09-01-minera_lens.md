@@ -1,6 +1,6 @@
 ---
 lang: en
-layout: post
+layout: project
 title: |
   MineraLens - A 3D Learning App for Exploring the "Why" of Minerals Through Crystal Structures
 description: |
@@ -10,5 +10,3 @@ thumbnail: /assets/img/projects/2026/minera_lens.webp
 twitter_card: summary_large_image
 
 ---
-
-{% include project-page.html id='minera_lens' prev='stellaphonic' next='mahgician' %}

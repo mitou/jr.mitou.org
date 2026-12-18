@@ -1,6 +1,6 @@
 ---
 lang: en
-layout: post
+layout: project
 title: |
   JengaBuilder - Fully Automated Jenga Tower Setup with Physical AI
 description: |
@@ -10,5 +10,3 @@ thumbnail: /assets/img/projects/2026/jenga_builder.webp
 twitter_card: summary_large_image
 
 ---
-
-{% include project-page.html id='jenga_builder' prev='r_akanaly' next='aroute' %}

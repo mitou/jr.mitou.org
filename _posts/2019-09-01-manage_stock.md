@@ -1,5 +1,5 @@
 ---
-layout: post
+layout: project
 title: |
   ManageStock - 家庭向け在庫管理アプリ
 description: |
@@ -9,5 +9,3 @@ thumbnail: /assets/img/projects/2019/manage_stock.webp
 twitter_card: summary_large_image
 
 ---
-
-{% include project-page.html id='manage_stock' prev='abecobe' next='relay_master' %}

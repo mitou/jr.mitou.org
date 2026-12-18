@@ -1,6 +1,6 @@
 ---
 lang: en
-layout: post
+layout: project
 title: |
   -Flight Fit VR- A VR Project for Physical Training in a Virtual Space with the Theme of "Flight"
 description: |
@@ -10,5 +10,3 @@ thumbnail: /assets/img/projects/2020/flight_fit_vr.webp
 twitter_card: summary_large_image
 
 ---
-
-{% include project-page.html id='flight_fit_vr' prev='rocat' next='guinfra' %}

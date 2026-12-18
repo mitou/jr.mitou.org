@@ -1,6 +1,6 @@
 ---
 lang: en
-layout: post
+layout: project
 title: |
   NuDesktop - A Lightweight and Flexible Desktop Environment
 description: |
@@ -10,5 +10,3 @@ thumbnail: /assets/img/projects/2022/nu_desktop.webp
 twitter_card: summary_large_image
 
 ---
-
-{% include project-page.html id='nu_desktop' prev='hak' next='noxicel' %}

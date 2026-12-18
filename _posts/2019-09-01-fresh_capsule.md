@@ -1,5 +1,5 @@
 ---
-layout: post
+layout: project
 title: |
   fresh capsule - 食材管理アプリ
 description: |
@@ -9,5 +9,3 @@ thumbnail: /assets/img/projects/2019/fresh_capsule.webp
 twitter_card: summary_large_image
 
 ---
-
-{% include project-page.html id='fresh_capsule' prev='tea' next='smart_vj' %}

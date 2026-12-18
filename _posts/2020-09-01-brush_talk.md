@@ -1,5 +1,5 @@
 ---
-layout: post
+layout: project
 title: |
   ぶらっしゅとーく〜小さな子どものための筆談アプリ〜
 description: |
@@ -9,5 +9,3 @@ thumbnail: /assets/img/projects/2020/brush_talk.webp
 twitter_card: summary_large_image
 
 ---
-
-{% include project-page.html id='brush_talk' prev='guinfra' next='spaghetian' %}

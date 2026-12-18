@@ -1,6 +1,6 @@
 ---
 lang: en
-layout: post
+layout: project
 title: |
   Proposal for a Smartphone Application that Recommends Music Based on Personal Experiences
 description: |
@@ -10,5 +10,3 @@ thumbnail: /assets/img/projects/2017/music_reminder.webp
 twitter_card: summary_large_image
 
 ---
-
-{% include project-page.html id='music_reminder' prev='rakuraku_yomiyomi' next='papa' %}

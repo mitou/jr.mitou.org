@@ -1,6 +1,6 @@
 ---
 lang: en
-layout: post
+layout: project
 title: |
   FairyGuide - A Memorable Journey with a Talking Plush Toy
 description: |
@@ -10,5 +10,3 @@ thumbnail: /assets/img/projects/2024/fairy_guide.webp
 twitter_card: summary_large_image
 
 ---
-
-{% include project-page.html id='fairy_guide' prev='tactica_note' next='inton' %}

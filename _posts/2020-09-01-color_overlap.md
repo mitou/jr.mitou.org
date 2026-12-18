@@ -1,5 +1,5 @@
 ---
-layout: post
+layout: project
 title: |
   Color Overlap - 光の三原色RGBを使ったパズルゲーム
 description: |
@@ -9,5 +9,3 @@ thumbnail: /assets/img/projects/2020/color_overlap.webp
 twitter_card: summary_large_image
 
 ---
-
-{% include project-page.html id='color_overlap' prev='spaghetian' next='poet' %}

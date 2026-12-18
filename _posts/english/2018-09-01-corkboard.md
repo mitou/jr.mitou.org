@@ -1,6 +1,6 @@
 ---
 lang: en
-layout: post
+layout: project
 title: |
   Corkboard - A Location-Based Memo Management Service
 description: |
@@ -10,5 +10,3 @@ thumbnail: /assets/img/projects/2018/corkboard.webp
 twitter_card: summary_large_image
 
 ---
-
-{% include project-page.html id='corkboard' prev='vreath' next='touch_buy' %}

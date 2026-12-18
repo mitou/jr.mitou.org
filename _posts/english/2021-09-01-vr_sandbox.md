@@ -1,6 +1,6 @@
 ---
 lang: en
-layout: post
+layout: project
 title: |
   VRSandbox: An Easy 3D Modeling Tool for Everyone
 description: |
@@ -10,5 +10,3 @@ thumbnail: /assets/img/projects/2021/vr_sandbox.webp
 twitter_card: summary_large_image
 
 ---
-
-{% include project-page.html id='vr_sandbox' prev='mock_up' next='mark_sdgs' %}

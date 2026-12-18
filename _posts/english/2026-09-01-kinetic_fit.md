@@ -1,6 +1,6 @@
 ---
 lang: en
-layout: post
+layout: project
 title: |
   kinetic fit - Your Own Keyboard, Just by Scanning with a Smartphone
 description: |
@@ -10,5 +10,3 @@ thumbnail: /assets/img/projects/2026/kinetic_fit.webp
 twitter_card: summary_large_image
 
 ---
-
-{% include project-page.html id='kinetic_fit' prev='harmonic_seam' next='pentect' %}

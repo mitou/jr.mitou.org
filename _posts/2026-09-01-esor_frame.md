@@ -1,5 +1,5 @@
 ---
-layout: post
+layout: project
 title: |
   EsorFrame - 悩みを前進させるAI相談支援サービス
 description: |
@@ -9,5 +9,3 @@ thumbnail: /assets/img/projects/2026/esor_frame.webp
 twitter_card: summary_large_image
 
 ---
-
-{% include project-page.html id='esor_frame' prev='unframe' next='nagi' %}

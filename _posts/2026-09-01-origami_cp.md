@@ -1,5 +1,5 @@
 ---
-layout: post
+layout: project
 title: |
   LLMを用いた折り紙展開図作成ツール
 description: |
@@ -9,5 +9,3 @@ thumbnail: /assets/img/projects/2026/origami_cp.webp
 twitter_card: summary_large_image
 
 ---
-
-{% include project-page.html id='origami_cp' prev='mahgician' next='omochi' %}

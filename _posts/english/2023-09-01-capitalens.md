@@ -1,6 +1,6 @@
 ---
 lang: en
-layout: post
+layout: project
 title: |
   Capitalens
 description: |
@@ -10,5 +10,3 @@ thumbnail: /assets/img/projects/2023/capitalens.webp
 twitter_card: summary_large_image
 
 ---
-
-{% include project-page.html id='capitalens' prev='stask' next='3d_printed_brushless_motor' %}

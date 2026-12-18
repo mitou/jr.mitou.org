@@ -1,5 +1,5 @@
 ---
-layout: post
+layout: project
 title: |
   作文おたすけアプリ - 作文が苦手をお手伝いするアプリ
 description: |
@@ -9,5 +9,3 @@ thumbnail: /assets/img/projects/2024/sakubun_otasuke.webp
 twitter_card: summary_large_image
 
 ---
-
-{% include project-page.html id='sakubun_otasuke' prev='digikan' next='bento_color' %}

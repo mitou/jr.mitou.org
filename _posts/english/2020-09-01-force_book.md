@@ -1,6 +1,6 @@
 ---
 lang: en
-layout: post
+layout: project
 title: |
   ForceBook - A Powerful Custom-Built Laptop
 description: |
@@ -10,5 +10,3 @@ thumbnail: /assets/img/projects/2020/force_book.webp
 twitter_card: summary_large_image
 
 ---
-
-{% include project-page.html id='force_book' prev='critica' next='levo' %}

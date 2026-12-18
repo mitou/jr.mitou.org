@@ -1,6 +1,6 @@
 ---
 lang: en
-layout: post
+layout: project
 title: |
   ManageStock - Inventory Management App for Households
 description: |
@@ -10,5 +10,3 @@ thumbnail: /assets/img/projects/2019/manage_stock.webp
 twitter_card: summary_large_image
 
 ---
-
-{% include project-page.html id='manage_stock' prev='abecobe' next='relay_master' %}

@@ -1,6 +1,6 @@
 ---
 lang: en
-layout: post
+layout: project
 title: |
   TacticaNote - A Soccer Notebook to Support Verbalization for Youth Players
 description: |
@@ -10,5 +10,3 @@ thumbnail: /assets/img/projects/2024/tactica_note.webp
 twitter_card: summary_large_image
 
 ---
-
-{% include project-page.html id='tactica_note' prev='maglev_sphere_mobility' next='fairy_guide' %}

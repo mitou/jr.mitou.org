@@ -1,5 +1,5 @@
 ---
-layout: post
+layout: project
 title: |
   Motion Rapid - 動画編集ソフトのようなUIでCSSアニメーションを作成するツール
 description: |
@@ -9,5 +9,3 @@ thumbnail: /assets/img/projects/2022/motion_rapid.webp
 twitter_card: summary_large_image
 
 ---
-
-{% include project-page.html id='motion_rapid' prev='r-order' next='michishirube' %}

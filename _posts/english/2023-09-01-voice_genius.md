@@ -1,6 +1,6 @@
 ---
 lang: en
-layout: post
+layout: project
 title: |
   Voice Genius - AI x Yukkuri Commentary
 description: |
@@ -10,5 +10,3 @@ thumbnail: /assets/img/projects/2023/voice_genius.webp
 twitter_card: summary_large_image
 
 ---
-
-{% include project-page.html id='voice_genius' prev='lescued' next='a9n' %}

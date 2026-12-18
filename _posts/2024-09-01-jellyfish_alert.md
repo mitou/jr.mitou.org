@@ -1,5 +1,5 @@
 ---
-layout: post
+layout: project
 title: |
   クラゲアラート - 毒クラゲ漂着監視のためのエッジAIシステム
 description: |
@@ -9,5 +9,3 @@ thumbnail: /assets/img/projects/2024/jellyfish_alert.webp
 twitter_card: summary_large_image
 
 ---
-
-{% include project-page.html id='jellyfish_alert' prev='qwet' next='picto_plate' %}

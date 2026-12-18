@@ -1,5 +1,5 @@
 ---
-layout: post
+layout: project
 title: |
   スマート盲導杖『みちしる兵衛』～AI搭載白杖による視覚障害者歩行支援～
 description: |
@@ -9,5 +9,3 @@ thumbnail: /assets/img/projects/2022/michishirube.webp
 twitter_card: summary_large_image
 
 ---
-
-{% include project-page.html id='michishirube' prev='motion_rapid' next='hak' %}

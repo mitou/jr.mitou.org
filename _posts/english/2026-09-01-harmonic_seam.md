@@ -1,6 +1,6 @@
 ---
 lang: en
-layout: post
+layout: project
 title: |
   HarmonicSeam - A Logic Verification Engine Based on Western Music Theory for Interactive Music
 description: |
@@ -14,5 +14,3 @@ thumbnail: /assets/img/projects/2026/harmonic_seam.webp
 twitter_card: summary_large_image
 
 ---
-
-{% include project-page.html id='harmonic_seam' prev='kintsugi_4d_dojo' next='kinetic_fit' %}

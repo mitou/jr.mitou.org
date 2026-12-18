@@ -1,5 +1,5 @@
 ---
-layout: post
+layout: project
 title: |
   Edge-guided Anime Characters Generation
 description: |
@@ -9,5 +9,3 @@ thumbnail: /assets/img/projects/2019/edge_guided_anime_characters_generation.web
 twitter_card: summary_large_image
 
 ---
-
-{% include project-page.html id='edge_guided_anime_characters_generation' prev='virtual_presents' next='mallet' %}

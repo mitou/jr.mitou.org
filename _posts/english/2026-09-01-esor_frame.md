@@ -1,6 +1,6 @@
 ---
 lang: en
-layout: post
+layout: project
 title: |
   EsorFrame - An AI Counseling Support Service That Helps You Move Forward with Your Worries
 description: |
@@ -10,5 +10,3 @@ thumbnail: /assets/img/projects/2026/esor_frame.webp
 twitter_card: summary_large_image
 
 ---
-
-{% include project-page.html id='esor_frame' prev='unframe' next='nagi' %}

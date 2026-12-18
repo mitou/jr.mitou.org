@@ -1,6 +1,6 @@
 ---
 lang: en
-layout: post
+layout: project
 title: |
   Fall in Friends: An App to Transform Japan's Inbound Tourism for the Tokyo Olympics
 description: |
@@ -10,5 +10,3 @@ thumbnail: /assets/img/projects/2017/fall_in_friends.webp
 twitter_card: summary_large_image
 
 ---
-
-{% include project-page.html id='fall_in_friends' prev='savacs' next='draw_code' %}

@@ -1,5 +1,5 @@
 ---
-layout: post
+layout: project
 title: |
   VR絵本メーカー
 description: |
@@ -9,5 +9,3 @@ thumbnail: /assets/img/projects/2016/vr_picture_book_maker.webp
 twitter_card: summary_large_image
 
 ---
-
-{% include project-page.html id='vr_picture_book_maker' prev='voice_commander' next='smart_pen' %}

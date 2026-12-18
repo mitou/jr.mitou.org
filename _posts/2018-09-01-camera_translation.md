@@ -1,5 +1,5 @@
 ---
-layout: post
+layout: project
 title: |
   写して翻訳
 description: |
@@ -9,5 +9,3 @@ thumbnail: /assets/img/projects/2018/camera_translation.webp
 twitter_card: summary_large_image
 
 ---
-
-{% include project-page.html id='camera_translation' prev='toubans' next='life_watcher' %}

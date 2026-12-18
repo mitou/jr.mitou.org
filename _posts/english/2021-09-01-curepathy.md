@@ -1,6 +1,6 @@
 ---
 lang: en
-layout: post
+layout: project
 title: |
   Curepathy - An App to Deepen Children's Interests
 description: |
@@ -10,5 +10,3 @@ thumbnail: /assets/img/projects/2021/curepathy.webp
 twitter_card: summary_large_image
 
 ---
-
-{% include project-page.html id='curepathy' prev='telport' next='researcheck' %}

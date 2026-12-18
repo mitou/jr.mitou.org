@@ -1,5 +1,5 @@
 ---
-layout: post
+layout: project
 title: |
   AI 4コマメーカー
 description: |
@@ -9,5 +9,3 @@ thumbnail: /assets/img/projects/2023/ai_4koma_maker.webp
 twitter_card: summary_large_image
 
 ---
-
-{% include project-page.html id='ai_4koma_maker' prev='a9n' next='be_free' %}

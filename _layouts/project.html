@@ -1,9 +1,21 @@
+---
+layout: post
+---
 {%- comment -%}
-  採択プロジェクトのページ（_posts/*.md・_posts/english/*.md）の本文。_tasks/upsert_project_pages_by_data.rb が呼ぶ。
-  id: このページのプロジェクトの id（_data/projects.yml）
-  prev / next: 同じ年度の前後のプロジェクトの id
+  採択プロジェクトのページ（_posts/*.md・_posts/english/*.md）の本文。各ページは front matter だけを持つ。
+  プロジェクトは permalink の末尾の id で引く。前後は _data/projects.yml の同じ年度の並びで決める（先頭の前は末尾、末尾の次は先頭）。
+  本文に Markdown を含むので、capture して markdownify する（レイアウトは Markdown に変換されないため）。
 {%- endcomment -%}
-{% assign pj           = site.data.projects | where: 'id', include.id | first %}
+{% assign project_id = page.permalink | split: '/' | last %}
+{% assign pj         = site.data.projects | where: 'id', project_id | first %}
+{% assign same_year  = site.data.projects | where: 'year', pj.year %}
+{% for p in same_year %}{% if p.id == pj.id %}{% assign pj_index = forloop.index0 %}{% endif %}{% endfor %}
+{% assign prev_index = pj_index | plus: same_year.size | minus: 1 | modulo: same_year.size %}
+{% assign next_index = pj_index | plus: 1 | modulo: same_year.size %}
+{% assign prev_id    = same_year[prev_index].id %}
+{% assign next_id    = same_year[next_index].id %}
+
+{% capture project_body %}
 {% assign translations = site.data.translations %}
 {% assign lang         = page.lang | default: 'ja' %}
 
@@ -115,11 +127,13 @@
 <a href="/final" class="button">成果報告会の情報を見る</a>
 {% endif %}
 
-{% include prev-next-nav.html prev=include.prev next=include.next %}
+{% include prev-next-nav.html prev=prev_id next=next_id %}
 
 {% include project-navigation.html %}
 
 <!-- Schema.org Data Type: https://schema.org/ -->
 <script type="application/ld+json">
-  {% include project-json-ld.json project_id=include.id %}
+  {% include project-json-ld.json project_id=pj.id %}
 </script>
+{% endcapture %}
+{{ project_body | markdownify }}

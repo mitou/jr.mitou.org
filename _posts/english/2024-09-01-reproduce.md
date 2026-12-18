@@ -1,6 +1,6 @@
 ---
 lang: en
-layout: post
+layout: project
 title: |
   reprODucE - Simulation Software Specializing in Biology
 description: |
@@ -10,5 +10,3 @@ thumbnail: /assets/img/projects/2024/reproduce.webp
 twitter_card: summary_large_image
 
 ---
-
-{% include project-page.html id='reproduce' prev='swaq' next='maglev_sphere_mobility' %}

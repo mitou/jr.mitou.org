@@ -1,5 +1,5 @@
 ---
-layout: post
+layout: project
 title: |
   reprODucE - 生物学に特化したシミュレーションソフト
 description: |
@@ -9,5 +9,3 @@ thumbnail: /assets/img/projects/2024/reproduce.webp
 twitter_card: summary_large_image
 
 ---
-
-{% include project-page.html id='reproduce' prev='swaq' next='maglev_sphere_mobility' %}

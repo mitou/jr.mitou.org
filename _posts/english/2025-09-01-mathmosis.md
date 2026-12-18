@@ -1,6 +1,6 @@
 ---
 lang: en
-layout: post
+layout: project
 title: |
   Mathmosis - A Tablet Application Equipped with an AI for Supporting Mathematics Learning
 description: |
@@ -10,5 +10,3 @@ thumbnail: /assets/img/projects/2025/mathmosis.webp
 twitter_card: summary_large_image
 
 ---
-
-{% include project-page.html id='mathmosis' prev='oshaberi_taskboard' next='paper_cad' %}

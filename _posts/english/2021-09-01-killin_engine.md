@@ -1,6 +1,6 @@
 ---
 lang: en
-layout: post
+layout: project
 title: |
   KillinEngine - A Multiplayer Game Development Engine
 description: |
@@ -10,5 +10,3 @@ thumbnail: /assets/img/projects/2021/killin_engine.webp
 twitter_card: summary_large_image
 
 ---
-
-{% include project-page.html id='killin_engine' prev='anyget' next='web_koten' %}

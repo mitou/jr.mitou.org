@@ -1,5 +1,5 @@
 ---
-layout: post
+layout: project
 title: |
   Kintsugi 4D Dojo ― 金継ぎを最高の思い出にする体験・支援アプリ
 description: |
@@ -9,5 +9,3 @@ thumbnail: /assets/img/projects/2026/kintsugi_4d_dojo.webp
 twitter_card: summary_large_image
 
 ---
-
-{% include project-page.html id='kintsugi_4d_dojo' prev='aqua_beacon' next='harmonic_seam' %}

@@ -1,5 +1,5 @@
 ---
-layout: post
+layout: project
 title: |
   3Dプリンタで作る自作モーター
 description: |
@@ -9,5 +9,3 @@ thumbnail: /assets/img/projects/2023/3d_printed_brushless_motor.webp
 twitter_card: summary_large_image
 
 ---
-
-{% include project-page.html id='3d_printed_brushless_motor' prev='capitalens' next='code_museum' %}

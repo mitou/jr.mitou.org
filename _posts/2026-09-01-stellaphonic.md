@@ -1,5 +1,5 @@
 ---
-layout: post
+layout: project
 title: |
   Stellaphonic - 音で宇宙を感じる新しい天体観測
 description: |
@@ -9,5 +9,3 @@ thumbnail: /assets/img/projects/2026/stellaphonic.webp
 twitter_card: summary_large_image
 
 ---
-
-{% include project-page.html id='stellaphonic' prev='pentect' next='minera_lens' %}

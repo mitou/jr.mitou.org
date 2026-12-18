@@ -1,6 +1,6 @@
 ---
 lang: en
-layout: post
+layout: project
 title: |
   Jellyfish Alert - Edge AI System for Monitoring the Arrival of Poisonous Jellyfish
 description: |
@@ -10,5 +10,3 @@ thumbnail: /assets/img/projects/2024/jellyfish_alert.webp
 twitter_card: summary_large_image
 
 ---
-
-{% include project-page.html id='jellyfish_alert' prev='qwet' next='picto_plate' %}

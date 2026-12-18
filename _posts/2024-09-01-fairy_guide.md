@@ -1,5 +1,5 @@
 ---
-layout: post
+layout: project
 title: |
   FairyGuide - しゃべるぬいぐるみとめぐる思い出に残る旅
 description: |
@@ -9,5 +9,3 @@ thumbnail: /assets/img/projects/2024/fairy_guide.webp
 twitter_card: summary_large_image
 
 ---
-
-{% include project-page.html id='fairy_guide' prev='tactica_note' next='inton' %}

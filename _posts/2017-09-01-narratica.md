@@ -1,5 +1,5 @@
 ---
-layout: post
+layout: project
 title: |
   narratica〜ストーリーコンサルタント〜
 description: |
@@ -9,5 +9,3 @@ thumbnail: /assets/img/projects/2017/narratica.webp
 twitter_card: summary_large_image
 
 ---
-
-{% include project-page.html id='narratica' prev='anki_cookie' next='savacs' %}

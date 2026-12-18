@@ -1,6 +1,6 @@
 ---
 lang: en
-layout: post
+layout: project
 title: |
   Monitoring Compass - A Discovery Sharing System for Elderly People with Dementia
 description: |
@@ -10,5 +10,3 @@ thumbnail: /assets/img/projects/2024/mimamori_compass.webp
 twitter_card: summary_large_image
 
 ---
-
-{% include project-page.html id='mimamori_compass' prev='bento_color' next='co_encoder' %}

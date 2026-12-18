@@ -1,6 +1,6 @@
 ---
 lang: en
-layout: post
+layout: project
 title: |
   Easy Reading
 description: |
@@ -10,5 +10,3 @@ thumbnail: /assets/img/projects/2017/rakuraku_yomiyomi.webp
 twitter_card: summary_large_image
 
 ---
-
-{% include project-page.html id='rakuraku_yomiyomi' prev='vamboo' next='music_reminder' %}

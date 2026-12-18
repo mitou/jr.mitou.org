@@ -16,12 +16,6 @@ projects.each_with_index do |project, index|
   # 特定のプロジェクトを調べる・デバッグするとき
   #next unless project[:year] == 2017
 
-  # ナビゲーション用の前後のプロジェクトのデータ
-  this_year_projects = projects.select{|pj| pj[:year] == project[:year] }
-  project_index = this_year_projects.index(project)
-  prev_project  = this_year_projects.rotate(project_index - 1).first
-  next_project  = this_year_projects.rotate(project_index + 1).first
-
   # 公開後に既存の PJ 名を変えたらリダイレクトする
   redirect_base    = "/projects/#{project[:year]}"
   redirect_from_ja = project[:redirect_from] ? "redirect_from:         #{redirect_base}/#{project[:redirect_from]}" : ""
@@ -36,7 +30,7 @@ projects.each_with_index do |project, index|
   path_ja = "./_posts/#{project[:year]}-09-01-#{project[:id]}.md"
   page_ja = <<~JA_PROJECT_FRONTMATTER
     ---
-    layout: post
+    layout: project
     title: |
       #{project[:title]}
     description: |
@@ -52,7 +46,7 @@ projects.each_with_index do |project, index|
   page_en = <<~EN_PROJECT_FRONTMATTER
     ---
     lang: en
-    layout: post
+    layout: project
     title: |
       #{project[:title_en]}
     description: |
@@ -64,12 +58,10 @@ projects.each_with_index do |project, index|
     ---
   EN_PROJECT_FRONTMATTER
 
-  # 本文は日本語と英語で共通の部品 _includes/project-page.html に置き、各ページからは id と前後の id だけを渡す
-  page_shared_contents = "{% include project-page.html id='#{project[:id]}' prev='#{prev_project[:id]}' next='#{next_project[:id]}' %}\n"
-
+  # 本文は日本語と英語で共通のレイアウト _layouts/project.html にあり、各ページは front matter だけを持つ
   #binding.irb; exit
-  File.write(path_ja, page_ja + "\n" + page_shared_contents)
-  File.write(path_en, page_en + "\n" + page_shared_contents) if project.has_english?
+  File.write(path_ja, page_ja)
+  File.write(path_en, page_en) if project.has_english?
 
   # テストで SCHEMA_DATA_TYPE を検証できるよう、日本語／英語の *.json ページを追加する
   File.write path_ja.gsub(".md", ".json"), <<~PROJECT_JSON_JA

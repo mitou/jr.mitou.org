@@ -1,5 +1,5 @@
 ---
-layout: post
+layout: project
 title: |
   VirtualPresents - 仮想世界で用いるWebサービス
 description: |
@@ -9,5 +9,3 @@ thumbnail: /assets/img/projects/2019/virtual_presents.webp
 twitter_card: summary_large_image
 
 ---
-
-{% include project-page.html id='virtual_presents' prev='relay_master' next='edge_guided_anime_characters_generation' %}

@@ -1,6 +1,6 @@
 ---
 lang: en
-layout: post
+layout: project
 title: |
   scairecrow - A System to Protect Garbage from Crows
 description: |
@@ -10,5 +10,3 @@ thumbnail: /assets/img/projects/2022/scairecrow.webp
 twitter_card: summary_large_image
 
 ---
-
-{% include project-page.html id='scairecrow' prev='noxicel' next='sanitas' %}

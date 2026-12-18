@@ -1,6 +1,6 @@
 ---
 lang: en
-layout: post
+layout: project
 title: |
   Brush Talk: A Communication App for Young Children
 description: |
@@ -10,5 +10,3 @@ thumbnail: /assets/img/projects/2020/brush_talk.webp
 twitter_card: summary_large_image
 
 ---
-
-{% include project-page.html id='brush_talk' prev='guinfra' next='spaghetian' %}

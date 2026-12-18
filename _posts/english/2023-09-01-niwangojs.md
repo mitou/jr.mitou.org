@@ -1,6 +1,6 @@
 ---
 lang: en
-layout: post
+layout: project
 title: |
   niwango.js - An Execution Engine for Niwango, Programmable via Video Comments
 description: |
@@ -10,5 +10,3 @@ thumbnail: /assets/img/projects/2023/niwangojs.webp
 twitter_card: summary_large_image
 
 ---
-
-{% include project-page.html id='niwangojs' prev='bakusoku_agv' next='stask' %}

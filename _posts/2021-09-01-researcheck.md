@@ -1,5 +1,5 @@
 ---
-layout: post
+layout: project
 title: |
   Researcheck-調べ学習サポートアプリ-
 description: |
@@ -9,5 +9,3 @@ thumbnail: /assets/img/projects/2021/researcheck.webp
 twitter_card: summary_large_image
 
 ---
-
-{% include project-page.html id='researcheck' prev='curepathy' next='augment' %}

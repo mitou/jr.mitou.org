@@ -1,6 +1,6 @@
 ---
 lang: en
-layout: post
+layout: project
 title: |
   PictoPlate - An App to Solve Menu Issues in Restaurants
 description: |
@@ -10,5 +10,3 @@ thumbnail: /assets/img/projects/2024/picto_plate.webp
 twitter_card: summary_large_image
 
 ---
-
-{% include project-page.html id='picto_plate' prev='jellyfish_alert' next='ai_study' %}

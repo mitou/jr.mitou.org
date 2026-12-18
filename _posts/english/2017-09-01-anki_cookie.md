@@ -1,6 +1,6 @@
 ---
 lang: en
-layout: post
+layout: project
 title: |
   Memory Cookies
 description: |
@@ -10,5 +10,3 @@ thumbnail: /assets/img/projects/2017/anki_cookie.webp
 twitter_card: summary_large_image
 
 ---
-
-{% include project-page.html id='anki_cookie' prev='papa' next='narratica' %}

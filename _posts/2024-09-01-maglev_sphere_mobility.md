@@ -1,5 +1,5 @@
 ---
-layout: post
+layout: project
 title: |
   磁気浮上型球体駆動モビリティーの開発
 description: |
@@ -9,5 +9,3 @@ thumbnail: /assets/img/projects/2024/maglev_sphere_mobility.webp
 twitter_card: summary_large_image
 
 ---
-
-{% include project-page.html id='maglev_sphere_mobility' prev='reproduce' next='tactica_note' %}

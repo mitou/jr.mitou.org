@@ -1,5 +1,5 @@
 ---
-layout: post
+layout: project
 title: |
   スマイル会議室 - IoTで会議室の効率的な利用を
 description: |
@@ -9,5 +9,3 @@ thumbnail: /assets/img/projects/2018/smile_meeting_room.webp
 twitter_card: summary_large_image
 
 ---
-
-{% include project-page.html id='smile_meeting_room' prev='lets_eigo_puzzle' next='vreath' %}

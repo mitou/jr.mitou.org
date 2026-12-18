@@ -1,6 +1,6 @@
 ---
 lang: en
-layout: post
+layout: project
 title: |
   BentoColor - An App for Easily Creating Colorful Bento Boxes Using Templates
 description: |
@@ -10,5 +10,3 @@ thumbnail: /assets/img/projects/2024/bento_color.webp
 twitter_card: summary_large_image
 
 ---
-
-{% include project-page.html id='bento_color' prev='sakubun_otasuke' next='mimamori_compass' %}

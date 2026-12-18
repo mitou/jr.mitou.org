@@ -1,6 +1,6 @@
 ---
 lang: en
-layout: post
+layout: project
 title: |
   Relay Master
 description: |
@@ -10,5 +10,3 @@ thumbnail: /assets/img/projects/2019/relay_master.webp
 twitter_card: summary_large_image
 
 ---
-
-{% include project-page.html id='relay_master' prev='manage_stock' next='virtual_presents' %}

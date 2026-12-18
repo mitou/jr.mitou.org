@@ -1,5 +1,5 @@
 ---
-layout: post
+layout: project
 title: |
   Co-Encoder - LLMのためのコンテキスト圧縮エンコーダ
 description: |
@@ -9,5 +9,3 @@ thumbnail: /assets/img/projects/2024/co_encoder.webp
 twitter_card: summary_large_image
 
 ---
-
-{% include project-page.html id='co_encoder' prev='mimamori_compass' next='tutoriallm' %}

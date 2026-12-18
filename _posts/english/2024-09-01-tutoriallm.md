@@ -1,6 +1,6 @@
 ---
 lang: en
-layout: post
+layout: project
 title: |
   TutoriaLLM - Programming learning software with AI Tutorials
 description: |
@@ -10,5 +10,3 @@ thumbnail: /assets/img/projects/2024/tutoriallm.webp
 twitter_card: summary_large_image
 
 ---
-
-{% include project-page.html id='tutoriallm' prev='co_encoder' next='qwet' %}

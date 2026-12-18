@@ -1,5 +1,5 @@
 ---
-layout: post
+layout: project
 title: |
   Let'sえいごパズル! - 変化するキューブで楽しく学ぶ英単語
 description: |
@@ -9,5 +9,3 @@ thumbnail: /assets/img/projects/2018/lets_eigo_puzzle.webp
 twitter_card: summary_large_image
 
 ---
-
-{% include project-page.html id='lets_eigo_puzzle' prev='utips' next='smile_meeting_room' %}
