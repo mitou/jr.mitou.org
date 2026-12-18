@@ -7,4 +7,4 @@ description: |
 thumbnail: /assets/img/projects/2019/abecobe.webp
 ---
 
-{% include sample-page.html id='abecobe' prev='amoyo' next='harmonic_seam' %}
+{% include sample-application.html id='abecobe' prev='amoyo' next='harmonic_seam' %}

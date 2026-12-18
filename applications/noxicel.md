@@ -7,4 +7,4 @@ description: |
 thumbnail: /assets/img/projects/2022/noxicel.webp
 ---
 
-{% include sample-page.html id='noxicel' prev='mer' next='flight_fit_vr' %}
+{% include sample-application.html id='noxicel' prev='mer' next='flight_fit_vr' %}

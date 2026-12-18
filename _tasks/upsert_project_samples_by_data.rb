@@ -28,7 +28,7 @@ project_samples.each_with_index do |project, index|
     thumbnail: /assets/img/projects/#{project[:year]}/#{project[:id]}.webp
     ---
 
-    {% include sample-page.html id='#{project[:id]}' prev='#{prev_project[:id]}' next='#{next_project[:id]}' %}
+    {% include sample-application.html id='#{project[:id]}' prev='#{prev_project[:id]}' next='#{next_project[:id]}' %}
   PROJECT_SAMPLE_PAGE
 
   #puts sample_page

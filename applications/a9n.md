@@ -7,4 +7,4 @@ description: |
 thumbnail: /assets/img/projects/2023/a9n.webp
 ---
 
-{% include sample-page.html id='a9n' prev='niwangojs' next='mer' %}
+{% include sample-application.html id='a9n' prev='niwangojs' next='mer' %}

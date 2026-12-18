@@ -7,4 +7,4 @@ description: |
 thumbnail: /assets/img/projects/2025/fudey.webp
 ---
 
-{% include sample-page.html id='fudey' prev='harmonic_seam' next='uminavi' %}
+{% include sample-application.html id='fudey' prev='harmonic_seam' next='uminavi' %}

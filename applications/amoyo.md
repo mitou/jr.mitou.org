@@ -7,4 +7,4 @@ description: |
 thumbnail: /assets/img/projects/2019/amoyo.webp
 ---
 
-{% include sample-page.html id='amoyo' prev='det_exploit' next='abecobe' %}
+{% include sample-application.html id='amoyo' prev='det_exploit' next='abecobe' %}
