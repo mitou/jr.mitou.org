@@ -3,9 +3,6 @@ task default: 'test'
 desc 'Upsert individual project page by project data'
 task(:upsert_project_pages_by_data) { ruby "_tasks/upsert_project_pages_by_data.rb" }
 
-desc 'Upsert individual project page by project data in English'
-task(:upsert_project_pages_by_data_en) { ruby "_tasks/upsert_project_pages_by_data_en.rb" }
-
 desc 'Upsert project application by project data'
 task(:upsert_project_samples_by_data) { ruby "_tasks/upsert_project_samples_by_data.rb" }
 
