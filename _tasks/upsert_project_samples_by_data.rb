@@ -15,7 +15,7 @@ project_samples.each_with_index do |project, index|
   sample_path = "./applications/#{project[:id]}.md"
   sample_page = <<~PROJECT_SAMPLE_PAGE
     ---
-    layout: sample-application
+    layout: sample
     title: |
       提案書サンプル &raquo; <br>#{project[:title]}
     description: |

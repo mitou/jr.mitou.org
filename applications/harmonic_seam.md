@@ -1,5 +1,5 @@
 ---
-layout: sample-application
+layout: sample
 title: |
   提案書サンプル &raquo; <br>HarmonicSeam - インタラクティブ音楽のための西洋音楽理論に基づく論理検証エンジン
 description: |

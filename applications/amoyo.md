@@ -1,5 +1,5 @@
 ---
-layout: sample-application
+layout: sample
 title: |
   提案書サンプル &raquo; <br>編模様 (あもーよ) イラスト手編み支援アプリ
 description: |

@@ -1,5 +1,5 @@
 ---
-layout: sample-application
+layout: sample
 title: |
   提案書サンプル &raquo; <br>niwango.js - 動画のコメントでプログラミング可能なニワン語の実行エンジン
 description: |

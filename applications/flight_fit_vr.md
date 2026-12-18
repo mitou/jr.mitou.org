@@ -1,5 +1,5 @@
 ---
-layout: sample-application
+layout: sample
 title: |
   提案書サンプル &raquo; <br>-Flight Fit VR- 「飛行」をテーマに仮想空間で身体を鍛えるVR作品
 description: |

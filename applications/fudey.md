@@ -1,5 +1,5 @@
 ---
-layout: sample-application
+layout: sample
 title: |
   提案書サンプル &raquo; <br>Fudey - Sensory Calligraphy
 description: |

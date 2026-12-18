@@ -1,5 +1,5 @@
 ---
-layout: sample-application
+layout: sample
 title: |
   提案書サンプル &raquo; <br>Noxicel - 英作文とAIを用いた英単語学習アプリ
 description: |

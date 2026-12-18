@@ -1,5 +1,5 @@
 ---
-layout: sample-application
+layout: sample
 title: |
   提案書サンプル &raquo; <br>A9N: HALを用いて移植容易性を実現するマイクロカーネル
 description: |

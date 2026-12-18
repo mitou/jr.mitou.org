@@ -1,5 +1,5 @@
 ---
-layout: sample-application
+layout: sample
 title: |
   提案書サンプル &raquo; <br>TacticaNote - 育成年代の選手の言語化をサポートするサッカーノート
 description: |

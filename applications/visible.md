@@ -1,5 +1,5 @@
 ---
-layout: sample-application
+layout: sample
 title: |
   提案書サンプル &raquo; <br>Visible ─ Webアクセシビリティー診断 & 修正提案ツール
 description: |

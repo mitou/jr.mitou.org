@@ -1,5 +1,5 @@
 ---
-layout: sample-application
+layout: sample
 title: |
   提案書サンプル &raquo; <br>UmiNavi — 個人開発者のための水中ドローン向け自己位置推定システム
 description: |

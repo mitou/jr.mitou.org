@@ -1,5 +1,5 @@
 ---
-layout: sample-application
+layout: sample
 title: |
   提案書サンプル &raquo; <br>クラゲアラート - 毒クラゲ漂着監視のためのエッジAIシステム
 description: |
