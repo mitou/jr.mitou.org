@@ -30,14 +30,19 @@ Liquid::Template.register_filter(Jekyll::LiquifyFilter)
 
 # 前後の帯（_includes/prev-next-nav.html）に渡す前後の id を、並びから求めるフィルタ。
 # 先頭の前は末尾、末尾の次は先頭。並びに無い id はビルドを止める（黙って別のページを指さないため）。
-#   {% assign nav = ids | neighbors: pj.id %} → nav[0] が前、nav[1] が次
-module NeighborsFilter
-  def neighbors(ids, id)
-    index = ids.index(id) or raise ArgumentError, "neighbors: #{id.inspect} が並びにありません"
-    [ids.rotate(index - 1).first, ids.rotate(index + 1).first]
+#   {% assign prev_id = ids | prev_of: pj.id %}
+#   {% assign next_id = ids | next_of: pj.id %}
+module PrevNextFilter
+  def prev_of(ids, id) = ids.rotate(index_in(ids, id) - 1).first
+  def next_of(ids, id) = ids.rotate(index_in(ids, id) + 1).first
+
+  private
+
+  def index_in(ids, id)
+    ids.index(id) or raise ArgumentError, "#{id.inspect} が並びにありません"
   end
 end
-Liquid::Template.register_filter(NeighborsFilter)
+Liquid::Template.register_filter(PrevNextFilter)
 
 # 技術的な詳細と理由は PR の説明を参照
 # https://github.com/mitou/jr.mitou.org/pull/239
