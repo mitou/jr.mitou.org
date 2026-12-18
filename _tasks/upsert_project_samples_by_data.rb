@@ -12,11 +12,6 @@ project_sample_ids = YAML.load_file("_data/applications.yml", symbolize_names: t
 project_samples = project_sample_ids.map { |sample_id| projects.find { it[:id] == sample_id } }
 
 project_samples.each_with_index do |project, index|
-  # ナビゲーション用の前後のプロジェクトのデータ
-  project_index = project_samples.index(project)
-  prev_project  = project_samples.rotate(project_index - 1).first
-  next_project  = project_samples.rotate(project_index + 1).first
-
   sample_path = "./applications/#{project[:id]}.md"
   sample_page = <<~PROJECT_SAMPLE_PAGE
     ---
@@ -28,7 +23,7 @@ project_samples.each_with_index do |project, index|
     thumbnail: /assets/img/projects/#{project[:year]}/#{project[:id]}.webp
     ---
 
-    {% include sample-application.html id='#{project[:id]}' prev='#{prev_project[:id]}' next='#{next_project[:id]}' %}
+    {% include sample-page.html id='#{project[:id]}' %}
   PROJECT_SAMPLE_PAGE
 
   #puts sample_page

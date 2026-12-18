@@ -7,4 +7,4 @@ description: |
 thumbnail: /assets/img/projects/2020/flight_fit_vr.webp
 ---
 
-{% include sample-application.html id='flight_fit_vr' prev='noxicel' next='visible' %}
+{% include sample-page.html id='flight_fit_vr' %}

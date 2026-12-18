@@ -7,4 +7,4 @@ description: |
 thumbnail: /assets/img/projects/2024/jellyfish_alert.webp
 ---
 
-{% include sample-application.html id='jellyfish_alert' prev='uminavi' next='tactica_note' %}
+{% include sample-page.html id='jellyfish_alert' %}

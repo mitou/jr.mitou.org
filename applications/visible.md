@@ -7,4 +7,4 @@ description: |
 thumbnail: /assets/img/projects/2020/visible.webp
 ---
 
-{% include sample-application.html id='visible' prev='flight_fit_vr' next='det_exploit' %}
+{% include sample-page.html id='visible' %}

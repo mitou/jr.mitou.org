@@ -7,4 +7,4 @@ description: |
 thumbnail: /assets/img/projects/2023/niwangojs.webp
 ---
 
-{% include sample-application.html id='niwangojs' prev='tactica_note' next='a9n' %}
+{% include sample-page.html id='niwangojs' %}

@@ -7,4 +7,4 @@ description: |
 thumbnail: /assets/img/projects/2020/mer.webp
 ---
 
-{% include sample-application.html id='mer' prev='a9n' next='noxicel' %}
+{% include sample-page.html id='mer' %}
