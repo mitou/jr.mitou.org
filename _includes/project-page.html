@@ -1,15 +1,12 @@
 {%- comment -%}
   採択プロジェクトのページ（_posts/*.md・_posts/english/*.md）の本文。各ページは自分の id だけを渡して呼ぶ。
-  id: このページのプロジェクトの id（_data/projects.yml）。前後は _data/projects.yml の同じ年度の並びで決める（先頭の前は末尾、末尾の次は先頭）。
+  id: このページのプロジェクトの id（_data/projects.yml）。前後は _data/projects.yml の同じ年度の並びから neighbors フィルタ（_plugins/custom_plugins.rb）で決める。
   レイアウトでなく include にしているのは、本文をページの content に残し、feed.xml に本文を載せるため。
 {%- endcomment -%}
 {% assign pj         = site.data.projects | where: 'id', include.id | first %}
-{% assign same_year  = site.data.projects | where: 'year', pj.year %}
-{% for p in same_year %}{% if p.id == pj.id %}{% assign pj_index = forloop.index0 %}{% endif %}{% endfor %}
-{% assign prev_index = pj_index | plus: same_year.size | minus: 1 | modulo: same_year.size %}
-{% assign next_index = pj_index | plus: 1 | modulo: same_year.size %}
-{% assign prev_id    = same_year[prev_index].id %}
-{% assign next_id    = same_year[next_index].id %}
+{% assign nav        = site.data.projects | where: 'year', pj.year | map: 'id' | neighbors: include.id %}
+{% assign prev_id    = nav[0] %}
+{% assign next_id    = nav[1] %}
 
 {% assign translations = site.data.translations %}
 {% assign lang         = page.lang | default: 'ja' %}
