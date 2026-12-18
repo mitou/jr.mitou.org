@@ -1,14 +1,11 @@
 {%- comment -%}
   提案書サンプルのページ（applications/*.md）の本文。各ページは自分の id だけを渡して呼ぶ。
-  id: このページのプロジェクトの id（_data/projects.yml）。前後は _data/applications.yml の type: sample の並びで決める（先頭の前は末尾、末尾の次は先頭）。
+  id: このページのプロジェクトの id（_data/projects.yml）。前後は _data/applications.yml の type: sample の並びから prev_of・next_of フィルタ（_plugins/custom_plugins.rb）で決める。
 {%- endcomment -%}
 {% assign pj         = site.data.projects | where: 'id', include.id | first %}
-{% assign sample_ids = site.data.applications | where: 'type', 'sample' | map: 'project_id' %}
-{% for id in sample_ids %}{% if id == pj.id %}{% assign pj_index = forloop.index0 %}{% endif %}{% endfor %}
-{% assign prev_index = pj_index | plus: sample_ids.size | minus: 1 | modulo: sample_ids.size %}
-{% assign next_index = pj_index | plus: 1 | modulo: sample_ids.size %}
-{% assign prev_id    = sample_ids[prev_index] %}
-{% assign next_id    = sample_ids[next_index] %}
+{% assign ids        = site.data.applications | where: 'type', 'sample' | map: 'project_id' %}
+{% assign prev_id    = ids | prev_of: include.id %}
+{% assign next_id    = ids | next_of: include.id %}
 
 
 {% include prev-next-nav.html prev=prev_id next=next_id prev_label='前の提案書' next_label='次の提案書' class='top' %}
