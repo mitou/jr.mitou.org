@@ -15,13 +15,15 @@ project_samples.each_with_index do |project, index|
   sample_path = "./applications/#{project[:id]}.md"
   sample_page = <<~PROJECT_SAMPLE_PAGE
     ---
-    layout: sample
+    layout: post
     title: |
       提案書サンプル &raquo; <br>#{project[:title]}
     description: |
       未踏ジュニア採択者の有志が、応募者のために公開している提案書（応募時点でのプロジェクト概要）です。
     thumbnail: /assets/img/projects/#{project[:year]}/#{project[:id]}.webp
     ---
+
+    {% include sample-page.html id='#{project[:id]}' %}
   PROJECT_SAMPLE_PAGE
 
   #puts sample_page
