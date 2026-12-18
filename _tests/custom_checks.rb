@@ -22,6 +22,7 @@ class CustomChecks < ::HTMLProofer::Check
 
     check_meta_tags
     check_nav_titles
+    check_nav_neighbors
     check_json_apis      if valid_and_equal_to?(BASE_PATH + '/apis.html')
     check_deadlines      if valid_and_equal_to?(BASE_PATH + '/guideline.html')
     check_stats_rates    if valid_and_equal_to?(BASE_PATH + '/stats.html')
@@ -254,6 +255,38 @@ class CustomChecks < ::HTMLProofer::Check
       title = link.at_css('br')&.xpath('following-sibling::node()')&.text.to_s.strip
       add_failure("Blank title in prev/next nav: #{link['href']}") if title.empty? || link['title'].to_s.strip.empty?
     end
+  end
+
+  # 採択プロジェクトと提案書サンプルの全ページで、前後の帯のリンク先が、データの並びの前後と一致するかチェックする。
+  # 並びは _data/projects.yml の同じ年度の順と、_data/applications.yml の type: sample の順（先頭の前は末尾、末尾の次は先頭）。
+  # 部品は前後をビルドの時に求めるので、求め方が壊れても帯は黙って別のページを指す。
+  def check_nav_neighbors
+    path = @runner.current_filename
+    if (m = path.match(%r{\A_site(?:/english)?/projects/(\d+)/([^/]+)\.html\z}))
+      id, ids = m[2], self.class.project_ids_by_year[m[1].to_i]
+    elsif (m = path.match(%r{\A_site/applications/([^/]+)\.html\z}))
+      id, ids = m[1], self.class.sample_ids
+    end
+    return unless ids&.include?(id)
+
+    index = ids.index(id)
+    { 'prev' => ids.rotate(index - 1).first, 'next' => ids.rotate(index + 1).first }.each do |side, expected|
+      hrefs = @html.css("nav > p.#{side} > a").map { it['href'] }
+      add_failure("No #{side} link in nav: #{path}") if hrefs.empty?
+      hrefs.reject { it == expected }.each do |href|
+        add_failure("Wrong #{side} link in nav: #{path} links to #{href}, expected #{expected}")
+      end
+    end
+  end
+
+  def self.project_ids_by_year
+    @project_ids_by_year ||= YAML.load_file('_data/projects.yml', symbolize_names: true)
+      .group_by { it[:year] }.transform_values { |projects| projects.map { it[:id] } }
+  end
+
+  def self.sample_ids
+    @sample_ids ||= YAML.load_file('_data/applications.yml', symbolize_names: true)
+      .select { it[:type] == 'sample' }.map { it[:project_id] }
   end
 
   # 各 PJ ページのナビゲーションの文字列が文字化けしていないかチェックする
